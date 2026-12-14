@@ -2,7 +2,7 @@
 **Project:** Roswell incident historical investigation
 **Repository:** Nortaq-PlayNexus/roswell-incident-investigation
 **Canonical file:** MASTER_INVESTIGATION_INDEX.md
-**Status:** Initial public release; evidence register and research roadmap
+**Status:** Catalogue expansion round; evidence register and research roadmap
 **Last updated:** 14 December 2026
 **Handling:** Public historical research index; preserve provenance, uncertainty, privacy, and source dependence.
 
@@ -20,6 +20,7 @@
 4. The Air Force's 1997 report addresses later body narratives by associating them with high-altitude dummy operations and separate 1956 and 1959 accidents. Those are documented later events and an official source analysis; they do not independently prove why every later witness made a claim.
 5. NARA states that it has been unable to locate Project Blue Book documentation discussing the 1947 Roswell incident. The absence is bounded by the described holdings and search statement.
 6. The FBI's Hottel memo is an authentic FBI record, but the FBI describes it as an uninvestigated second- or third-hand report and says there is no reason to connect it to Roswell.
+7. NARA's RG 341 catalogue identifies 135 file units in the Roswell Report Source Files series. Ten relevant child units checked in this round list 912 digitized TIFF objects, creating direct archival routes for page-level review. This is catalogue/access evidence only; no child TIFF is upgraded to inspected-document evidence by the mapping itself.
 
 ### Counts in this release
 
@@ -31,6 +32,7 @@
 | Claims in the claim register | 27 | One proposition per CLM row; dependent restatements are not double-counted |
 | Explicit unresolved gaps | 18 | GAP-001 through GAP-018 |
 | Leads / next actions | 15 | LEAD-001 through LEAD-015 |
+| Source-register rows | 34 | Stable DOC rows; catalogue-only child routes are not automatically counted as additional primary/official documents |
 
 ### Current conclusion boundary
 
@@ -60,6 +62,8 @@ The strongest public record supports: (a) a reported recovery of unusual-looking
 - **Verified reproduction:** The reproduced text/image is available and attributable, but the original archival custody or complete issue has not been independently verified.
 - **Located, not independently inspected:** The item is identified by an official report or catalogue, but its underlying digital object has not yet been read or compared.
 - **Unresolved:** The question remains open because the needed primary record is missing, inaccessible, or not yet located.
+
+Catalogue metadata and a listed digital object establish an archival access route. They do not, without page-level inspection, establish what the object says or whether it resolves a claim.
 
 ### 1.3 Source dependence
 
@@ -481,6 +485,27 @@ This is a bounded official archival statement. It does not say that no Roswell-r
 
 These collections document the Air Force's later research process, source interviews, recordings, images, and reports. They should not be mistaken for a 1947 Roswell case file.
 
+### 23.3 RG 341 child-record map — catalogue pass
+
+The NARA catalogue record for [Roswell Report Source Files, NAID 17618564](https://catalog.archives.gov/id/17618564) places the series in Record Group 341, dates it 1987–1996 while noting that it contains records dating back to 1946, and reports 135 file units. The series-level metadata describes 4 linear feet 10 inches across textual, photographic, magnetic, bound-volume, slide, and artifact holdings; it also warns that some records may require FOIA (b)(6) personal-information screening and that some or all records may be subject to copyright restrictions. The series is arranged by subject.
+
+The following ten child records were identified because they bear directly on the report, its appendices, the cited balloon-flight material, newspaper reproductions, or named witnesses. NARA's catalogue lists the following digital-object counts:
+
+| Source ID | NARA child record | Direct catalogue route | Listed digital objects | Round status |
+|---|---|---|---:|---|
+| DOC-NARA-007 | Report of Air Force Research Regarding the “Roswell Incident” (1 of 2), NAID 40989297 | [NARA 40989297](https://catalog.archives.gov/id/40989297) | 192 TIFFs | Catalogue metadata verified; page review pending |
+| DOC-NARA-008 | Report of Air Force Research Regarding the “Roswell Incident” (2 of 2), NAID 40989298 | [NARA 40989298](https://catalog.archives.gov/id/40989298) | 180 TIFFs | Catalogue metadata verified; page review pending |
+| DOC-NARA-009 | Appendices (1 of 3), NAID 40989299 | [NARA 40989299](https://catalog.archives.gov/id/40989299) | 179 TIFFs | Catalogue metadata verified; page review pending |
+| DOC-NARA-010 | UFO File (2 of 2), NAID 40989310 | [NARA 40989310](https://catalog.archives.gov/id/40989310) | 247 TIFFs | Catalogue metadata verified; page review pending |
+| DOC-NARA-011 | Summary of Balloon Flights: Part A (2 of 3), NAID 40989261 | [NARA 40989261](https://catalog.archives.gov/id/40989261) | 41 TIFFs | Catalogue metadata verified; relevance/page sequence pending |
+| DOC-NARA-012 | Summary of Balloon Flights: Part B (3 of 3), NAID 40989262 | [NARA 40989262](https://catalog.archives.gov/id/40989262) | 24 TIFFs | Catalogue metadata verified; relevance/page sequence pending |
+| DOC-NARA-013 | Newspaper Articles, NAID 40989286 | [NARA 40989286](https://catalog.archives.gov/id/40989286) | 29 TIFFs | Catalogue metadata verified; issue/page identification pending |
+| DOC-NARA-014 | Dennis, Glenn, NAID 40989223 | [NARA 40989223](https://catalog.archives.gov/id/40989223) | 14 TIFFs | Catalogue metadata verified; page review pending |
+| DOC-NARA-015 | Cavitt, Sheridan W., NAID 40989225 | [NARA 40989225](https://catalog.archives.gov/id/40989225) | 4 TIFFs | Catalogue metadata verified; page review pending |
+| DOC-NARA-016 | Trakowski, Albert C., NAID 40989248 | [NARA 40989248](https://catalog.archives.gov/id/40989248) | 2 TIFFs | Catalogue metadata verified; page review pending |
+
+The child records checked in this round were catalogued as unrestricted at the file-unit level, but that does not override the series-level privacy and copyright notices. The listed TIFF counts are catalogue metadata, not a claim that every image is legible, complete, or relevant. For example, the catalogue exposes a [first TIFF for NAID 40989297](https://catalog.archives.gov/medialz/dc-metro/rg-341/17618564/40989297-001/40989297-001-0001.tif) and a [first TIFF for NAID 40989286](https://catalog.archives.gov/medialz/dc-metro/rg-341/17618564/40989286-001/40989286-001-0001.tif); no page-level proposition is based on those links in this round.
+
 ---
 
 ## 24. People register
@@ -491,7 +516,7 @@ These collections document the Air Force's later research process, source interv
 | P-002 | Vernon Brazel | Child named in rancher account | DOC-1947-004 | Named in reproduced report |
 | P-003 | Betty Brazel Schreiber | Later family affidavit | DOC-1995-001, p. 22 | Later testimony |
 | P-004 | Jesse A. Marcel | 509th intelligence officer | DOC-1947-003/004; DOC-1995-001 | Contemporary role; later claims |
-| P-005 | Sheridan D. Cavitt | CIC officer/recovery witness | DOC-1995-001, pp. 23–24 | 1994 sworn statement/interview |
+| P-005 | Sheridan D. Cavitt | CIC officer/recovery witness | DOC-1995-001, pp. 23–24; DOC-NARA-015 | 1994 statement; NARA catalogue route pending page review |
 | P-006 | Lewis Rickett | CIC personnel associated with recovery | DOC-1995-001, pp. 23, 31 | Later official account |
 | P-007 | William H. Blanchard | 509th commander | DOC-1947-001; DOC-1995-001 | Contemporary role |
 | P-008 | Walter G. Haut | Roswell public information officer | DOC-1947-001; DOC-1995-001 | Contemporary role |
@@ -500,14 +525,14 @@ These collections document the Air Force's later research process, source interv
 | P-011 | Albert P. Crary | Mogul field operations participant | DOC-1995-001, pp. 25–27 | Journal used retrospectively |
 | P-012 | Charles B. Moore | NYU Mogul engineer | DOC-1995-001, pp. 25–29 | Interview/sworn statement |
 | P-013 | Athelstan F. Spilhaus | NYU Mogul research director | DOC-1995-001, pp. 25–27 | Interview/sworn statement |
-| P-014 | Albert C. Trakowski | Mogul military project officer | DOC-1995-001, pp. 25–29 | Interview/sworn statement |
+| P-014 | Albert C. Trakowski | Mogul military project officer | DOC-1995-001, pp. 25–29; DOC-NARA-016 | Interview/sworn statement; NARA catalogue route pending page review |
 | P-015 | Marcellus Duffy | Former Mogul officer at Wright Field | DOC-1995-001, pp. 27–29 | Later reported conversation |
 | P-016 | James McAndrew | Air Force researcher | DOC-1995-001, attachment 32 | Official report author |
 | P-017 | Richard L. Weaver | Air Force researcher/author | DOC-1995-001 | Official report author |
 | P-018 | Steven H. Schiff | Congressman who requested inquiry | DOC-1995-003 | Official audit context |
 | P-019 | Sheila E. Widnall | Secretary of the Air Force | DOC-NARA-001; DOC-1995-001 | Official search context |
 | P-020 | James Ragsdale | Later alleged crash-site witness | DOC-1997-001, pp. 74–93 | Testimony; disputed dating |
-| P-021 | W. Glenn Dennis | Later hospital/body witness | DOC-1997-001, pp. 94–101 | Testimony; later account |
+| P-021 | W. Glenn Dennis | Later hospital/body witness | DOC-1997-001, pp. 94–101; DOC-NARA-014 | Testimony; NARA catalogue route pending page review |
 | P-022 | Frank B. Nordstrom | Later hospital staffing comparison | DOC-1997-001, pp. 85–91 | Official date-control research |
 | P-023 | Joseph W. Kittinger Jr. | 1959 balloon program participant | DOC-1997-001, pp. 102–121; DOC-NARA-006 | Later accident context |
 | P-024 | William Kaufman | 1959 balloon program participant | DOC-1997-001, pp. 102–121 | Later accident context |
@@ -607,20 +632,20 @@ Institutional association is not evidence of culpability or participation in a c
 |---|---|---|---|
 | GAP-001 | Complete original 8 July RAAF press release and release log | Identifies wording, issuer, and timing | Contemporary text is reproduced; original administrative copy not located |
 | GAP-002 | Authenticated full 9 July Roswell Daily Record issue | Tests Brazel/Ramey wording and page context | Not independently confirmed |
-| GAP-003 | Original 509th/RAAF history custody and full scan | Tests omissions and certification | Quoted/reproduced by GAO; direct custody copy not inspected |
-| GAP-004 | FBI teletype original image and routing metadata | Tests exact wording and chain | GAO authenticates; direct FBI scan route needs page-level capture |
-| GAP-005 | Fort Worth-to-Wright Field receipt/transfer record | Reconstructs chain of custody | Not located in GAO search |
+| GAP-003 | Original 509th/RAAF history custody and full scan | Tests omissions and certification | Quoted/reproduced by GAO; NARA report/appendix file units are now mapped, but the relevant page and custody sequence remain unreviewed |
+| GAP-004 | FBI teletype original image and routing metadata | Tests exact wording and chain | GAO authenticates; NARA appendix route is now available, but page-level capture and routing metadata remain pending |
+| GAP-005 | Fort Worth-to-Wright Field receipt/transfer record | Reconstructs chain of custody | NARA report, appendix, and UFO-file routes are mapped; no receipt or transfer record has yet been identified |
 | GAP-006 | RAAF outgoing messages for July 1947 | Could show orders or coordination | GAO says broader range was destroyed |
 | GAP-007 | RAAF administrative records, March 1945–December 1949 | Could show activity/logistics | GAO says destroyed |
-| GAP-008 | 1947 Army/Air Force balloon launch and recovery logs | Tests Flight 4 and alternative flights | Partially described; direct originals not inspected |
-| GAP-009 | Crary journal original and complete pages | Core Flight 4 evidence | Cited by Air Force; independent custody/scan verification pending |
-| GAP-010 | NYU Progress/Technical Reports underlying Flight 4 | Tests flight accounting and configurations | Cited/reproduced in official report; underlying set not independently inspected |
+| GAP-008 | 1947 Army/Air Force balloon launch and recovery logs | Tests Flight 4 and alternative flights | NARA Summary of Balloon Flights child units are mapped and digitized; direct page inspection and completeness review remain pending |
+| GAP-009 | Crary journal original and complete pages | Core Flight 4 evidence | Cited by Air Force; related NARA flight-summary routes are mapped, but Crary-specific identity, custody, and complete pages remain unconfirmed |
+| GAP-010 | NYU Progress/Technical Reports underlying Flight 4 | Tests flight accounting and configurations | Cited/reproduced in official report; NARA flight-summary routes are available, but the underlying NYU set is not yet independently inspected |
 | GAP-011 | 1947 weather and trajectory data | Tests possible landing area | Air Force inference exists; reproducible model not yet built |
-| GAP-012 | Original 10 July Alamogordo Daily News issue | Tests staged-cover-story inference | Attachment reproduction; original custody not verified |
+| GAP-012 | Original 10 July Alamogordo Daily News issue | Tests staged-cover-story inference | Attachment reproduction; NARA Newspaper Articles file is now mapped, but issue identity and original custody are not yet verified |
 | GAP-013 | 1956 KC-97 crash and medical records | Tests hospital-body conflation | Officially cited; direct accident/medical records pending |
 | GAP-014 | 1959 balloon mishap full accident and clinical records | Tests later witness chronology | NARA interview route exists; full underlying file not reviewed |
 | GAP-015 | Earliest body claim and witness chronology | Tests when the body narrative arose | Air Force gives a late-1970s framework; independent source audit pending |
-| GAP-016 | Original later affidavits/interview recordings | Tests transcription and context | Some are in NARA RG 341 collections; item-level review pending |
+| GAP-016 | Original later affidavits/interview recordings | Tests transcription and context | NARA Glenn Dennis, Sheridan Cavitt, and Albert Trakowski file units are now mapped and digitized; item-level page review remains pending, as do related audiovisual records |
 | GAP-017 | Any physical material, laboratory report, or authenticated specimen | Directly tests material identity | None located in inspected public record |
 | GAP-018 | Alleged intimidation/security-oath records | Tests cover-up proposition | No affirmative record located; negative search is not proof of absence |
 
@@ -647,6 +672,17 @@ The GAO retention findings are a documented limitation, not a blank cheque for a
 - [Project Blue Book finding aid and Roswell statement](https://www.archives.gov/research/military/air-force/ufos.html)
 - [NARA UFO/Roswell article](https://www.archives.gov/news/articles/do-records-show-proof-of-ufos)
 - [Roswell Report Source Files, NAID 17618564](https://catalog.archives.gov/id/17618564)
+- [NARA catalogue API documentation](https://catalog.archives.gov/api/v2/swagger.json)
+- [Report of Air Force Research, part 1, NAID 40989297](https://catalog.archives.gov/id/40989297)
+- [Report of Air Force Research, part 2, NAID 40989298](https://catalog.archives.gov/id/40989298)
+- [Appendices, part 1, NAID 40989299](https://catalog.archives.gov/id/40989299)
+- [UFO File, part 2, NAID 40989310](https://catalog.archives.gov/id/40989310)
+- [Summary of Balloon Flights, part A, NAID 40989261](https://catalog.archives.gov/id/40989261)
+- [Summary of Balloon Flights, part B, NAID 40989262](https://catalog.archives.gov/id/40989262)
+- [Newspaper Articles, NAID 40989286](https://catalog.archives.gov/id/40989286)
+- [Glenn Dennis file, NAID 40989223](https://catalog.archives.gov/id/40989223)
+- [Sheridan Cavitt file, NAID 40989225](https://catalog.archives.gov/id/40989225)
+- [Albert Trakowski file, NAID 40989248](https://catalog.archives.gov/id/40989248)
 - [Moving Images, NAID 566658](https://catalog.archives.gov/id/566658)
 - [Sound Recordings, NAID 566843](https://catalog.archives.gov/id/566843)
 - [NARA 2014 Roswell Reports article](https://unwritten-record.blogs.archives.gov/2014/07/07/the-roswell-reports-what-crashed-in-the-desert)
@@ -684,6 +720,16 @@ These are access routes, not all verified primary custody. The index deliberatel
 | DOC-NARA-004 | Moving Images Relating to “The Roswell Reports,” NAID 566658 | Archival series description | A / official record object | [NARA Catalog](https://catalog.archives.gov/id/566658) | Verified catalogue metadata; not counted in primary/official document total |
 | DOC-NARA-005 | Sound Recordings Relating to “The Roswell Reports,” NAID 566843 | Archival series description | A / official record object | [NARA Catalog](https://catalog.archives.gov/id/566843) | Verified catalogue metadata; not counted in primary/official document total |
 | DOC-NARA-006 | NARA, “The Roswell Reports: What crashed in the desert?”, 7 Jul 2014 | Official archival article | A/O | [NARA Unwritten Record](https://unwritten-record.blogs.archives.gov/2014/07/07/the-roswell-reports-what-crashed-in-the-desert) | Verified archival context; not counted in primary/official document total |
+| DOC-NARA-007 | Report of Air Force Research Regarding the “Roswell Incident” (1 of 2), NAID 40989297 | NARA file unit with digitized TIFF objects | A / official record object | [NARA Catalog](https://catalog.archives.gov/id/40989297) | Verified catalogue metadata; 192 TIFFs listed; page inspection pending; not counted as an additional inspected document |
+| DOC-NARA-008 | Report of Air Force Research Regarding the “Roswell Incident” (2 of 2), NAID 40989298 | NARA file unit with digitized TIFF objects | A / official record object | [NARA Catalog](https://catalog.archives.gov/id/40989298) | Verified catalogue metadata; 180 TIFFs listed; page inspection pending; not counted as an additional inspected document |
+| DOC-NARA-009 | Appendices (1 of 3), NAID 40989299 | NARA file unit with digitized TIFF objects | A / official record object | [NARA Catalog](https://catalog.archives.gov/id/40989299) | Verified catalogue metadata; 179 TIFFs listed; page inspection pending; not counted as an additional inspected document |
+| DOC-NARA-010 | UFO File (2 of 2), NAID 40989310 | NARA file unit with digitized TIFF objects | A / official record object | [NARA Catalog](https://catalog.archives.gov/id/40989310) | Verified catalogue metadata; 247 TIFFs listed; page inspection pending; not counted as an additional inspected document |
+| DOC-NARA-011 | Summary of Balloon Flights: Part A (2 of 3), NAID 40989261 | NARA file unit with digitized TIFF objects | A / official record object | [NARA Catalog](https://catalog.archives.gov/id/40989261) | Verified catalogue metadata; 41 TIFFs listed; page relevance and sequence pending; not counted as an additional inspected document |
+| DOC-NARA-012 | Summary of Balloon Flights: Part B (3 of 3), NAID 40989262 | NARA file unit with digitized TIFF objects | A / official record object | [NARA Catalog](https://catalog.archives.gov/id/40989262) | Verified catalogue metadata; 24 TIFFs listed; page relevance and sequence pending; not counted as an additional inspected document |
+| DOC-NARA-013 | Newspaper Articles, NAID 40989286 | NARA file unit with digitized TIFF objects | A / official record object | [NARA Catalog](https://catalog.archives.gov/id/40989286) | Verified catalogue metadata; 29 TIFFs listed; issue/page identification pending; not counted as an additional inspected document |
+| DOC-NARA-014 | Dennis, Glenn, NAID 40989223 | NARA witness file unit with digitized TIFF objects | A / official record object | [NARA Catalog](https://catalog.archives.gov/id/40989223) | Verified catalogue metadata; 14 TIFFs listed; page inspection pending; not counted as an additional inspected document |
+| DOC-NARA-015 | Cavitt, Sheridan W., NAID 40989225 | NARA witness file unit with digitized TIFF objects | A / official record object | [NARA Catalog](https://catalog.archives.gov/id/40989225) | Verified catalogue metadata; 4 TIFFs listed; page inspection pending; not counted as an additional inspected document |
+| DOC-NARA-016 | Trakowski, Albert C., NAID 40989248 | NARA witness file unit with digitized TIFF objects | A / official record object | [NARA Catalog](https://catalog.archives.gov/id/40989248) | Verified catalogue metadata; 2 TIFFs listed; page inspection pending; not counted as an additional inspected document |
 | DOC-AF-001 | Official Air Force Roswell Report landing page | Official summary | O | [af.mil](https://www.af.mil/The-Roswell-Report) | **Verified** |
 | DOC-MOGUL-001 | NYU/Watson Laboratory reports, Crary journal, and Mogul records cited in DOC-1995-001 | Technical/archival sources | P/O | DOC-1995-001, pp. 25–29 and attachments 19–27 | Located, not independently inspected |
 | DOC-DUMMY-001 | High Altitude Balloon Dummy Drops, Parts I–II | Official technical reports cited by DOC-1997-001 | P/O | DOC-1997-001, pp. 21–73 and notes 42–62 | Located through official report; underlying copies pending |
@@ -693,7 +739,7 @@ These are access routes, not all verified primary custody. The index deliberatel
 
 ### 30.1 Verified count reconciliation
 
-The 12-count dashboard includes DOC-1947-001, DOC-1947-002, DOC-1947-005, DOC-1995-001, DOC-1995-002, DOC-1995-003, DOC-1997-001, DOC-1950-001, DOC-NARA-001, DOC-NARA-002, DOC-NARA-003, and DOC-AF-001. DOC-1950-002 and DOC-NARA-004 through DOC-NARA-006 are retained as verified interpretation, catalogue, or archival-context records but are not counted as additional primary/official documents for this release; the count is intentionally conservative.
+The 12-count dashboard includes DOC-1947-001, DOC-1947-002, DOC-1947-005, DOC-1995-001, DOC-1995-002, DOC-1995-003, DOC-1997-001, DOC-1950-001, DOC-NARA-001, DOC-NARA-002, DOC-NARA-003, and DOC-AF-001. DOC-1950-002 and DOC-NARA-004 through DOC-NARA-016 are retained as verified interpretation, catalogue, or archival-context records but are not counted as additional primary/official documents for this release; the count is intentionally conservative. DOC-NARA-007 through DOC-NARA-016 are child-unit navigation targets identified from the series catalogue, not ten independently inspected documents.
 
 ### 30.2 Source quality note
 
@@ -715,6 +761,7 @@ The two reports and GAO report are authoritative for what their authors searched
 - Official explanations, contemporary facts, testimony, mediated reproductions, hypotheses, and unverified allegations are labeled separately.
 - No unsupported quotation is presented as a primary record.
 - No unverified 9 July original scan, medical file, physical specimen, or Flight 4 launch log is represented as inspected.
+- NARA RG 341 series metadata and ten relevant child-unit catalogue records were checked; their listed TIFF counts are recorded without treating any child page as inspected evidence.
 - All cited web links use direct official, archival, or clearly identified reproduction routes.
 
 ### 31.2 Change log
@@ -723,6 +770,7 @@ The two reports and GAO report are authoritative for what their authors searched
 |---|---|
 | 14 Dec 2026 | Initial public repository and single-file index created |
 | 14 Dec 2026 | Added GAO two-record finding, retention caveats, Air Force 1995/1997 reports, FBI Hottel boundary, NARA Blue Book statement, source register, people/claim/gap/lead registers |
+| 14 Dec 2026 | Mapped NARA RG 341 Roswell Report Source Files series and ten digitized child units; recorded catalogue-only status, direct routes, object counts, gap updates, and page-level review tasks |
 
 ### 31.3 Reproducibility note
 
@@ -737,12 +785,12 @@ The research baseline included the official web pages and searchable text mirror
 | LEAD-001 | Obtain an authenticated full 9 July 1947 Roswell Daily Record scan through the city/newspaper archive or a library microfilm repository | DOC-1947-004; GAP-002 | High |
 | LEAD-002 | Obtain the original or certified copy of the July 1947 combined 509th/RAAF history and its cover/certification page | DOC-1947-001; GAP-003 | High |
 | LEAD-003 | Capture the FBI teletype scan with page metadata, routing marks, and repository identifier | DOC-1947-002; GAP-004 | High |
-| LEAD-004 | Search NARA RG 341 source files for the original teletype, history, press materials, and transfer records | DOC-NARA-003; GAP-004/005 | High |
-| LEAD-005 | Request Air Force/NARA catalog-level identifiers for Crary journal pages used in the Flight 4 conclusion | DOC-MOGUL-001; GAP-009 | High |
+| LEAD-004 | Inspect the mapped NARA RG 341 report, appendix, UFO-file, and newspaper child units for the original teletype, history, press materials, and transfer records | DOC-NARA-007–010, DOC-NARA-013; GAP-003/004/005/012 | High |
+| LEAD-005 | Compare the NARA balloon-flight summaries with the Air Force Flight 4 account and seek catalog-level identifiers for Crary journal pages | DOC-NARA-011/012; DOC-MOGUL-001; GAP-008/009/010 | High |
 | LEAD-006 | Retrieve the complete NYU technical/progress report set and compare flight tables with the Air Force report | DOC-MOGUL-001; GAP-010 | High |
 | LEAD-007 | Build a transparent June–July 1947 wind/trajectory model with assumptions and uncertainty bands | CLM-011; GAP-011 | Medium |
 | LEAD-008 | Inspect the 10 July Alamogordo newspaper original and identify the photographers, officers, and publication chain | DOC-1947-006; GAP-012 | Medium |
-| LEAD-009 | Review NARA audiovisual item records and transcripts for Cavitt, Moore, Trakowski, Dennis, Fulgham, and other interviewees | DOC-NARA-004/005; GAP-016 | High |
+| LEAD-009 | Review the NARA digitized Cavitt, Trakowski, and Dennis files, then audiovisual item records and transcripts for those and other interviewees | DOC-NARA-014–016; DOC-NARA-004/005; GAP-016 | High |
 | LEAD-010 | Obtain direct archival records for the 1956 KC-97 accident and compare dates, names, and hospital descriptions | DOC-ACCIDENT-001; GAP-013 | Medium |
 | LEAD-011 | Obtain the complete 1959 accident/clinical record set and preserve a page-level provenance ledger | DOC-ACCIDENT-002; GAP-014 | Medium |
 | LEAD-012 | Audit the earliest published body claims, separating first-hand, second-hand, and anonymous sources | CLM-014/025; GAP-015 | High |
