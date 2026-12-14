@@ -2,7 +2,7 @@
 **Project:** Roswell incident historical investigation
 **Repository:** Nortaq-PlayNexus/roswell-incident-investigation
 **Canonical file:** MASTER_INVESTIGATION_INDEX.md
-**Status:** Catalogue expansion round; evidence register and research roadmap
+**Status:** Catalogue expansion round; Crary finding-aid route added; evidence register and research roadmap
 **Last updated:** 14 December 2026
 **Handling:** Public historical research index; preserve provenance, uncertainty, privacy, and source dependence.
 
@@ -20,7 +20,8 @@
 4. The Air Force's 1997 report addresses later body narratives by associating them with high-altitude dummy operations and separate 1956 and 1959 accidents. Those are documented later events and an official source analysis; they do not independently prove why every later witness made a claim.
 5. NARA states that it has been unable to locate Project Blue Book documentation discussing the 1947 Roswell incident. The absence is bounded by the described holdings and search statement.
 6. The FBI's Hottel memo is an authentic FBI record, but the FBI describes it as an uninvestigated second- or third-hand report and says there is no reason to connect it to Roswell.
-7. NARA's RG 341 catalogue identifies 135 file units in the Roswell Report Source Files series. Ten relevant child units checked in the catalogue pass list 912 digitized TIFF objects. Page-level extracted text has now been inspected for cited pages in the report, appendix, and selected balloon-summary units; the remaining mapped child units remain catalogue-only, and no page-level inspection changes the underlying evidentiary classifications by itself.
+7. NARA's RG 341 catalogue identifies 135 file units in the Roswell Report Source Files series. Ten relevant child units checked in the catalogue pass list 912 digitized TIFF objects. Page-level extracted text has now been inspected for cited pages in the report, appendix, and selected balloon-summary units; the remaining mapped child units remain without page-level inspection, and no page-level inspection changes the underlying evidentiary classifications by itself.
+8. NARA's current catalogue identifies the Albert P. Crary Papers collection (NAID 18541094) and its Personal Papers series (NAID 18542824, collection identifier XAPC, HMS/MLR entry A1 124). The series metadata describes 1948–1959 paper records and diaries containing Air Force Cambridge Research Center entries, but this is a finding-aid/access route, not inspection of the 1947 journal cited by the Air Force.
 
 ### Counts in this release
 
@@ -32,7 +33,7 @@
 | Claims in the claim register | 27 | One proposition per CLM row; dependent restatements are not double-counted |
 | Explicit unresolved gaps | 18 | GAP-001 through GAP-018 |
 | Leads / next actions | 15 | LEAD-001 through LEAD-015 |
-| Source-register rows | 34 | Stable DOC rows; catalogue-only child routes are not automatically counted as additional primary/official documents |
+| Source-register rows | 35 | Stable DOC rows; catalogue-only routes are not automatically counted as additional primary/official documents |
 
 ### Current conclusion boundary
 
@@ -169,6 +170,7 @@ For every item, ask:
 
 - The combined 509th/RAAF history and FBI teletype are independently identified in GAO, but the copies available through later websites are often reproductions of the GAO appendices.
 - The NYU Flight 4 record is described through the Air Force report's use of Crary's journal and NYU technical material. The index therefore labels the Flight 4 conclusion as official retrospective inference, not as an independently inspected launch log.
+- The current NARA Crary route is a collection/series description. Its mention of diaries and Air Force Cambridge Research Center entries does not establish that the specific 1947 journal used by the Air Force report is present, complete, or inspected; the current response does not explicitly attach the route to RG 401.
 - The July 8 newspaper scan is a useful contemporary reproduction, but Wikimedia's description points to commercial/reproduced copies rather than a verified newspaper archive custody chain.
 - Later books and websites that repeat the same quotation do not create independent corroboration.
 
@@ -400,6 +402,8 @@ The Air Force report states that NYU Flight 4 was launched on 4 June 1947, was n
 
 The NARA digitized report makes the dependency visible at page level: digital p. 17 (object 311172298) describes unlogged service flights and gaps for Flights 2–4; digital p. 18 (object 311172299) attributes the June 4, 1947 launch and non-recovery to A.P. Crary's professional journal and calls the Roswell match “very probable”; digital p. 19 (object 311172300) says the journal came from Crary's widow and identifies the Air Force's archival follow-up. The report's attachment list at digital pp. 22–23 (objects 311172303–311172304) names the NYU flight log summary as attachment 27. A records-searched list at digital p. 98 (object 311172379) gives a further lead formatted as Record Group 401, entry 124, box 1, “A.P. Crary Papers,” NARA DC. These pages establish what the Air Force relied upon and where it said related material was located; they do not constitute an independent inspection of the Crary journal or a contemporaneous record labeling the Foster Ranch debris “Flight 4.”
 
+A current NARA catalogue search now provides a more precise access route: collection [Albert P. Crary Papers, NAID 18541094](https://catalog.archives.gov/id/18541094), collection identifier `XAPC`, and series [Personal Papers, NAID 18542824](https://catalog.archives.gov/id/18542824), identified as HMS/MLR entry `A1 124`. The series metadata describes one standard Letter Archives Box / 5 linear inches of paper records at College Park, dates the series 1948–1959, marks access and use unrestricted, and says that the papers include diaries with detailed entries about Crary's activities as a U.S. Air Force Cambridge Research Center project scientist. The public series record exposes no digital journal pages. The inspected catalogue metadata does not explicitly attach this current route to RG 401; therefore it is recorded as a related finding-aid lead, not as proof that the specific 1947 journal cited by the Air Force is present, complete, or inspected.
+
 **Classification:** H / official retrospective hypothesis, not verified as a primary 1947 identification.
 
 ---
@@ -487,6 +491,9 @@ This is a bounded official archival statement. It does not say that no Roswell-r
 ### 23.2 NARA Roswell collections
 
 - [Roswell Report Source Files, 1987–1996, NAID 17618564](https://catalog.archives.gov/id/17618564)
+- [Albert P. Crary Papers, collection NAID 18541094](https://catalog.archives.gov/id/18541094)
+- [Personal Papers, Crary series NAID 18542824](https://catalog.archives.gov/id/18542824)
+- [NARA guide to donated materials](https://www.archives.gov/research/guide-fed-records/index-numeric/alpha_list_donated_materials.html)
 - [Moving Images Relating to “The Roswell Reports,” 1946–1996, NAID 566658](https://catalog.archives.gov/id/566658)
 - [Sound Recordings Relating to “The Roswell Reports,” 1991–1996, NAID 566843](https://catalog.archives.gov/id/566843)
 - [NARA article: The Roswell Reports](https://unwritten-record.blogs.archives.gov/2014/07/07/the-roswell-reports-what-crashed-in-the-desert)
@@ -515,6 +522,12 @@ The following ten child records were identified because they bear directly on th
 
 The child records checked in this round were catalogued as unrestricted at the file-unit level, but that does not override the series-level privacy and copyright notices. The listed TIFF counts are catalogue metadata, not a claim that every image is legible, complete, or relevant. For example, the catalogue exposes a [first TIFF for NAID 40989297](https://catalog.archives.gov/medialz/dc-metro/rg-341/17618564/40989297-001/40989297-001-0001.tif) and a [first TIFF for NAID 40989286](https://catalog.archives.gov/medialz/dc-metro/rg-341/17618564/40989286-001/40989286-001-0001.tif). The page-level propositions added below rely on extracted-text returns identified by object IDs, not visual interpretation of these sample images.
 
+### 23.4 Albert P. Crary catalogue route — finding-aid pass
+
+The current NARA catalogue describes the `XAPC` collection as **Albert P. Crary Papers** (NAID 18541094) and its `Personal Papers` series as NAID 18542824. The series record gives the variant control number `A1 124` / “Papers Of Albert P. Crary (1948–1959),” identifies one standard Letter Archives Box containing five linear inches of paper, and describes diaries with detailed Air Force Cambridge Research Center entries. These are official catalogue and custody-description facts (classification A), not page-level evidence from a journal.
+
+This route is related to, but not equated with, the Air Force report's “RG 401, entry 124, box 1” citation at NAID 40989297, digital p. 98 (object 311172379). The current catalogue response did not explicitly return a Record Group 401 assignment, and no 1947 journal page, box inventory, transfer record, or complete custody chain was inspected. The route therefore narrows the next archival request without resolving the Flight 4 proposition.
+
 ---
 
 ## 24. People register
@@ -531,7 +544,7 @@ The child records checked in this round were catalogued as unrestricted at the f
 | P-008 | Walter G. Haut | Roswell public information officer | DOC-1947-001; DOC-1995-001 | Contemporary role |
 | P-009 | Roger M. Ramey | Eighth Air Force commander | DOC-1947-004/005; DOC-1995-001 | Contemporary role |
 | P-010 | Irving Newton | Fort Worth weather officer | DOC-1995-001, pp. 23–24 | 1994 sworn statement |
-| P-011 | Albert P. Crary | Mogul field operations participant | DOC-1995-001, pp. 25–27 | Journal used retrospectively |
+| P-011 | Albert P. Crary | Mogul field operations participant | DOC-1995-001, pp. 25–27; DOC-NARA-017 | Journal used retrospectively; current NARA route is a finding aid, not journal inspection |
 | P-012 | Charles B. Moore | NYU Mogul engineer | DOC-1995-001, pp. 25–29 | Interview/sworn statement |
 | P-013 | Athelstan F. Spilhaus | NYU Mogul research director | DOC-1995-001, pp. 25–27 | Interview/sworn statement |
 | P-014 | Albert C. Trakowski | Mogul military project officer | DOC-1995-001, pp. 25–29; DOC-NARA-016 | Interview/sworn statement; NARA catalogue route pending page review |
@@ -647,7 +660,7 @@ Institutional association is not evidence of culpability or participation in a c
 | GAP-006 | RAAF outgoing messages for July 1947 | Could show orders or coordination | GAO says broader range was destroyed |
 | GAP-007 | RAAF administrative records, March 1945–December 1949 | Could show activity/logistics | GAO says destroyed |
 | GAP-008 | 1947 Army/Air Force balloon launch and recovery logs | Tests Flight 4 and alternative flights | NARA report/appendix and balloon-summary OCR were inspected in selected pages; the checked material does not independently supply a 4 June 1947 Flight 4 launch/recovery log |
-| GAP-009 | Crary journal original and complete pages | Core Flight 4 evidence | NARA report page 98 identifies a lead as RG 401, entry 124, box 1, A.P. Crary Papers; the journal itself and its complete custody chain remain uninspected |
+| GAP-009 | Crary journal original and complete pages | Core Flight 4 evidence | NARA report page 98 identifies a lead as RG 401, entry 124, box 1, A.P. Crary Papers. Current NARA catalogue records identify collection NAID 18541094 / series NAID 18542824 and describe diaries, but the specific journal, complete pages, and custody chain remain uninspected |
 | GAP-010 | NYU Progress/Technical Reports underlying Flight 4 | Tests flight accounting and configurations | NARA Appendix 1 pages 85–99 expose extracted text from later NYU technical material, including service-flight procedures and a flight table; the complete underlying set and a Flight 4-specific page remain uninspected |
 | GAP-011 | 1947 weather and trajectory data | Tests possible landing area | NARA balloon-summary pages provide later climatology/trajectory context, not a 1947 weather reconstruction; reproducible model not yet built |
 | GAP-012 | Original 10 July Alamogordo Daily News issue | Tests staged-cover-story inference | Attachment reproduction; NARA Newspaper Articles file is now mapped, but issue identity and original custody are not yet verified |
@@ -739,6 +752,7 @@ These are access routes, not all verified primary custody. The index deliberatel
 | DOC-NARA-014 | Dennis, Glenn, NAID 40989223 | NARA witness file unit with digitized TIFF objects | A / official record object | [NARA Catalog](https://catalog.archives.gov/id/40989223) | Verified catalogue metadata; 14 TIFFs listed; page inspection pending; not counted as an additional inspected document |
 | DOC-NARA-015 | Cavitt, Sheridan W., NAID 40989225 | NARA witness file unit with digitized TIFF objects | A / official record object | [NARA Catalog](https://catalog.archives.gov/id/40989225) | Verified catalogue metadata; 4 TIFFs listed; page inspection pending; not counted as an additional inspected document |
 | DOC-NARA-016 | Trakowski, Albert C., NAID 40989248 | NARA witness file unit with digitized TIFF objects | A / official record object | [NARA Catalog](https://catalog.archives.gov/id/40989248) | Verified catalogue metadata; 2 TIFFs listed; page inspection pending; not counted as an additional inspected document |
+| DOC-NARA-017 | Albert P. Crary Papers, collection NAID 18541094; Personal Papers series, NAID 18542824 | Official catalogue/finding aid | A / official | [NARA collection](https://catalog.archives.gov/id/18541094); [NARA series](https://catalog.archives.gov/id/18542824); [NARA donated-materials guide](https://www.archives.gov/research/guide-fed-records/index-numeric/alpha_list_donated_materials.html) | **Verified catalogue/finding-aid route**; series metadata inspected; no 1947 journal page or digital object inspected; not counted in primary/official document total |
 | DOC-AF-001 | Official Air Force Roswell Report landing page | Official summary | O | [af.mil](https://www.af.mil/The-Roswell-Report) | **Verified** |
 | DOC-MOGUL-001 | NYU/Watson Laboratory reports, Crary journal, and Mogul records cited in DOC-1995-001 | Technical/archival sources | P/O | DOC-1995-001, pp. 25–29 and attachments 19–27 | Located, not independently inspected |
 | DOC-DUMMY-001 | High Altitude Balloon Dummy Drops, Parts I–II | Official technical reports cited by DOC-1997-001 | P/O | DOC-1997-001, pp. 21–73 and notes 42–62 | Located through official report; underlying copies pending |
@@ -748,7 +762,7 @@ These are access routes, not all verified primary custody. The index deliberatel
 
 ### 30.1 Verified count reconciliation
 
-The 12-count dashboard includes DOC-1947-001, DOC-1947-002, DOC-1947-005, DOC-1995-001, DOC-1995-002, DOC-1995-003, DOC-1997-001, DOC-1950-001, DOC-NARA-001, DOC-NARA-002, DOC-NARA-003, and DOC-AF-001. DOC-1950-002 and DOC-NARA-004 through DOC-NARA-016 are retained as verified interpretation, catalogue, or archival-context records but are not counted as additional primary/official documents for this release; the count is intentionally conservative. Selected pages of DOC-NARA-007 and DOC-NARA-009 are now inspected at the extracted-text level, but they are archival copies/components of already registered official material rather than independent corroboration. DOC-NARA-008, DOC-NARA-010, and DOC-NARA-013 through DOC-NARA-016 remain catalogue-only in this round.
+The 12-count dashboard includes DOC-1947-001, DOC-1947-002, DOC-1947-005, DOC-1995-001, DOC-1995-002, DOC-1995-003, DOC-1997-001, DOC-1950-001, DOC-NARA-001, DOC-NARA-002, DOC-NARA-003, and DOC-AF-001. DOC-1950-002 and DOC-NARA-004 through DOC-NARA-017 are retained as verified interpretation, catalogue, or archival-context records but are not counted as additional primary/official documents for this release; the count is intentionally conservative. Selected pages of DOC-NARA-007 and DOC-NARA-009 are now inspected at the extracted-text level, but they are archival copies/components of already registered official material rather than independent corroboration. DOC-NARA-008, DOC-NARA-010, and DOC-NARA-013 through DOC-NARA-016 remain without page-level inspection in this round, while DOC-NARA-017 remains a catalogue/finding-aid route only.
 
 ### 30.2 Source quality note
 
@@ -770,8 +784,9 @@ The two reports and GAO report are authoritative for what their authors searched
 - Official explanations, contemporary facts, testimony, mediated reproductions, hypotheses, and unverified allegations are labeled separately.
 - No unsupported quotation is presented as a primary record.
 - No unverified 9 July original scan, medical file, physical specimen, or Flight 4 launch log is represented as inspected.
-- NARA RG 341 series metadata and ten relevant child-unit records were checked; extracted text was retrieved for all pages in four selected child units, but only cited pages are treated as manually checked and OCR limitations remain explicit.
+- NARA RG 341 series metadata and ten relevant child-unit records were checked; extracted text was retrieved for all pages in four selected child units, but only cited pages are treated as manually checked and OCR limitations remain explicit. Six mapped child units remain without page-level review.
 - NARA report pages identifying the Air Force's cited Crary lead were recorded as a provenance discovery, not as inspection of the Crary journal itself.
+- NARA collection NAID 18541094 and series NAID 18542824 were checked as a catalogue/finding-aid route; their metadata was not treated as inspection of the cited 1947 journal or as an explicit current RG 401 assignment.
 - All cited web links use direct official, archival, or clearly identified reproduction routes.
 
 ### 31.2 Change log
@@ -782,6 +797,7 @@ The two reports and GAO report are authoritative for what their authors searched
 | 14 Dec 2026 | Added GAO two-record finding, retention caveats, Air Force 1995/1997 reports, FBI Hottel boundary, NARA Blue Book statement, source register, people/claim/gap/lead registers |
 | 14 Dec 2026 | Mapped NARA RG 341 Roswell Report Source Files series and ten digitized child units; recorded catalogue-only status, direct routes, object counts, gap updates, and page-level review tasks |
 | 14 Dec 2026 | Inspected cited NARA extracted-text pages from the report, appendices, and balloon-summary units; added page references, OCR limitations, the RG 401/124/box 1 Crary lead, and bounded Flight 4/9 July findings |
+| 14 Dec 2026 | Added NARA's current Albert P. Crary Papers collection/series route (NAIDs 18541094 and 18542824; XAPC; HMS/MLR A1 124) as a catalogue-only lead, explicitly separated from the uninspected 1947 journal and the Air Force's RG 401 citation |
 
 ### 31.3 Reproducibility note
 
@@ -797,7 +813,7 @@ The research baseline included the official web pages and searchable text mirror
 | LEAD-002 | Obtain the original or certified copy of the July 1947 combined 509th/RAAF history and its cover/certification page | DOC-1947-001; GAP-003 | High |
 | LEAD-003 | Capture the FBI teletype scan with page metadata, routing marks, and repository identifier | DOC-1947-002; GAP-004 | High |
 | LEAD-004 | Inspect the remaining mapped NARA RG 341 report, appendix, UFO-file, and newspaper child pages for the original teletype, history, press materials, and transfer records | DOC-NARA-007–010, DOC-NARA-013; GAP-003/004/005/012 | High |
-| LEAD-005 | Locate and inspect the archival target identified by the Air Force as RG 401, entry 124, box 1, A.P. Crary Papers; compare it with the NARA balloon-flight summaries and the Flight 4 account | DOC-NARA-007, digital p. 98; DOC-NARA-011/012; DOC-MOGUL-001; GAP-008/009/010 | High |
+| LEAD-005 | Request and inspect the current NARA Crary route (collection NAID 18541094; Personal Papers series NAID 18542824; `XAPC`, HMS/MLR A1 124), then reconcile it with the Air Force's RG 401, entry 124, box 1 citation and compare any located journal pages with the balloon-flight summaries and Flight 4 account | DOC-NARA-007, digital p. 98; DOC-NARA-017; DOC-NARA-011/012; DOC-MOGUL-001; GAP-008/009/010 | High |
 | LEAD-006 | Retrieve the complete NYU technical/progress report set and compare flight tables with the Air Force report | DOC-MOGUL-001; GAP-010 | High |
 | LEAD-007 | Build a transparent June–July 1947 wind/trajectory model with assumptions and uncertainty bands | CLM-011; GAP-011 | Medium |
 | LEAD-008 | Inspect the 10 July Alamogordo newspaper original and identify the photographers, officers, and publication chain | DOC-1947-006; GAP-012 | Medium |
