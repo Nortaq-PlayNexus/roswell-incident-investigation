@@ -1,0 +1,764 @@
+# MASTER INVESTIGATION INDEX
+**Project:** Roswell incident historical investigation
+**Repository:** Nortaq-PlayNexus/roswell-incident-investigation
+**Canonical file:** MASTER_INVESTIGATION_INDEX.md
+**Status:** Initial public release; evidence register and research roadmap
+**Last updated:** 14 December 2026
+**Handling:** Public historical research index; preserve provenance, uncertainty, privacy, and source dependence.
+
+> **Integrity notice.** This is an evidence index, not a verdict. It distinguishes contemporary records, later official reports, archival descriptions, testimony, mediated reproductions, secondary reporting, hypotheses, and unresolved allegations. A source can be authentic without the proposition reported in it being true. A missing record is not proof that an event did not occur. No extraterrestrial origin, recovered bodies, medical examination, intimidation, or long-term cover-up is treated as established by this index.
+
+---
+
+## INVESTIGATION DASHBOARD — 14 DECEMBER 2026
+
+### Current evidence position
+
+1. A July 1947 military event involving recovered material near Roswell is documented by contemporary public reporting and by later official records.
+2. The GAO found only two government records originating in 1947 in its search: the July 1947 combined 509th Bomb Group/Roswell Army Air Field history and a 8 July FBI teletype. The GAO also documented destruction of some RAAF records without a surviving disposition authority.
+3. The Air Force's 1995 report identifies Project Mogul as the most likely source of the debris and says the material was probably from NYU Flight 4, launched 4 June 1947 and not recovered by the NYU group. This is an official retrospective explanation, not a contemporaneous Flight 4 recovery record.
+4. The Air Force's 1997 report addresses later body narratives by associating them with high-altitude dummy operations and separate 1956 and 1959 accidents. Those are documented later events and an official source analysis; they do not independently prove why every later witness made a claim.
+5. NARA states that it has been unable to locate Project Blue Book documentation discussing the 1947 Roswell incident. The absence is bounded by the described holdings and search statement.
+6. The FBI's Hottel memo is an authentic FBI record, but the FBI describes it as an uninvestigated second- or third-hand report and says there is no reason to connect it to Roswell.
+
+### Counts in this release
+
+| Measure | Count | Counting rule |
+|---|---:|---|
+| Numbered architecture sections | 32 | Top-level sections 1–32 below |
+| Verified primary/official documents or official archival record objects | 12 | Source-register rows marked `Verified` and `Primary/official`; official catalogue/finding-aid objects are counted as record objects, not as proof of their contents |
+| Individuals in the people register | 33 | One row per named historical person; aliases and roles are not additional people |
+| Claims in the claim register | 27 | One proposition per CLM row; dependent restatements are not double-counted |
+| Explicit unresolved gaps | 18 | GAP-001 through GAP-018 |
+| Leads / next actions | 15 | LEAD-001 through LEAD-015 |
+
+### Current conclusion boundary
+
+The strongest public record supports: (a) a reported recovery of unusual-looking debris; (b) military handling and public correction within roughly one day; (c) an official later explanation involving a balloon-borne research program; and (d) substantial record loss and source limitations. It does **not** establish from the inspected evidence that an extraterrestrial craft, non-human bodies, alien medical records, or a government-wide cover-up existed.
+
+---
+
+## 1. Operating rules
+
+### 1.1 Evidence classifications
+
+| Code | Meaning | Permitted use |
+|---|---|---|
+| P | Primary contemporary record | Direct evidence of what the record says; not automatically proof that its contents are accurate |
+| O | Official retrospective report or official agency statement | Evidence of the agency's later position, search, or reasoning |
+| A | Official archival catalogue, finding aid, or custody description | Evidence that a collection or record object is described by the repository |
+| M | Mediated reproduction | Scan, transcription, or republication whose original custody has not been independently established |
+| T | Testimony or interview | Evidence that a person later made a statement; assess timing, firsthand status, and corroboration |
+| S | Secondary research or journalism | Context, discovery lead, or comparison; not a substitute for the underlying record |
+| H | Hypothesis or inference | Explicitly labeled reasoning that remains open to testing |
+| U | Unverified allegation | Preserved as a claim only; never silently upgraded |
+| X | Excluded / unreliable item | Hoax, altered item, anonymous assertion, or material that cannot be responsibly used |
+
+### 1.2 Verification status
+
+- **Verified:** The named official or archival URL was resolved or its public metadata/content was inspected during this project. “Verified” describes provenance/access, not the truth of every assertion in the document.
+- **Verified reproduction:** The reproduced text/image is available and attributable, but the original archival custody or complete issue has not been independently verified.
+- **Located, not independently inspected:** The item is identified by an official report or catalogue, but its underlying digital object has not yet been read or compared.
+- **Unresolved:** The question remains open because the needed primary record is missing, inaccessible, or not yet located.
+
+### 1.3 Source dependence
+
+Duplicate web pages, books, documentaries, and quotations that reproduce one underlying record count as one evidentiary source for corroboration. The source register records both the canonical source and dependent reproductions where that distinction matters.
+
+### 1.4 Language controls
+
+Use “the record says,” “the witness reported,” “the Air Force concluded,” and “the evidence is consistent with” rather than “it happened” when the underlying support is indirect. “No evidence located” is not “disproved.”
+
+---
+
+## 2. Core investigation questions
+
+1. What did contemporary records actually report on 7–9 July 1947?
+2. What material was recovered, from where, and by whom?
+3. What can be established from the 509th/RAAF history and FBI teletype?
+4. Does Project Mogul provide a technically and chronologically plausible explanation?
+5. What is the evidentiary status of the specific NYU Flight 4 identification?
+6. When did bodies, medical examination, intimidation, and cover-up narratives appear?
+7. Can later dummy operations or accidents explain particular later accounts without being overgeneralized?
+8. What did GAO, the Air Force, FBI, and NARA actually search?
+9. Which records were destroyed, never created, withheld, or simply not found?
+10. Which unresolved questions can be tested by archival work rather than speculation?
+
+### 2.1 Proposed 32-section architecture
+
+| Section | Subject | Primary function |
+|---:|---|---|
+| 1 | Operating rules | Classification and language controls |
+| 2 | Core questions | Define the investigation |
+| 3 | Scope and limits | Fix time, geography, and exclusions |
+| 4 | Provenance model | Explain custody, dependence, and verification |
+| 5 | Master chronology | Place records and claims on a timeline |
+| 6 | 1947 context | Establish the flying-disc and Cold War setting |
+| 7 | First public report | Analyze the 8 July announcement |
+| 8 | 9 July correction | Analyze the weather-balloon account |
+| 9 | Brazel and Foster Ranch | Separate contemporary description from later memory |
+| 10 | Roswell command chain | Identify units and named personnel |
+| 11 | Fort Worth handling | Assess Ramey, Newton, photos, and onward movement |
+| 12 | FBI record | Read the 8 July teletype in context |
+| 13 | 509th/RAAF history | Assess the principal surviving 1947 military history |
+| 14 | GAO audit | Record search scope and retention findings |
+| 15 | Air Force 1995 report | Register the first official retrospective explanation |
+| 16 | Project Mogul | Summarize the program and technical materials |
+| 17 | Flight 4 hypothesis | Test the strongest specific Mogul identification |
+| 18 | Air Force 1997 report | Register the later body-claims analysis |
+| 19 | Dummy operations | Document High Dive and Excelsior context |
+| 20 | 1956 accident | Track one proposed hospital-story source |
+| 21 | 1959 accident | Track the manned-balloon mishap and witness confusion hypothesis |
+| 22 | Hottel memo | Bound the 1950 FBI record |
+| 23 | Blue Book and NARA | Establish archival search boundaries |
+| 24 | People register | Disambiguate participants and later witnesses |
+| 25 | Institutions and programs | Map agencies, units, and projects |
+| 26 | Claim register | Give each proposition a stable ID |
+| 27 | Contradiction register | Compare incompatible accounts |
+| 28 | Gaps and retention | State what cannot currently be answered |
+| 29 | Archives and access routes | Provide reproducible research paths |
+| 30 | Source register | Give durable citations and page references |
+| 31 | Validation and change log | Make the index auditable |
+| 32 | Next actions | Convert uncertainty into research tasks |
+
+---
+
+## 3. Scope and limits
+
+### 3.1 Included
+
+- Events and records from June–July 1947 near Roswell, Corona, and Alamogordo, New Mexico.
+- Later records that directly document, investigate, or reinterpret those events.
+- The Project Mogul, high-altitude dummy, 1956 accident, and 1959 accident records because they are used in official explanations of later Roswell claims.
+- Publicly accessible official records, archival descriptions, contemporary press reproductions, and identified testimony.
+
+### 3.2 Excluded or quarantined
+
+- Unattributed internet posts, anonymous “insiders,” unsourced diagrams, and altered photographs.
+- The 1995 “alien autopsy” film as evidence. Its existence is relevant to media history, not to the 1947 event.
+- Claims that a document is “classified” or “leaked” without a provenance chain.
+- Private contact details, medical information beyond what public historical sources state, and living-person allegations unrelated to the records.
+- Any inference that a destroyed record contained a particular fact.
+
+### 3.3 Geographic control
+
+“Roswell” can refer to the city, Roswell Army Air Field, the Foster Ranch area near Corona, the Fort Worth destination, Alamogordo Army Air Field, and later White Sands/Holloman operations. Each location is kept distinct.
+
+---
+
+## 4. Provenance model
+
+### 4.1 Four separate questions
+
+For every item, ask:
+
+1. Does a repository or official publisher identify the item?
+2. Is the accessed copy attributable to that repository or publisher?
+3. Is the copy complete and legible enough for the proposition cited?
+4. Does the item support the proposition, merely report it, or only show that someone later discussed it?
+
+### 4.2 Provenance chain used here
+
+`repository or official publisher → record identifier/title/date → accessed copy or metadata → page/section reference → proposition → classification → dependency note`
+
+### 4.3 Important dependency examples
+
+- The combined 509th/RAAF history and FBI teletype are independently identified in GAO, but the copies available through later websites are often reproductions of the GAO appendices.
+- The NYU Flight 4 record is described through the Air Force report's use of Crary's journal and NYU technical material. The index therefore labels the Flight 4 conclusion as official retrospective inference, not as an independently inspected launch log.
+- The July 8 newspaper scan is a useful contemporary reproduction, but Wikimedia's description points to commercial/reproduced copies rather than a verified newspaper archive custody chain.
+- Later books and websites that repeat the same quotation do not create independent corroboration.
+
+---
+
+## 5. Master chronology
+
+| Date | Event or record | Evidence | Status / caution |
+|---|---|---|---|
+| 4 Jun 1947 | NYU service flight no. 4 reportedly launched from Alamogordo AAF | DOC-1995-001, pp. 25–27; DOC-1995-002 | Official retrospective account; no separate launch log independently inspected |
+| 14 Jun 1947 | Brazel's reported date of first finding of debris | DOC-1947-004; DOC-1995-001, pp. 11–12 | Contemporary newspaper account reproduced later; date and wording require original-issue verification |
+| 4–5 Jul 1947 | Brazel family reportedly gathered material and learned of flying-disc reports | DOC-1947-004; DOC-1995-001, pp. 11–12 | Contemporary press reproduction |
+| 7 Jul 1947 | Brazel reportedly contacted Sheriff George Wilcox; military personnel went to the ranch | DOC-1947-003/004; DOC-1947-001 | Press account and later official summary; exact field sequence not fully documented |
+| 8 Jul 1947 | RAAF public information office announced recovery of a “flying disc” | DOC-1947-001/003; DOC-1947-006 | Contemporary public record |
+| 8 Jul 1947 | Dallas FBI office sent teletype describing a disc suspended from a balloon and shipment to Wright Field | DOC-1947-002; GAO Letter:3 | Authentic official record; no FBI investigation followed |
+| 8 Jul 1947 | Material was taken to Fort Worth for examination | DOC-1947-002; DOC-1947-005; DOC-1995-001, pp. 23–27 | Movement is documented in later sources; complete chain of custody is not |
+| 9 Jul 1947 | Press reported Ramey's weather-balloon/radar-target identification; Brazel gave a detailed account | DOC-1947-004; DOC-1995-001, pp. 11–12 | July 9 original scan not independently authenticated here |
+| 10 Jul 1947 | Alamogordo newspaper published balloon/reflector photographs | DOC-1995-001, pp. 27, attachment 11 | Reproduced as an Air Force attachment; possible protective public explanation is an Air Force inference |
+| Jul 1947 | Combined 509th Bomb Group/RAAF history recorded a flying-disc inquiry and radar-tracking balloon identification | DOC-1947-001; GAO Letter:3 | Contemporary military history; surviving copy is a later official reproduction |
+| 1948–49 | Project Mogul technical and administrative work continued | DOC-1995-001, pp. 25–29; DOC-1995-002 | Context for the program, not proof of the Roswell match |
+| 22 Mar 1950 | Guy Hottel memo recorded an uninvestigated third-party report of three saucers in New Mexico | DOC-1950-001; DOC-1950-002 | Authentic memo; FBI says no reason to connect it to Roswell |
+| 1953–59 | High-altitude anthropomorphic dummy drops were conducted | DOC-1997-001, pp. 21–73 | Official technical history summarized in Case Closed |
+| 21 May 1956 | KC-97 accident killed 11 Air Force members | DOC-1997-001, pp. 94–101 | Later event used in official body-claim analysis; direct accident file not independently inspected |
+| 21 May 1959 | Manned balloon mishap injured Air Force pilots near Roswell | DOC-1997-001, pp. 102–121 | Later event; connection to later stories is an official hypothesis |
+| 1978 | Marcel's later UFO account brought Roswell back into popular UFO literature | DOC-1995-001, pp. 13–14 | Secondary-history date reported by the Air Force |
+| 1980 | Berlitz and Moore published The Roswell Incident | DOC-1995-001, pp. 13–14 | Secondary publication; not counted as independent evidence |
+| 1993–94 | Congressman Steven H. Schiff inquiry led to GAO/Air Force searches | DOC-1995-001, introduction; DOC-1995-003 | Official search history |
+| Jul 1994 | Air Force research report completed | DOC-1995-001 | Official retrospective report |
+| 28 Jul 1995 | GAO report released | DOC-1995-003 | Official audit and records-retention review |
+| 1997 | Case Closed published with body-claim analysis | DOC-1997-001 | Official retrospective report |
+| 25 Mar 2013 | FBI published Hottel memo explanation | DOC-1950-002 | Official interpretive statement |
+| 7 Jul 2014 | NARA described its Roswell Reports holdings and later interview material | DOC-NARA-003/004; DOC-NARA-006 | Official archival context |
+| 9 Feb 2018 | NARA summarized UFO holdings and stated Blue Book/Roswell search boundaries | DOC-NARA-001/002 | Official public guidance |
+| 2024 | AARO historical report reproduced the official Mogul/dummy/accident narrative in its historical overview | DOC-AARO-001 | Use only after direct official PDF retrieval and page checking; not counted in verified total in this release |
+
+---
+
+## 6. 1947 context
+
+The public record sits within the 1947 “flying disc” wave. The phrase “flying disc” in a 1947 release did not by itself mean extraterrestrial spacecraft. The contemporary accounts describe an object or material that local military personnel had not yet identified, followed quickly by a weather-balloon/radar-target identification. The context matters because the same term was used in public reporting for different kinds of sightings and devices.
+
+The 1995 Air Force report places the Roswell event in the early public phase of the flying-disc phenomenon and says the Roswell story was not treated as a UFO case in the official UFO program until decades later (DOC-1995-001, pp. 11–14). This is a later historical account and should not replace independent 1947 press research.
+
+---
+
+## 7. First public report — 8 July 1947
+
+The surviving public reproduction reports that the intelligence office of the 509th Bombardment Group announced possession of a flying saucer, that an unidentified rancher had notified Sheriff George Wilcox, that Major Jesse Marcel and a detail recovered the item, and that it was flown to “higher headquarters.”
+
+**Primary record:** DOC-1947-003, mediated image/transcription of the Roswell Daily Record front page.
+**Independent official cross-check:** DOC-1947-001 and DOC-1947-006.
+**What this establishes:** a public announcement and the broad outline of the reported recovery.
+**What it does not establish:** the object's physical origin, a crash impact, extraterrestrial construction, or the full chain of custody.
+
+The July 8 report also contains the Wilmot sighting account. That is a separate observation and must not be treated as evidence about the recovered debris.
+
+---
+
+## 8. 9 July correction
+
+The next-day account, as reproduced in DOC-1947-004 and summarized in DOC-1995-001, describes tinfoil, broken wood beams, rubber remnants, and a radar/wind target or weather balloon. It also records W.W. Brazel's account of rubber strips, tinfoil, tough paper, sticks, tape, and a scattered field.
+
+The Air Force report quotes the 9 July description and uses it to compare the debris with Mogul components. That comparison is relevant, but later matching is not the same as a contemporaneous material examination.
+
+**Archive caution:** A stable, authoritative archival scan of the complete 9 July Roswell Daily Record issue was not confirmed in this release. The local newspaper archive route is recorded as LEAD-001.
+
+---
+
+## 9. Brazel and the Foster Ranch
+
+### 9.1 Contemporary description
+
+The July 9 reproduction attributes to Brazel: a large scattered area; rubber strips; tinfoil; tough paper; sticks; tape; a bundle of foil/paper/tape/sticks; no obvious engine or propeller; and no clear resemblance to two earlier weather balloons he had found. These are reported statements in a newspaper, not a laboratory inventory.
+
+### 9.2 Later testimony
+
+Later affidavits and interviews attributed to family members and neighbors add descriptions of foil/rubber material, printed tape, and lightweight sticks. The Air Force report discusses some of these through the FUFOR material (DOC-1995-001, pp. 22–24). The affidavits are evidence that those people later made statements; they do not independently establish that every detail was remembered accurately.
+
+### 9.3 Location control
+
+“Foster Ranch,” “Corona,” and “northwest of Roswell” are not interchangeable coordinates. The record does not permit this index to publish a precise recovery location without a citable land-record or contemporary map source.
+
+---
+
+## 10. Roswell command chain
+
+The contemporary and official records name or associate the following roles:
+
+- William H. Blanchard — commander, 509th Bomb Group / Roswell AAF.
+- Jesse A. Marcel — intelligence officer.
+- Walter G. Haut — public information officer.
+- Sheridan D. Cavitt and Lewis Rickett — counter-intelligence personnel associated with the recovery account.
+- Roger M. Ramey — Eighth Air Force commander at Fort Worth.
+- Irving Newton — Fort Worth weather officer who identified the displayed debris as a balloon and RAWIN target.
+
+The Air Force report states that records showed Blanchard went on leave on 8 July and did not find evidence of unusual command activity. That is a finding of the 1995 search, not proof about every undocumented action.
+
+---
+
+## 11. Fort Worth handling
+
+The 8 July FBI teletype reports that the object and balloon were being sent to Wright Field. The Air Force report and the Fort Worth photograph record place debris in Ramey's office. Newton's 1994 sworn statement, reproduced as an attachment, says he identified the material as a balloon and RAWIN target (DOC-1995-001, pp. 23–24; attachment 30).
+
+### 11.1 Photograph
+
+The Fort Worth Star-Telegram image is preserved through the University of Texas at Arlington's Roswell collection route (DOC-1947-005). It is a primary image with archive attribution. It shows people holding/displaying debris; it does not by itself identify the material or prove that no material was withheld.
+
+### 11.2 Chain-of-custody limit
+
+The inspected sources do not provide a complete inventory from the ranch through Roswell, Fort Worth, Wright Field, or final disposition. The index therefore records transportation as reported/documented, not as a fully reconstructed chain.
+
+---
+
+## 12. FBI record
+
+### 12.1 8 July 1947 teletype
+
+The GAO reproduces and describes an authentic FBI Dallas teletype sent to FBI Headquarters and Cincinnati. It records an Eighth Air Force official's telephone report of a hexagonal disc suspended from a large balloon by cable, shipment to Wright Field, resemblance to a high-altitude weather balloon with radar reflector, and no further FBI investigation (DOC-1947-002; DOC-1995-003, Letter:3).
+
+This is one of the two government records originating in 1947 identified by GAO. It documents what was reported to the FBI, not an FBI determination that a disc or spacecraft existed.
+
+### 12.2 FBI follow-up boundary
+
+GAO says it reviewed Dallas and Cincinnati abstracts and found a Dallas entry on 12 July summarizing the 8 July message, but no Cincinnati abstract reference. GAO also found no Air Materiel Command records from 1947–50 mentioning a Roswell crash or examination of debris.
+
+---
+
+## 13. 509th/RAAF history
+
+The second 1947 government record identified by GAO is the July 1947 combined history of the 509th Bomb Group and Roswell Army Air Field. GAO quotes it as saying that the public information office was busy answering inquiries about a flying disc reported to be in the 509th's possession and that the object “turned out to be a radar tracking balloon.” The RAAF commanding officer certified the history as a complete and accurate account of July activities (DOC-1947-001; DOC-1995-003, Letter:3, Appendix I).
+
+This record is important because it is contemporary and military, but it is also a unit history prepared after the events and its surviving version is accessed through the later GAO report. It is not a physical examination report and does not identify Project Mogul or Flight 4.
+
+---
+
+## 14. GAO audit
+
+**Document:** Government Accountability Office, GAO/NSIAD-95-187, 28 July 1995.
+**Official access:** [GovInfo record](https://www.govinfo.gov/app/details/GAOREPORTS-NSIAD-95-187), [HTML full text](https://www.govinfo.gov/content/pkg/GAOREPORTS-NSIAD-95-187/html/GAOREPORTS-NSIAD-95-187.htm), [GAO PDF](https://gao.gov/assets/nsiad-95-187.pdf).
+
+### 14.1 Findings
+
+- 1947 regulations required permanent retention of air-accident reports, but officials told GAO no report was required for a weather-balloon crash.
+- Four New Mexico military-aircraft accidents were found for July 1947; all occurred after 8 July. The search did not cover most balloons or civilian/other-government vehicles.
+- RAAF administrative records from March 1945–December 1949 and outgoing messages from October 1946–December 1949 were documented as destroyed; the disposition form did not state who destroyed them, when, or under what authority.
+- Only two government records originating in 1947 were recovered concerning Roswell: the combined history and the FBI teletype.
+- DOD, CIA, FBI, DOE, NSC, and White House OSTP responses did not produce an additional Roswell record in the GAO search. CIA later reported that a search for “Roswell, New Mexico” in its databases produced no related documents.
+
+### 14.2 Search limitation
+
+GAO's result is a search result, not an ontological statement that no other record ever existed. The report's own caveats about destroyed records, unmanned vehicles, and record-keeping practices are part of the finding.
+
+---
+
+## 15. Air Force 1995 report
+
+**Document:** Report of Air Force Research Regarding the “Roswell Incident,” included in The Roswell Report: Fact versus Fiction in the New Mexico Desert.
+**Official access:** [Air Force historical PDF](https://www.dafhistory.af.mil/Portals/16/documents/AFD-101201-038.pdf); [GovInfo preserved PDF](https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS71655/pdf/GOVPUB-D301-PURL-LPS71655.pdf); [Internet Archive text mirror used for search](https://archive.org/details/DTIC_ADA326148).
+
+### 15.1 Findings relevant to this index
+
+- The Air Force acknowledges that material was recovered near Roswell in July 1947.
+- It says the most likely source was a Project Mogul balloon train.
+- It says there was no located indication of a preplanned official cover story for the event.
+- It relies on later interviews with Cavitt, Newton, Spilhaus, Moore, and Trakowski and on NYU/Mogul source material.
+- It distinguishes the sensitive purpose of Mogul from the largely unclassified components of balloons, reflectors, and instruments.
+
+### 15.2 Page references
+
+- Original reporting and later evolution: printed pp. 11–14.
+- Cavitt and Newton: printed pp. 23–26.
+- Mogul research and Flight 4 reasoning: printed pp. 25–29.
+- Conclusions: printed pp. 30–32.
+
+### 15.3 Evaluation
+
+The report is authoritative evidence of the Air Force's 1994–95 search and conclusion. It is not a contemporaneous July 1947 Flight 4 recovery report. Its “most likely” and “very probable” language is retained as such.
+
+---
+
+## 16. Project Mogul
+
+Project Mogul was a classified early Cold War effort to detect distant acoustic signals associated with Soviet nuclear activity. The Air Force report describes balloon trains, radar targets/corner reflectors, sonobuoys, meteorological instruments, and low-weight construction materials.
+
+### 16.1 Material comparison
+
+The 1995 report says early radar targets used aluminum foil or foil-backed paper, balsa beams, reinforcing tape, nylon twine, brass eyelets, and purplish-pink tape with symbols. It compares those components to later descriptions of the debris (DOC-1995-001, pp. 25–27).
+
+### 16.2 What is documented
+
+- Mogul existed.
+- NYU and Watson Laboratory work occurred in the Alamogordo/White Sands area.
+- The program used balloon trains and acoustic/radar equipment.
+- Some early flights and “service flights” were not fully represented in published flight summaries, according to the Air Force's account.
+
+### 16.3 What remains inferential
+
+The existence and design of Mogul do not alone identify the Roswell debris. The specific matching proposition is CLM-011 and is evaluated in section 17.
+
+---
+
+## 17. Flight 4 hypothesis
+
+### 17.1 Official proposition
+
+The Air Force report states that NYU Flight 4 was launched on 4 June 1947, was not recovered by the NYU group, and was “very probable” to have come to rest northwest of Roswell and later been found by Brazel. It bases the match on the reported recovery date, the material descriptions, the missing/unaccounted service flights, and the configuration attributed to Moore's work (DOC-1995-001, pp. 25–27; attachment 27).
+
+### 17.2 Supporting lines
+
+1. Date compatibility: the Air Force report uses the newspaper's 14 June finding date to exclude later July flights.
+2. Material compatibility: foil, sticks, tape, reflectors, balloons, and a box-like instrument.
+3. Program geography: Alamogordo and the Roswell/Corona area are within the stated operational region.
+4. Participant testimony: Cavitt described materials he believed consistent with a weather balloon; Moore and Trakowski discussed target construction.
+5. Flight accounting: service flights 2–4 were said not to appear in some published summaries.
+
+### 17.3 Counterpoints and limits
+
+- The report is retrospective and relies on a Crary journal and technical records that are not separately inspected in this release.
+- “Not recovered by NYU” does not by itself prove where the flight ended.
+- The report says “most likely” / “very probable,” not certain.
+- The source register does not contain a contemporaneous independently preserved record that labels the Foster Ranch debris “Flight 4.”
+
+**Classification:** H / official retrospective hypothesis, not verified as a primary 1947 identification.
+
+---
+
+## 18. Air Force 1997 report — Case Closed
+
+**Document:** The Roswell Report: Case Closed.
+**Official access:** [Defense Media PDF](https://media.defense.gov/2010/Oct/27/2001330219/-1/-1/0/AFD-101027-030.pdf); [Internet Archive text mirror](https://archive.org/details/AFD-101027-030); [official Air Force report page](https://www.af.mil/The-Roswell-Report).
+
+### 18.1 Scope
+
+The follow-up report says the 1994 report addressed the debris and that later research examined claims of alien bodies. Its introduction states that the 1994 search did not yield information suggesting anything other than retrieval of Mogul equipment (printed pp. 3–7).
+
+### 18.2 Official conclusions
+
+- Accounts spanning many years were compressed into two or three days in July 1947.
+- “Aliens” seen in the New Mexico desert were probably anthropomorphic test dummies.
+- Military recovery activity was likely dummy launch/recovery activity.
+- Hospital-body accounts were most likely a combination of the 1956 KC-97 accident and 1959 manned-balloon mishap.
+
+### 18.3 Evaluation
+
+Case Closed is evidence of an official explanatory framework and of the documents, technical reports, photographs, films, and interviews assembled by the Air Force. It is not independent corroboration of every proposed conflation and should not be read as proof that every witness was mistaken.
+
+---
+
+## 19. Dummy operations
+
+The 1997 report describes anthropomorphic dummies used in Projects High Dive and Excelsior from 1953 to 1959, including launches from balloons, recovery operations, unusual clothing/instrumentation, parachute failures, stretchers, trucks, and remote or delayed recovery. The main discussion runs through printed pp. 21–73.
+
+### 19.1 Evidentiary use
+
+These records establish that dummy operations existed in New Mexico and could produce visual reports of human-like forms, recovery teams, vehicles, and medical-looking equipment. They do not establish that any specific 1947 witness saw a dummy.
+
+### 19.2 Date control
+
+The dummy evidence begins in 1953, six years after the Roswell recovery. Any argument that directly transfers a 1953–59 event to July 1947 is chronologically invalid unless an independent 1947 record supports it.
+
+---
+
+## 20. 1956 accident
+
+The 1997 report identifies a 1956 KC-97 accident in which 11 Air Force members died as one source likely incorporated into later hospital-body stories (printed pp. 94–101). This index records the event as an official retrospective attribution. The underlying accident file, autopsy file, and local hospital record are not separately inspected here.
+
+**Status:** Officially reported later event; proposed source of later narrative; not a 1947 event.
+
+---
+
+## 21. 1959 accident
+
+The 1997 report describes a May 1959 manned-balloon mishap near Roswell involving injured Air Force pilots, including accounts of swelling/discoloration and medical handling (printed pp. 102–121). NARA's 2014 article also identifies an interview with Colonel David D. Fulgham and links a statement/transcript.
+
+### 21.1 What the record supports
+
+- A 1959 accident and injured personnel are documented in the official follow-up account.
+- Later physical descriptions may have been remembered or retold without the original date.
+
+### 21.2 What it does not support
+
+It does not prove that all “alien body” accounts derive from this accident or that a 1947 medical event did not occur. The appropriate classification is a dated alternative explanation, not a universal resolution.
+
+---
+
+## 22. Hottel memo
+
+**Document:** Guy Hottel memorandum, 22 March 1950, one page.
+**Official access:** [FBI Vault Roswell file](https://vault.fbi.gov/roswell); [FBI Hottel explanation](https://www.fbi.gov/news/stories/ufos-and-the-guy-hottel-memo); [Hottel memo link identified by FBI](https://vault.fbi.gov/hottel_guy/Guy%20Hottel%20Part%201%20of%201/view).
+
+The memo records a third-party report that an Air Force investigator said three saucers were recovered in New Mexico, each with three small bodies. The FBI explains that the memo was not investigated, is second- or third-hand, and is dated nearly three years after Roswell. The FBI states there is no reason to believe it concerns Roswell.
+
+**Classification:** P for authenticity of the memo; T/U for the underlying allegation; not Roswell corroboration.
+
+The memo's wording should be quoted only with the FBI's provenance and non-investigation warning attached.
+
+---
+
+## 23. Blue Book and NARA
+
+### 23.1 Project Blue Book
+
+NARA's [Project Blue Book finding aid](https://www.archives.gov/research/military/air-force/ufos.html) states that the records were retired to NARA, declassified, and available for research. Under “The Roswell Incident,” NARA states: “The National Archives has been unable to locate any documentation among the Project BLUE BOOK records that discuss the 1947 incident in Roswell, New Mexico.”
+
+This is a bounded official archival statement. It does not say that no Roswell-related record exists anywhere in federal custody.
+
+### 23.2 NARA Roswell collections
+
+- [Roswell Report Source Files, 1987–1996, NAID 17618564](https://catalog.archives.gov/id/17618564)
+- [Moving Images Relating to “The Roswell Reports,” 1946–1996, NAID 566658](https://catalog.archives.gov/id/566658)
+- [Sound Recordings Relating to “The Roswell Reports,” 1991–1996, NAID 566843](https://catalog.archives.gov/id/566843)
+- [NARA article: The Roswell Reports](https://unwritten-record.blogs.archives.gov/2014/07/07/the-roswell-reports-what-crashed-in-the-desert)
+- [NARA News: Do Records Show Proof of UFOs?](https://www.archives.gov/news/articles/do-records-show-proof-of-ufos)
+
+These collections document the Air Force's later research process, source interviews, recordings, images, and reports. They should not be mistaken for a 1947 Roswell case file.
+
+---
+
+## 24. People register
+
+| ID | Person | Role in record | Primary references | Status |
+|---|---|---|---|---|
+| P-001 | William W. “Mac” Brazel | Rancher/first public finder account | DOC-1947-004; DOC-1995-001 | 1947 contemporary report |
+| P-002 | Vernon Brazel | Child named in rancher account | DOC-1947-004 | Named in reproduced report |
+| P-003 | Betty Brazel Schreiber | Later family affidavit | DOC-1995-001, p. 22 | Later testimony |
+| P-004 | Jesse A. Marcel | 509th intelligence officer | DOC-1947-003/004; DOC-1995-001 | Contemporary role; later claims |
+| P-005 | Sheridan D. Cavitt | CIC officer/recovery witness | DOC-1995-001, pp. 23–24 | 1994 sworn statement/interview |
+| P-006 | Lewis Rickett | CIC personnel associated with recovery | DOC-1995-001, pp. 23, 31 | Later official account |
+| P-007 | William H. Blanchard | 509th commander | DOC-1947-001; DOC-1995-001 | Contemporary role |
+| P-008 | Walter G. Haut | Roswell public information officer | DOC-1947-001; DOC-1995-001 | Contemporary role |
+| P-009 | Roger M. Ramey | Eighth Air Force commander | DOC-1947-004/005; DOC-1995-001 | Contemporary role |
+| P-010 | Irving Newton | Fort Worth weather officer | DOC-1995-001, pp. 23–24 | 1994 sworn statement |
+| P-011 | Albert P. Crary | Mogul field operations participant | DOC-1995-001, pp. 25–27 | Journal used retrospectively |
+| P-012 | Charles B. Moore | NYU Mogul engineer | DOC-1995-001, pp. 25–29 | Interview/sworn statement |
+| P-013 | Athelstan F. Spilhaus | NYU Mogul research director | DOC-1995-001, pp. 25–27 | Interview/sworn statement |
+| P-014 | Albert C. Trakowski | Mogul military project officer | DOC-1995-001, pp. 25–29 | Interview/sworn statement |
+| P-015 | Marcellus Duffy | Former Mogul officer at Wright Field | DOC-1995-001, pp. 27–29 | Later reported conversation |
+| P-016 | James McAndrew | Air Force researcher | DOC-1995-001, attachment 32 | Official report author |
+| P-017 | Richard L. Weaver | Air Force researcher/author | DOC-1995-001 | Official report author |
+| P-018 | Steven H. Schiff | Congressman who requested inquiry | DOC-1995-003 | Official audit context |
+| P-019 | Sheila E. Widnall | Secretary of the Air Force | DOC-NARA-001; DOC-1995-001 | Official search context |
+| P-020 | James Ragsdale | Later alleged crash-site witness | DOC-1997-001, pp. 74–93 | Testimony; disputed dating |
+| P-021 | W. Glenn Dennis | Later hospital/body witness | DOC-1997-001, pp. 94–101 | Testimony; later account |
+| P-022 | Frank B. Nordstrom | Later hospital staffing comparison | DOC-1997-001, pp. 85–91 | Official date-control research |
+| P-023 | Joseph W. Kittinger Jr. | 1959 balloon program participant | DOC-1997-001, pp. 102–121; DOC-NARA-006 | Later accident context |
+| P-024 | William Kaufman | 1959 balloon program participant | DOC-1997-001, pp. 102–121 | Later accident context |
+| P-025 | David D. Fulgham | 1959 accident participant/interview subject | DOC-1997-001; DOC-NARA-006 | Later accident context |
+| P-026 | Guy L. Hottel | FBI memo author | DOC-1950-001/002 | Authentic memo author |
+| P-027 | J. Edgar Hoover | FBI director addressed by memo | DOC-1950-001/002 | Institutional context |
+| P-028 | George Wilcox | Chaves County sheriff | DOC-1947-003/004; DOC-1995-001 | Contemporary report |
+| P-029 | Dan Wilmot | 1947 sighting witness | DOC-1947-003 | Separate sighting account |
+| P-030 | Bernice Wilmot | 1947 sighting witness | DOC-1947-003 | Separate sighting account |
+| P-031 | Don Reynolds | Mogul/Alamogordo staff | DOC-1995-001, pp. 27–29 | Later official account |
+| P-032 | Sol Oliva | Mogul/Alamogordo staff | DOC-1995-001, pp. 27–29 | Later official account |
+| P-033 | William Edmonston | Mogul/Alamogordo staff | DOC-1995-001, pp. 27–29 | Later official account |
+
+The register counts named people, not every person mentioned in an attachment. Names that appear only as anonymous roles remain outside the count until identified.
+
+---
+
+## 25. Institutions and programs
+
+| Entity | Function in this investigation | Evidence |
+|---|---|---|
+| Roswell Army Air Field / RAAF | Local Army Air Forces installation | DOC-1947-001/003/004 |
+| 509th Bomb Group | Atomic-bomb unit at Roswell | DOC-1947-001/003; DOC-1995-001 |
+| Eighth Air Force | Fort Worth command and debris examination | DOC-1947-002/004/005 |
+| FBI | Received and recorded 8 July report; later Hottel memo | DOC-1947-002; DOC-1950-001/002 |
+| Wright Field / Wright-Patterson AFB | Reported destination for examination | DOC-1947-002; DOC-1995-001 |
+| GAO | 1994–95 records and retention audit | DOC-1995-003 |
+| Office of the Secretary of the Air Force | Directed later search and reports | DOC-1995-001/002 |
+| Air Force Historical Research Agency | Official report distribution/history route | DOC-1995-001 |
+| National Archives | Custodian/finding aid for Blue Book and Roswell report materials | DOC-NARA-001–006 |
+| New York University | Balloon and telemetering research contractor | DOC-1995-001 |
+| Watson Laboratory | Acoustic-sensor research partner | DOC-1995-001 |
+| Project Mogul | Classified Cold War balloon-borne research effort | DOC-1995-001 |
+| Project High Dive | High-altitude dummy research | DOC-1997-001 |
+| Project Excelsior | High-altitude escape/dummy research | DOC-1997-001 |
+| Walker AFB / former RAAF | Later installation tied to 1950s–59 context | DOC-1997-001; DOC-NARA-006 |
+| Project Blue Book | Later USAF UFO investigation, no located Roswell documentation | DOC-NARA-001/002 |
+
+Institutional association is not evidence of culpability or participation in a cover-up.
+
+---
+
+## 26. Claim register
+
+| ID | Proposition | Best source(s) | Class | Assessment |
+|---|---|---|---|---|
+| CLM-001 | RAAF publicly announced recovery of a flying disc on 8 July 1947 | DOC-1947-003; DOC-1947-001 | P/M | Established as a public announcement |
+| CLM-002 | Brazel described rubber, foil, paper, sticks, and tape | DOC-1947-004 | P/M | Established as reported speech; original issue pending |
+| CLM-003 | Ramey publicly identified the material as a weather balloon/radar target | DOC-1947-004; DOC-1947-005 | P/M | Established as contemporary public account |
+| CLM-004 | The FBI teletype described a disc suspended from a balloon | DOC-1947-002 | P | Established as contents of authentic teletype |
+| CLM-005 | The item/balloon was to be sent to Wright Field | DOC-1947-002 | P | Reported in teletype; final receipt not located |
+| CLM-006 | Only two 1947 government records were recovered by GAO | DOC-1995-003 | O | Established as GAO finding |
+| CLM-007 | RAAF administrative and outgoing-message records were destroyed | DOC-1995-003 | O/A | Established as GAO records-retention finding |
+| CLM-008 | Project Mogul was a classified balloon/acoustic research project | DOC-1995-001 | O/P | Established program context |
+| CLM-009 | Flight 4 launched 4 June 1947 | DOC-1995-001, pp. 25–27 | O | Official retrospective assertion |
+| CLM-010 | Flight 4 was not recovered by NYU | DOC-1995-001, pp. 25–27 | O | Official retrospective assertion; underlying journal pending |
+| CLM-011 | Flight 4 is the most likely source of the Foster Ranch debris | DOC-1995-001, pp. 25–27 | H/O | Official hypothesis; not contemporaneous proof |
+| CLM-012 | No located record establishes extraterrestrial material or bodies | DOC-1995-001/002; DOC-NARA-001 | O/A | Negative search result, bounded by scope |
+| CLM-013 | The Roswell event was absent from Project Blue Book records located by NARA | DOC-NARA-001 | A/O | Established NARA statement |
+| CLM-014 | Body claims appeared decades after 1947 | DOC-1997-001, pp. 5–7 | O | Air Force historical finding; late-source chronology still needs independent audit |
+| CLM-015 | High-altitude dummies were used in New Mexico from 1953–59 | DOC-1997-001, pp. 21–73 | O/P | Established later activity |
+| CLM-016 | Later hospital-body accounts may combine 1956 and 1959 events | DOC-1997-001, pp. 94–121 | O/H | Official explanatory hypothesis |
+| CLM-017 | The Hottel memo is authentic | DOC-1950-001/002 | P/O | Authentic FBI record |
+| CLM-018 | The Hottel memo is second-/third-hand and uninvestigated | DOC-1950-002 | O | Established FBI characterization |
+| CLM-019 | The Hottel memo concerns Roswell | DOC-1950-002 | U | FBI says no reason to connect it |
+| CLM-020 | Cavitt remembered balloon-like materials and no cover-up oath/threat | DOC-1995-001, pp. 23–24 | T/O | Established as his sworn statement; memory remains testimony |
+| CLM-021 | Newton identified the Fort Worth debris as balloon and RAWIN target | DOC-1995-001, pp. 23–24 | T/O | Established as later sworn statement |
+| CLM-022 | Blanchard secretly directed an alien recovery while on leave | DOC-1995-001, pp. 20–21 | U | Allegation not supported by located records |
+| CLM-023 | Vandenberg's July 7 “flying disc” activity concerned Roswell | DOC-1995-001, pp. 20–21 | U | Air Force says the record concerned Ellington/Spokane |
+| CLM-024 | The July 10 Alamogordo article was a cover story for Mogul | DOC-1995-001, pp. 27–29 | H/O | Air Force inference; no direct order located |
+| CLM-025 | All body witnesses described one 1947 event | DOC-1997-001 | U | Contradicted by dates, accounts, and the report's analysis |
+| CLM-026 | A government-wide 47-year cover-up occurred | DOC-1995-001/002; DOC-1995-003 | U | No affirmative documentary support located |
+| CLM-027 | A 1947 crash/recovery narrative is entirely fabricated | DOC-1947-001–005 | U | Contradicted by contemporary public and official records |
+
+---
+
+## 27. Contradiction register
+
+| ID | Tension | Records on each side | Resolution status |
+|---|---|---|---|
+| CONTR-001 | “Flying disc” versus weather balloon/radar target | 8 July release/Daily Record versus 9 July report, FBI teletype, history | The change in public description is established; material identity remains the central interpretive question |
+| CONTR-002 | Brazel says it did not resemble ordinary weather balloons versus Mogul explanation | DOC-1947-004 versus DOC-1995-001 | Compatible if Mogul train differed from a single radiosonde; not independently decisive |
+| CONTR-003 | Flight 4 “launched” versus incomplete published flight logs | DOC-1995-001 and cited NYU material | Requires direct inspection of Crary journal and NYU records |
+| CONTR-004 | One debris field versus multiple fields | 1947 accounts versus later UFO narratives | Contemporary record favors one reported ranch find; later multi-site claims are not resolved |
+| CONTR-005 | 1947 bodies versus 1953–59 dummies | Later witness claims versus official dated records | Dates do not permit direct transfer without additional evidence |
+| CONTR-006 | Hottel memo bodies versus Roswell bodies | 1950 FBI memo versus FBI's 2013 explanation | No reliable Roswell connection established |
+| CONTR-007 | “Cover story” versus ordinary correction | 1995 Air Force inference versus absence of directive | Possible protective messaging remains unproven |
+| CONTR-008 | Blanchard leave versus alleged field command | official leave/activity records versus later allegation | No located record confirms secret command |
+| CONTR-009 | Records were destroyed versus destruction proves suppression | GAO retention findings versus interpretation | Destruction is documented; motive and contents are not |
+| CONTR-010 | Later witness consistency versus independent corroboration | multiple books/interviews versus common source/dependence | Corroboration must be source-by-source, not repetition-by-repetition |
+
+---
+
+## 28. Gaps and retention
+
+| ID | Gap | Why it matters | Current state |
+|---|---|---|---|
+| GAP-001 | Complete original 8 July RAAF press release and release log | Identifies wording, issuer, and timing | Contemporary text is reproduced; original administrative copy not located |
+| GAP-002 | Authenticated full 9 July Roswell Daily Record issue | Tests Brazel/Ramey wording and page context | Not independently confirmed |
+| GAP-003 | Original 509th/RAAF history custody and full scan | Tests omissions and certification | Quoted/reproduced by GAO; direct custody copy not inspected |
+| GAP-004 | FBI teletype original image and routing metadata | Tests exact wording and chain | GAO authenticates; direct FBI scan route needs page-level capture |
+| GAP-005 | Fort Worth-to-Wright Field receipt/transfer record | Reconstructs chain of custody | Not located in GAO search |
+| GAP-006 | RAAF outgoing messages for July 1947 | Could show orders or coordination | GAO says broader range was destroyed |
+| GAP-007 | RAAF administrative records, March 1945–December 1949 | Could show activity/logistics | GAO says destroyed |
+| GAP-008 | 1947 Army/Air Force balloon launch and recovery logs | Tests Flight 4 and alternative flights | Partially described; direct originals not inspected |
+| GAP-009 | Crary journal original and complete pages | Core Flight 4 evidence | Cited by Air Force; independent custody/scan verification pending |
+| GAP-010 | NYU Progress/Technical Reports underlying Flight 4 | Tests flight accounting and configurations | Cited/reproduced in official report; underlying set not independently inspected |
+| GAP-011 | 1947 weather and trajectory data | Tests possible landing area | Air Force inference exists; reproducible model not yet built |
+| GAP-012 | Original 10 July Alamogordo Daily News issue | Tests staged-cover-story inference | Attachment reproduction; original custody not verified |
+| GAP-013 | 1956 KC-97 crash and medical records | Tests hospital-body conflation | Officially cited; direct accident/medical records pending |
+| GAP-014 | 1959 balloon mishap full accident and clinical records | Tests later witness chronology | NARA interview route exists; full underlying file not reviewed |
+| GAP-015 | Earliest body claim and witness chronology | Tests when the body narrative arose | Air Force gives a late-1970s framework; independent source audit pending |
+| GAP-016 | Original later affidavits/interview recordings | Tests transcription and context | Some are in NARA RG 341 collections; item-level review pending |
+| GAP-017 | Any physical material, laboratory report, or authenticated specimen | Directly tests material identity | None located in inspected public record |
+| GAP-018 | Alleged intimidation/security-oath records | Tests cover-up proposition | No affirmative record located; negative search is not proof of absence |
+
+### 28.1 Retention interpretation
+
+The GAO retention findings are a documented limitation, not a blank cheque for any theory. The correct inference is: some potentially relevant records are unavailable and the reason/authority is not recorded. The incorrect inference is: therefore a particular allegation is true.
+
+---
+
+## 29. Archives and access routes
+
+### 29.1 Federal official routes
+
+1. [GovInfo GAO package](https://www.govinfo.gov/app/details/GAOREPORTS-NSIAD-95-187) — report metadata, HTML, PDF, ZIP, MODS, PREMIS.
+2. [GAO official report page](https://www.gao.gov/products/nsiad-95-187) — current agency presentation and PDF route.
+3. [Air Force Historical Agency report PDF](https://www.dafhistory.af.mil/Portals/16/documents/AFD-101201-038.pdf) — 1995 report.
+4. [Defense Media report PDF](https://media.defense.gov/2010/Oct/27/2001330219/-1/-1/0/AFD-101027-030.pdf) — 1997 report.
+5. [Air Force Roswell report page](https://www.af.mil/The-Roswell-Report) — official summary.
+6. [FBI Vault Roswell](https://vault.fbi.gov/roswell) — official Roswell file.
+7. [FBI Hottel explanation](https://www.fbi.gov/news/stories/ufos-and-the-guy-hottel-memo) — official provenance/interpretation.
+
+### 29.2 National Archives routes
+
+- [Project Blue Book finding aid and Roswell statement](https://www.archives.gov/research/military/air-force/ufos.html)
+- [NARA UFO/Roswell article](https://www.archives.gov/news/articles/do-records-show-proof-of-ufos)
+- [Roswell Report Source Files, NAID 17618564](https://catalog.archives.gov/id/17618564)
+- [Moving Images, NAID 566658](https://catalog.archives.gov/id/566658)
+- [Sound Recordings, NAID 566843](https://catalog.archives.gov/id/566843)
+- [NARA 2014 Roswell Reports article](https://unwritten-record.blogs.archives.gov/2014/07/07/the-roswell-reports-what-crashed-in-the-desert)
+
+### 29.3 Newspaper and image routes
+
+- [Wikimedia Commons July 8 full front page reproduction](https://commons.wikimedia.org/wiki/File:Roswell_Daily_Record._July_8,_1947._RAAF_Captures_Flying_Saucer_On_Ranch_in_Roswell_Region._Full_front_page.jpg)
+- [Wikisource July 8 transcription](https://en.wikisource.org/wiki/Roswell_Daily_Record/1947/RAAF_Captures_Flying_Saucer_on_Ranch_in_Roswell_Region)
+- [University of Texas at Arlington Roswell images](https://libraries.uta.edu/roswell/images)
+- [Roswell city archive route](https://roswell-nm.gov/1190/NewspaperArchivecom-Roswell-Daily-Record)
+
+These are access routes, not all verified primary custody. The index deliberately labels Wikimedia/Wikisource and mediated newspaper reproductions separately.
+
+---
+
+## 30. Source register
+
+| ID | Source / date | Type | Classification | Provenance / reference | Status |
+|---|---|---|---|---|---|
+| DOC-1947-001 | Combined History, 509th Bomb Group and RAAF, July 1947 | Contemporary military history | P / primary | GAO HTML, Letter:3 and Appendix I; [GovInfo HTML](https://www.govinfo.gov/content/pkg/GAOREPORTS-NSIAD-95-187/html/GAOREPORTS-NSIAD-95-187.htm) | **Verified** |
+| DOC-1947-002 | FBI Dallas teletype, 8 Jul 1947 | FBI record | P / primary | GAO HTML, Letter:3 and Appendix II; [FBI Vault](https://vault.fbi.gov/roswell) | **Verified** |
+| DOC-1947-003 | Roswell Daily Record, “RAAF Captures Flying Saucer,” 8 Jul 1947 | Newspaper | M / mediated primary reproduction | [Commons full page](https://commons.wikimedia.org/wiki/File:Roswell_Daily_Record._July_8,_1947._RAAF_Captures_Flying_Saucer_On_Ranch_in_Roswell_Region._Full_front_page.jpg); [Wikisource transcription](https://en.wikisource.org/wiki/Roswell_Daily_Record/1947/RAAF_Captures_Flying_Saucer_on_Ranch_in_Roswell_Region) | Verified reproduction; custody not independently verified |
+| DOC-1947-004 | Roswell Daily Record, “Harassed Rancher,” 9 Jul 1947 | Newspaper | M / mediated primary reproduction | Reproductions identified through Roswell newspaper archive route and DOC-1995-001 | Original scan unresolved |
+| DOC-1947-005 | Fort Worth Star-Telegram Roswell debris photograph, 8 Jul 1947 | Photograph | P / primary image | [UTA Roswell collection](https://libraries.uta.edu/roswell/images); Commons description attributes collection custody | **Verified** |
+| DOC-1947-006 | Alamogordo Daily News balloon display, 10 Jul 1947 | Newspaper | M / official report reproduction | DOC-1995-001, attachment 11 and pp. 27–29 | Reproduction verified; original custody unresolved |
+| DOC-1995-001 | Report of Air Force Research Regarding the “Roswell Incident,” 1994/95 | Official retrospective report | O | [DAF History PDF](https://www.dafhistory.af.mil/Portals/16/documents/AFD-101201-038.pdf); [archive text](https://archive.org/details/DTIC_ADA326148) | **Verified** |
+| DOC-1995-002 | Synopsis of Balloon Research Findings, 1st Lt James McAndrew | Official attachment/report | O | DOC-1995-001, attachment 32; [GovInfo PDF](https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS71655/pdf/GOVPUB-D301-PURL-LPS71655.pdf) | **Verified** as report component |
+| DOC-1995-003 | GAO/NSIAD-95-187, 28 Jul 1995 | Official audit | O | [GovInfo record](https://www.govinfo.gov/app/details/GAOREPORTS-NSIAD-95-187); [HTML](https://www.govinfo.gov/content/pkg/GAOREPORTS-NSIAD-95-187/html/GAOREPORTS-NSIAD-95-187.htm) | **Verified** |
+| DOC-1997-001 | The Roswell Report: Case Closed, 1997 | Official retrospective report | O | [Defense Media PDF](https://media.defense.gov/2010/Oct/27/2001330219/-1/-1/0/AFD-101027-030.pdf); [archive text](https://archive.org/details/AFD-101027-030) | **Verified** |
+| DOC-1950-001 | Guy Hottel memorandum, 22 Mar 1950 | FBI memorandum | P / primary | [FBI Vault memo route](https://vault.fbi.gov/hottel_guy/Guy%20Hottel%20Part%201%20of%201/view) | **Verified** |
+| DOC-1950-002 | FBI, “UFOs and the Guy Hottel Memo,” 25 Mar 2013 | Official interpretation | O | [FBI.gov](https://www.fbi.gov/news/stories/ufos-and-the-guy-hottel-memo) | Verified interpretation; not counted in primary/official document total |
+| DOC-NARA-001 | NARA Project Blue Book finding aid / Roswell statement | Official finding aid | A / official | [NARA](https://www.archives.gov/research/military/air-force/ufos.html) | **Verified** |
+| DOC-NARA-002 | NARA News, “Do Records Show Proof of UFOs?”, 9 Feb 2018 | Official archival context | A/O | [NARA News](https://www.archives.gov/news/articles/do-records-show-proof-of-ufos) | **Verified** |
+| DOC-NARA-003 | Roswell Report Source Files, 1987–96, NAID 17618564 | Archival series description | A / official record object | [NARA Catalog](https://catalog.archives.gov/id/17618564) | **Verified** |
+| DOC-NARA-004 | Moving Images Relating to “The Roswell Reports,” NAID 566658 | Archival series description | A / official record object | [NARA Catalog](https://catalog.archives.gov/id/566658) | Verified catalogue metadata; not counted in primary/official document total |
+| DOC-NARA-005 | Sound Recordings Relating to “The Roswell Reports,” NAID 566843 | Archival series description | A / official record object | [NARA Catalog](https://catalog.archives.gov/id/566843) | Verified catalogue metadata; not counted in primary/official document total |
+| DOC-NARA-006 | NARA, “The Roswell Reports: What crashed in the desert?”, 7 Jul 2014 | Official archival article | A/O | [NARA Unwritten Record](https://unwritten-record.blogs.archives.gov/2014/07/07/the-roswell-reports-what-crashed-in-the-desert) | Verified archival context; not counted in primary/official document total |
+| DOC-AF-001 | Official Air Force Roswell Report landing page | Official summary | O | [af.mil](https://www.af.mil/The-Roswell-Report) | **Verified** |
+| DOC-MOGUL-001 | NYU/Watson Laboratory reports, Crary journal, and Mogul records cited in DOC-1995-001 | Technical/archival sources | P/O | DOC-1995-001, pp. 25–29 and attachments 19–27 | Located, not independently inspected |
+| DOC-DUMMY-001 | High Altitude Balloon Dummy Drops, Parts I–II | Official technical reports cited by DOC-1997-001 | P/O | DOC-1997-001, pp. 21–73 and notes 42–62 | Located through official report; underlying copies pending |
+| DOC-ACCIDENT-001 | 1956 KC-97 accident records | Official records cited by DOC-1997-001 | P/O | DOC-1997-001, pp. 94–101 | Underlying file pending |
+| DOC-ACCIDENT-002 | 1959 manned-balloon accident records and interviews | Official records/NARA audiovisual material | P/O/A | DOC-1997-001, pp. 102–121; DOC-NARA-004/005/006 | Collection route verified; item review pending |
+| DOC-AARO-001 | AARO historical record report, 2024 | Official retrospective synthesis | O | Public secondary reproduction located; direct official object not yet page-verified | Not counted in verified total |
+
+### 30.1 Verified count reconciliation
+
+The 12-count dashboard includes DOC-1947-001, DOC-1947-002, DOC-1947-005, DOC-1995-001, DOC-1995-002, DOC-1995-003, DOC-1997-001, DOC-1950-001, DOC-NARA-001, DOC-NARA-002, DOC-NARA-003, and DOC-AF-001. DOC-1950-002 and DOC-NARA-004 through DOC-NARA-006 are retained as verified interpretation, catalogue, or archival-context records but are not counted as additional primary/official documents for this release; the count is intentionally conservative.
+
+### 30.2 Source quality note
+
+The two reports and GAO report are authoritative for what their authors searched, found, and concluded. They are not interchangeable with the underlying 1947 records. Where a report cites a journal, technical report, interview, or attachment, this index records the dependency rather than pretending that the cited source was independently reviewed.
+
+---
+
+## 31. Validation and change log
+
+### 31.1 Validation performed for this release
+
+- Top-level architecture contains exactly 32 numbered sections.
+- Stable document IDs run through the source register and are used consistently in claims and chronology.
+- Stable person IDs run P-001 through P-033 with no duplicate person rows.
+- Stable claim IDs run CLM-001 through CLM-027.
+- Stable gap IDs run GAP-001 through GAP-018.
+- Stable lead IDs are reserved in section 32 and total 15.
+- The 12 verified primary/official count is reconciled explicitly in section 30.1.
+- Official explanations, contemporary facts, testimony, mediated reproductions, hypotheses, and unverified allegations are labeled separately.
+- No unsupported quotation is presented as a primary record.
+- No unverified 9 July original scan, medical file, physical specimen, or Flight 4 launch log is represented as inspected.
+- All cited web links use direct official, archival, or clearly identified reproduction routes.
+
+### 31.2 Change log
+
+| Date | Change |
+|---|---|
+| 14 Dec 2026 | Initial public repository and single-file index created |
+| 14 Dec 2026 | Added GAO two-record finding, retention caveats, Air Force 1995/1997 reports, FBI Hottel boundary, NARA Blue Book statement, source register, people/claim/gap/lead registers |
+
+### 31.3 Reproducibility note
+
+The research baseline included the official web pages and searchable text mirrors listed in the source register. Internet Archive text was used for efficient searching where direct Defense/Air Force PDF delivery returned access errors; the official publisher URLs remain the preferred citation targets. No local cached file is treated as a public source unless its originating URL is recorded here.
+
+---
+
+## 32. Next actions
+
+| ID | Action | Evidence target | Priority |
+|---|---|---|---|
+| LEAD-001 | Obtain an authenticated full 9 July 1947 Roswell Daily Record scan through the city/newspaper archive or a library microfilm repository | DOC-1947-004; GAP-002 | High |
+| LEAD-002 | Obtain the original or certified copy of the July 1947 combined 509th/RAAF history and its cover/certification page | DOC-1947-001; GAP-003 | High |
+| LEAD-003 | Capture the FBI teletype scan with page metadata, routing marks, and repository identifier | DOC-1947-002; GAP-004 | High |
+| LEAD-004 | Search NARA RG 341 source files for the original teletype, history, press materials, and transfer records | DOC-NARA-003; GAP-004/005 | High |
+| LEAD-005 | Request Air Force/NARA catalog-level identifiers for Crary journal pages used in the Flight 4 conclusion | DOC-MOGUL-001; GAP-009 | High |
+| LEAD-006 | Retrieve the complete NYU technical/progress report set and compare flight tables with the Air Force report | DOC-MOGUL-001; GAP-010 | High |
+| LEAD-007 | Build a transparent June–July 1947 wind/trajectory model with assumptions and uncertainty bands | CLM-011; GAP-011 | Medium |
+| LEAD-008 | Inspect the 10 July Alamogordo newspaper original and identify the photographers, officers, and publication chain | DOC-1947-006; GAP-012 | Medium |
+| LEAD-009 | Review NARA audiovisual item records and transcripts for Cavitt, Moore, Trakowski, Dennis, Fulgham, and other interviewees | DOC-NARA-004/005; GAP-016 | High |
+| LEAD-010 | Obtain direct archival records for the 1956 KC-97 accident and compare dates, names, and hospital descriptions | DOC-ACCIDENT-001; GAP-013 | Medium |
+| LEAD-011 | Obtain the complete 1959 accident/clinical record set and preserve a page-level provenance ledger | DOC-ACCIDENT-002; GAP-014 | Medium |
+| LEAD-012 | Audit the earliest published body claims, separating first-hand, second-hand, and anonymous sources | CLM-014/025; GAP-015 | High |
+| LEAD-013 | Search for Air Materiel Command, Wright Field, and Weather Service transfer/identification records for July 1947 | GAP-005/006 | High |
+| LEAD-014 | Reconcile all later witness claims against the original interview audio/transcript rather than dependent books | CONTR-010; GAP-016 | Medium |
+| LEAD-015 | Add cryptographic receipts and retrieval dates for each future digital object without changing source classifications | Section 4 and 31 | Ongoing |
+
+### 32.1 Decision gate for a future revision
+
+A later revision may strengthen or weaken a claim only when it adds a citable record, corrects a provenance error, or documents a reproducible analytical step. Repetition, popularity, a new anonymous account, or an uncited image is not sufficient.
+
+### 32.2 Public research standard
+
+The next revision should preserve the central separation:
+
+- **Established:** a 1947 public report and military/FBI records exist; a recovery of material was reported; later official searches and reports exist.
+- **Official explanation:** Project Mogul, likely NYU Flight 4, and later dummy/accident conflation.
+- **Testimony:** later witness and affidavit accounts.
+- **Unresolved:** exact material identity, complete chain of custody, original newspaper custody, missing records, and the historical origin of every body/medical/cover-up story.
