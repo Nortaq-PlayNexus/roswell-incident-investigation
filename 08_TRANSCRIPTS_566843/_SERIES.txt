@@ -1,0 +1,16 @@
+NAID 566843 | localId 341-ROSWELLa | itemCount 18 | Unrestricted
+Series: Sound Recordings Relating to "The Roswell Reports"
+Interviewer throughout: Col. Richard L. Weaver, USAF ret. (confirmed 3-s1 self-identification;
+10-s1 references having written the report and supplied a copy).
+
+Interviewees divide into two groups:
+  balloon side — Holloman Balloon Recovery Branch, Aeromed Lab personnel (e.g. 11-s1 Kittinger)
+  crash side   — Donald Schmitt; alleged RAAF Hospital witnesses
+
+Item 1 absent. Items 2,4,6,7,8,9,12,15,18 defective or partial — see 05_gaps/gap_register.tsv.
+Transcripts are machine output from faster-whisper small.en; names require verification.
+
+Pattern: each interview opens with Weaver describing the GAO tasking and the prior report;
+subject names itself within the first ~45 seconds. Interviewees are contacted at home addresses,
+clustered near former postings (Mary Esther FL = Eglin/Hurlburt; Altamonte Springs FL).
+Boilerplate opening means the first ~40s is not evidentiary.

@@ -1,0 +1,306 @@
+# source: 341-roswell-13-s1.mp3  peak: 1.012
+[    0.00 ->     4.00] Well, we'll just get going right away.
+[    4.00 ->    11.00] The first thing I'd just like to know is where you were born and raised, and you live here
+[   11.00 ->    12.00] in Grants, New Mexico.
+[   12.00 ->    16.00] How long have you lived in New Mexico?
+[   16.00 ->    23.00] Okay, I was born in Tularosa, New Mexico, on the 14th of March, 1931.
+[   23.00 ->    33.16] I lived there for four years, and then in 1935, my family moved to Hope, New Mexico, close
+[   33.16 ->    34.16] to Artesia.
+[   34.16 ->    41.08] We were there two years, and then we moved from there to Aztec, New Mexico, where I
+[   41.08 ->    52.68] went to school, grew up, and in 1949, I enrolled at New Mexico A&M College, it's now New
+[   52.68 ->    61.56] New Mexico State University. I graduated from there in 1954, and after working approximately
+[   61.56 ->    73.28] a year in various positions, I entered the U.S. Air Force to fulfill my active duty commitment
+[   73.28 ->    82.28] that I acquired by going through Advanced ROTC at New Mexico State.
+[   82.28 ->    90.28] On the 16th of May, 1955, I reported for active duty, my first duty station, at Wright-Patterson
+[   90.28 ->    91.28] Air Force Base.
+[   91.28 ->    96.28] For six months, I was a judo and combatting instructor, after which I transferred into
+[   96.28 ->   101.64] transferred into the impact branch of the escape section, or the escape section of the
+[  101.64 ->   114.84] ARMED lab, and during that assignment, I worked on high altitude bailout and on parachute landing
+[  114.84 ->   122.84] injuries, I was a test parachutist, also a test subject for project mercury suit evaluation
+[  122.84 ->   131.84] for various, as a test subject for various research projects involving spaceflight,
+[  131.84 ->   136.84] suit evaluation, checking instrumentation for extended spaceflight,
+[  136.84 ->   148.84] and a variety of items of low bulk, space diet, and various things like that.
+[  148.84 ->   158.08] And so you went to Wright-Patterson and you worked on these projects, and what else did
+[  158.08 ->   159.08] you do?
+[  159.08 ->   161.76] And what year did you retire from the Air Force?
+[  161.76 ->   167.32] I retired from the Air Force on the first of March, 1979.
+[  167.32 ->   178.00] I began my job here in Grant's on the second of January, 1979, but I was on terminal leave
+[  178.00 ->   184.00] for two months. So I was actually in the Air Force two months while I was also working for the state.
+[  184.00 ->   188.00] And I've been here in Grant's since that time.
+[  188.00 ->   193.00] So when you left Wright-Patterson then you went, what other assignments did you hold before you retired?
+[  193.00 ->   204.00] From Wright-Patterson I got transferred to Alaska where I was assigned the responsibility as an educational specialist.
+[  204.00 ->   213.52] That's what I transferred up there as, and that was going back to the period when I was
+[  213.52 ->   216.52] a judo in combatting some structure.
+[  216.52 ->   219.08] That's the AFSC I went up there under.
+[  219.08 ->   220.08] About what year was that?
+[  220.08 ->   221.08] When you left Wright-Patterson.
+[  221.08 ->   222.08] When I left Wright-Patterson, yes.
+[  222.08 ->   223.08] One year was that.
+[  223.08 ->   226.08] And that was in the 4th of March, 1960.
+[  226.08 ->   238.08] March 1960, I flew from Sea-Tac Airport, Seattle, Tacoma area, up to Elmador Air Force Base
+[  238.08 ->   244.80] in Anchorage, Alaska. I was there. The active, or the service commitment there, or the assignment
+[  244.80 ->   252.00] was normally a three-year tour, but while there I applied for graduate training in microbiology
+[  252.00 ->   261.12] through Air Force Institute Technology and I was selected for that but in order to make my return to
+[  262.32 ->   271.12] South 48, the coincide with my entry into school, I really extended the six months I was in Alaska
+[  271.12 ->   278.80] three and a half years. From there I reported to the University of Arizona in Tucson enrolled in
+[  278.80 ->   282.96] in the graduate training program in microbiology.
+[  282.96 ->   286.96] That took two years, and from the University of Arizona,
+[  286.96 ->   291.00] I was transferred to the School of Aerospace Medicine,
+[  291.00 ->   294.44] Brooks Air Force Base, San Antonio, Texas,
+[  294.44 ->   299.64] where I worked in the Mandarin Laboratory Program,
+[  299.64 ->   306.96] and became an observer in the altitude chambers,
+[  306.96 ->   315.96] And then worked in microbiology testing, disinfectants against mycobacterium tuberculosis,
+[  315.96 ->   325.96] analyzing space foods, evaluating the use of microwave heating for SAC,
+[  325.96 ->   332.96] Misapproved Feeding Programs, and a variety of projects like that.
+[  332.96 ->   339.96] I was also doing diagnostic mycology for the epidemiology laboratory at the Lackan Air Force Base.
+[  339.96 ->   346.96] And that later got transferred over to Brooks Air Force Base, and I continued doing microbiological work.
+[  346.96 ->   356.96] From there, I was transferred in November, 1981, back to Wright-Patterson.
+[  356.96 ->   386.44] I think at that time it was the impact branch, but it was also a test subject on the test
+[  386.44 ->   396.88] equipment, vibration and impact equipment, and I was in that position doing parachute
+[  396.88 ->   405.28] landing injury research. For about one year, I was transferred to the toxicology laboratory
+[  405.28 ->   412.28] where I was getting started in analyzing the effects of
+[  412.28 ->   418.28] rocket fuels, rocket fuel spills on soil microflora.
+[  418.28 ->   423.28] And then I transferred back again to the impact branch,
+[  423.28 ->   427.28] continuing my research on parachute landing injury.
+[  427.28 ->   432.28] And about the last six months of my career,
+[  432.28 ->   444.16] I was transferred to the Point Technology Division, where I was the FTD salesman with
+[  444.16 ->   451.48] the AEROMED lab, the Life Support System Project Office, the Human Resources Lab, and other
+[  451.48 ->   463.48] spider spoke. I was providing important technology to those clients. And concurrently with that,
+[  463.48 ->   468.48] since I was not able to get an assignment to Curtin Air Force Base or Halton Air Force
+[  468.48 ->   473.48] Base or New Mexico State University, I was trying to get to New Mexico because of the
+[  473.48 ->   477.48] poor health of my parents and I wanted to get out here where I could spend some time
+[  477.48 ->   480.28] some time with them before they passed on.
+[  480.28 ->   481.72] I did not make it for my father,
+[  481.72 ->   486.60] but I applied in various positions
+[  486.60 ->   489.56] and one of the positions I applied for
+[  489.56 ->   493.08] was with the New Mexico Environmental Improvement Division
+[  493.08 ->   497.32] as an environmentalist, and that's the position I got.
+[  497.32 ->   500.44] And so after being with the FTD
+[  500.44 ->   502.00] for approximately six months,
+[  502.88 ->   504.80] I was offered a position here in Grant's
+[  504.80 ->   507.00] and I accepted it.
+[  507.00 ->   510.72] And I'm currently retired.
+[  510.72 ->   515.96] So also during when you were a Wright-Patterson Air & White 50, you worked in the U2 project?
+[  515.96 ->   523.08] Yes, I was a sign, worked with the U2 project, Project Joyboy,
+[  523.08 ->   528.84] in which I developed a protocol for testing the escape mechanism.
+[  528.84 ->   530.32] I drafted protocol.
+[  530.32 ->   534.16] I was not actively involved in conducting any tests.
+[  534.16 ->   540.44] I don't know whether they conducted any tests on that project or not, but I was specifically
+[  540.44 ->   547.44] selected to develop a protocol for evaluating the escape mechanism in the U-2.
+[  547.44 ->   548.44] All right.
+[  548.44 ->   562.48] Okay, so one of the projects that we've identified that may have bearing on this so-called Bravo
+[  562.48 ->   571.76] incident was Project 7218, which became known as Project Hide-I, then it became Project 7222,
+[  571.76 ->   577.52] known as Project Excelsior. And just like you to describe how you became involved,
+[  577.52 ->   581.04] and what capacity, and how long were you participating in this project?
+[  582.40 ->   589.04] Well, when I transferred into the escape section, I was given the opportunity to
+[  589.04 ->   593.40] to work on the High Altitude Bailout Project,
+[  593.40 ->   598.44] in which dummies were being launched
+[  598.44 ->   601.20] from balloons at Halman Air Force Base,
+[  601.20 ->   606.20] to study unstabilized freefall,
+[  608.28 ->   610.76] and to follow on that with stabilized freefall.
+[  612.16 ->   614.28] I got in on the very tail end
+[  614.28 ->   616.84] of the unstabilized dummy drops,
+[  616.84 ->   621.84] which was being conducted by Lieutenant Gene Schwartz.
+[  622.12 ->   627.12] And I made, I think, one or two trips with Lieutenant Schwartz
+[  628.32 ->   632.40] to Halman Air Force Base on the unstabilized
+[  632.40 ->   636.76] dummy drop projects during which we launched
+[  638.76 ->   640.22] Dummies on balloons.
+[  641.48 ->   646.16] And then upon Lieutenant Schwartz's separation
+[  646.16 ->   656.88] the Air Force. I stayed on the project and I was a project officer for coordinating the
+[  659.04 ->   665.68] launches of the dummy drop tests. I was the Aeromed lab representative working with the
+[  665.68 ->   674.40] Bloom branch at Holland Air Force Base and the Parachute branch of the equipment laboratory at
+[  674.40 ->   676.74] at Wright-Patterson Air Force Base.
+[  676.74 ->   681.90] I also relied on the instrumentation branch
+[  681.90 ->   683.34] of the Air Med Lab,
+[  683.34 ->   685.54] instrumentation on the dummy drops,
+[  685.54 ->   689.06] and also the photographic laboratory
+[  689.06 ->   691.42] for photographic instrumentation.
+[  692.66 ->   696.98] And I was a project officer on the unstabilized
+[  696.98 ->   701.98] dummy drops, which lasted from 1956
+[  701.98 ->   719.10] 1956 until live jumps in 1959. During, in November 1959. At what point did you, what time did
+[  719.10 ->   728.46] Swartz leave when you took over? Swartz left in the spring of 1956 as I recall. So then
+[  728.46 ->   732.06] And did you take over his position?
+[  732.06 ->   740.26] I took over his, well, it was not an authorized position.
+[  740.26 ->   749.34] The Air Med Lab had many people that were in unauthorized slots, and I was one of those.
+[  749.34 ->   754.54] They had resource of research officers, and they had the work, and even though we were
+[  754.54 ->   760.54] not holding down an authorized slot on the matting document, we were doing the work.
+[  760.54 ->   764.54] And I do not believe Schwartz was in an authorized slot.
+[  764.54 ->   769.54] And I just took over the work he was doing.
+[  769.54 ->   776.54] I ended up writing a tech report, Part 1, on Lieutenant Schwartz's efforts.
+[  776.54 ->   782.54] And then I wrote Part 2 on the stabilized dummy drops
+[  782.54 ->   785.54] which was my part of the research project.
+[  790.90 ->   794.38] Now I'm going to probably reference the research I've
+[  794.38 ->   794.86] conducted.
+[  794.86 ->   798.94] I've been able to obviously get both of those technical reports.
+[  798.94 ->   802.50] We've gotten the project record book kept by Tenoch Schwartz.
+[  802.50 ->   806.14] And we've also gotten some project records
+[  806.14 ->   811.10] that shows where some of the dummies, some of the conditions
+[  811.10 ->   815.54] where they went, were launched and where they landed, things like this. So going
+[  815.54 ->   820.70] back to the reports, you wrote both of these reports? Yes, I wrote both the reports.
+[  820.70 ->   828.50] When Lieutenant Schwartz separated from the service, he was told that he had to
+[  828.50 ->   834.62] do the tech report on his project and he turned in, I believe, one and a half
+[  834.62 ->   845.60] typewritten, double-spaced pages of text and I believe some photographs and that
+[  845.60 ->   852.06] was to constitute his tech report. Upon reviewing the document I felt they did
+[  852.06 ->   859.86] not do the project justice and I asked Major Rufus R. Hespero, the branch chief,
+[  859.86 ->   868.54] If it would be all right for me to write the tech report, I believe at that time he was
+[  868.54 ->   874.66] still the section chief, because he got promoted from section chief to branch chief later on.
+[  874.66 ->   882.90] But he was the section chief, I believe, when this was taking place, and Major Hesburgh gave
+[  882.90 ->   891.82] me information to go ahead and write the tech report. And I researched the project files
+[  891.82 ->   897.82] that Lieutenant Schwartz had left and coordinated with University of Dayton, which was doing
+[  897.82 ->   906.86] the data reduction, and had them write the data reduction portion of the report. I can't
+[  906.86 ->   914.98] take credit for altering that portion. But in documenting the research that occurred
+[  914.98 ->   922.66] during the launches and so forth, yes, I gleaned that from the project record books and wrote
+[  922.66 ->   923.66] the report.
+[  923.66 ->   934.26] All right. Okay. So now we're reviewing the documents. Obviously, the objective of the
+[  934.26 ->   943.22] was to launch anthropomorphic dummies to very high altitude, 70 to 100,000 feet, and to record
+[  943.22 ->   947.46] the photographs, the things that are, their free fall characteristics, both stabilizing and
+[  947.46 ->   955.54] unstabilizing. That is correct. That's coming up, okay. When you use these dummies, did you,
+[  955.54 ->   960.66] were all tests successful, or did you have, sometimes had difficulty with parachute deployment
+[  960.66 ->   966.26] It seems we had more problems than we had successes.
+[  966.26 ->   977.38] I would not call any of the launches failures, but we had unusual things occur like launching
+[  977.38 ->   984.66] a balloon with a couple dummies on it, and the dummies reach altitude but fail to cut
+[  984.66 ->   988.66] down because of some instrumentation problem.
+[  988.66 ->   995.68] launch I recall we made from the runway at Almond Air Force Base. The balloon was
+[  995.68 ->  1004.32] launched with the dummies and started ascending and within a few seconds the
+[ 1004.32 ->  1008.82] dummies cut down from the balloon and they impacted there on the runway and it
+[ 1008.82 ->  1017.70] was determined that the cut down command was triggered by a police radio call in
+[ 1017.70 ->  1025.34] Los Angeles, California. It was a foreign signal that caused the dummies to cut down.
+[ 1025.34 ->  1033.38] So we had those extremes. We had some launches that were successful. As the dummies were
+[ 1033.38 ->  1038.98] launched successfully, they cut down from balloon successfully. But to this day, I don't
+[ 1038.98 ->  1045.50] know whether the dummies or instrument packages were ever recovered. Because they were free
+[ 1045.50 ->  1056.50] flying balloons, and they were at the mercy of the wind conditions aloft. And I know one
+[ 1056.50 ->  1064.62] dummy dropped. We got the balloon instrumentation box that had cameras aboard, and you see the
+[ 1064.62 ->  1071.62] dummy dropping away. You see below the sled track that Colonel Stapp rode on. You see the
+[ 1071.62 ->  1080.34] edge of the white sands, that dummy apparently impacted, I think it was a failed, I think
+[ 1080.34 ->  1089.54] the canopy did not open properly and the dummy impacted presumably in the white sands and
+[ 1089.54 ->  1094.58] was buried and I don't know whether it's ever been recovered or not. I know on subsequent
+[ 1094.58 ->  1105.50] trips to Holland Air Force Base. On one or two trips, I personally went out and walked
+[ 1105.50 ->  1114.98] the area, the White Sands Dunes, adjacent to the sled track, and I never found any evidence
+[ 1114.98 ->  1121.30] of the dummy or the parachute or anything like that. And the parachutes that we were using
+[ 1121.30 ->  1125.30] were bright colors to make them
+[ 1125.30 ->  1129.06] readily identifiable. They were international orange and
+[ 1129.06 ->  1131.90] fuchsia
+[ 1131.90 ->  1133.70] red canopies
+[ 1133.70 ->  1139.02] things like that to enhance recovery.
+[ 1139.02 ->  1141.98] And then talking about the malfunctions
+[ 1141.98 ->  1144.64] was there ever a situation where a streamer
+[ 1144.64 ->  1147.50] type situation would occur with the dummies?
+[ 1147.50 ->  1149.78] Yes
+[ 1149.78 ->  1156.82] I believe the project record books do reflect several streamers that occurred.
+[ 1156.82 ->  1168.62] The multi-stage parachute was somewhat complicated, and I think Mr. Bopry would be able to, the
+[ 1168.62 ->  1176.34] designer of the system, would be able to better explain the operation of the chute and possibly
+[ 1176.34 ->  1185.46] explain why some of the malfunctions occurred. I think the project record book from my report
+[ 1185.46 ->  1197.70] does indicate what was determined to be the problem of instrumentation failures. The parachute
+[ 1197.70 ->  1209.58] It was released by a squib that was fired by some signal, radio signal, or some electronic
+[ 1209.58 ->  1220.30] signal that was dependent on altitude, barometric pressure, and a timer, and when you have instrumentation
+[ 1220.30 ->  1234.30] Something like that is possible for an electronic connection to become disconnected and the signal doesn't get through and the canopy fails to deploy.
+[ 1234.30 ->  1242.30] So you could have the streamer type situation where the dummy would just, the dummy in the bright red parachute would just stream to the ground.
+[ 1242.30 ->  1243.30] That is correct.
+[ 1243.30 ->  1249.30] And then the other situation could be, there would be no, the dummies would not be released from the ground.
+[ 1249.30 ->  1252.90] That occurred on more than one occasion.
+[ 1252.90 ->  1255.10] The dummy failed to release.
+[ 1255.10 ->  1258.98] So you had two dummies in the release rack
+[ 1258.98 ->  1262.22] that's clearly depicted in the report.
+[ 1262.22 ->  1264.50] And then this would all come down together?
+[ 1264.50 ->  1269.10] On the launch rack that was designed specifically
+[ 1269.10 ->  1271.78] for dummy launches.
+[ 1271.78 ->  1274.46] We had had problems with, we would just
+[ 1274.46 ->  1284.54] to spend two dummies under the balloon instrumentation pack, and the dummies would be cut away. But
+[ 1284.54 ->  1293.82] as they cut away, the first dummy would drag across the second dummy, and we had equipment
+[ 1293.82 ->  1300.38] damage, internal damage, and it did cause
+[ 1300.38 ->  1303.30] instrumentation failures.
+[ 1303.30 ->  1308.66] So the full potential of the dummy drop
+[ 1308.66 ->  1312.46] was not really realized, but not obtained.
+[ 1312.46 ->  1314.66] So when you were going to have a dummy drop,
+[ 1314.66 ->  1317.78] did you ordain all these different organizations?
+[ 1317.78 ->  1320.50] Did you know exactly where the dummy was going to land?
+[ 1320.50 ->  1323.26] We never knew exactly where the dummy was going to land.
+[ 1323.26 ->  1328.62] We relied heavily on the meteorology section, Duke-Gillenberg, at Holland Air Force Base,
+[ 1328.62 ->  1342.50] and he would upon assessing the weather conditions and weather projections, he would recommend
+[ 1342.50 ->  1346.70] where we would launch the dummy to impact in a certain area.
+[ 1346.70 ->  1350.90] There were times when we launched away from Holland Air Force Base, there were other
+[ 1350.90 ->  1360.86] times when we lost from Holland Air Force Base and the weather conditions were, what we were
+[ 1360.86 ->  1369.78] going to see in weather development were predictions, and the predictions were not always accurate.
+[ 1369.78 ->  1378.34] So we really never knew exactly where the dummy drops, the dummies were going to drop.
+[ 1378.34 ->  1388.82] The balloon was again free flying and it went where the wind took it and then when the dummies
+[ 1388.82 ->  1397.98] cut down they would essentially free fall from that point to about 14,000 feet where
+[ 1397.98 ->  1405.22] the main canopy was to deploy and once that canopy deployed so the dummy could be drifting
+[ 1405.22 ->  1413.56] And again, you didn't know exactly where the dummies were going to be cutting down, so if
+[ 1413.56 ->  1423.04] you had a free fall into the ground, you had the instrumentation to sort of pinpoint an
+[ 1423.04 ->  1426.52] area, but the pinpointing was not totally accurate either.
+[ 1426.52 ->  1427.52] All right.
+[ 1427.52 ->  1433.40] Staying with that, as far as recovery, did you ever go out on recovery, Seth?
+[ 1433.40 ->  1434.40] Okay.
+[ 1434.40 ->  1451.40] I went on one recovery, and as I recall, this was a launch made west of Holloman Air Force Base, the west of Las Cruces.
+[ 1451.40 ->  1462.40] And the dummies cut down over the, or now the test range, which was west of the San Andreas Mountains.
+[ 1462.40 ->  1469.60] I did recover one package, and I believe it was an instrument package on a dummy,
+[ 1469.60 ->  1475.44] but I don't think, as I recall, we were not able to locate, or I was not able to locate
+[ 1476.32 ->  1483.36] the other dummy instrument package. It depends on who I don't recall exactly,
+[ 1483.36 ->  1489.92] but I do recall having recovered some of the equipment, because it had been a very long day,
+[ 1489.92 ->  1497.92] And as I had the package in the back of the weapons carrier, I had checked out.
+[ 1497.92 ->  1499.92] I was going back to Halman Air Force Base.
+[ 1499.92 ->  1502.92] I became quite tired and sleepy.
+[ 1502.92 ->  1512.92] And I pulled off at the White Sands Missile Range headquarters turn off of the highway.
+[ 1512.92 ->  1515.92] And I went to sleep.
+[ 1515.92 ->  1522.08] I was awakened by a military policeman who was checking to see if everything was okay.
+[ 1522.96 ->  1529.52] I assured him I was okay and explained why I was sleeping there and I went on back over to
+[ 1529.52 ->  1535.52] Holland. Just to kind of pinpoint what the area we're talking about here on the map in New Mexico,
+[ 1536.72 ->  1539.92] what exactly the area would you think you recovered that particular dump?
+[ 1539.92 ->  1550.04] And the dummy was north of Highway 70, and it was between Las Cruces and Oregon, or between
+[ 1550.04 ->  1553.68] Las Cruces and St. Augustine past, north.
+[ 1553.68 ->  1573.98] And it was, oh, I would say approximately east of Leesburg or Radium Springs, but closer to the mountain.
+[ 1573.98 ->  1581.18] Radium Springs and Leesburg are on Highway 85 between two of the consequences of Mars Cruises.
+[ 1581.18 ->  1589.10] So how did you, you got this dummy, what kind of vehicle did you have?
+[ 1589.10 ->  1592.30] I was in a weapons carrier.
+[ 1592.30 ->  1600.66] For these balloon launches we used weapons carriers almost exclusively because we had
+[ 1600.66 ->  1606.06] the haul equipment and we wanted a vehicle that we could take off road in the event
+[ 1606.06 ->  1610.82] of recovery, take off road to make launches.
+[ 1610.82 ->  1618.18] And so we had to have a pretty good general purpose vehicle, four-wheel drive.
+[ 1618.18 ->  1625.18] I don't believe a jeep would have been terribly practical because you don't have much space
+[ 1625.18 ->  1628.22] for your equipment and so forth.
+[ 1628.22 ->  1629.22] And...
+[ 1629.22 ->  1630.22] To the weapons carrier?
+[ 1630.22 ->  1631.22] To the weapons carrier?
+[ 1631.22 ->  1632.22] To the weapons carrier?
+[ 1632.22 ->  1633.22] Open back vehicle?
+[ 1633.22 ->  1637.98] No, it might be a weapons carrier designed like one of the ambulances.
+[ 1637.98 ->  1639.98] You have it enclosed.
+[ 1639.98 ->  1643.98] sort of like a van.
+[ 1643.98 ->  1645.98] But it had cargo carrying capacity.
+[ 1645.98 ->  1647.98] And would you use it to the dummy, I guess,
+[ 1647.98 ->  1650.98] and threw it in the back?
+[ 1650.98 ->  1655.98] No, when we went to a launch site,
+[ 1655.98 ->  1658.98] we seldom carried, as I recall,
+[ 1658.98 ->  1664.98] we seldom carried the dummy with us.
+[ 1664.98 ->  1667.98] We would rig up the launch package
+[ 1667.98 ->  1674.74] in the bay of the balloon branch on our launch rack. We would have the dummies equipped, but
+[ 1674.74 ->  1681.22] we still had test equipment that we had to check the instrumentation before making the
+[ 1681.22 ->  1688.70] launch, and we had tools and so forth. And there were generally two or three of us, possibly
+[ 1688.70 ->  1696.58] four, because parachute riggers would also be with us. And so we would have, when I say
+[ 1696.58 ->  1701.42] a small party going to the launch, checking packages
+[ 1701.42 ->  1704.58] over before we actually make the launch.
+[ 1704.58 ->  1710.14] In some cases, due to the way we made the launch rack,
+[ 1710.14 ->  1715.64] so it had legs to stand on.
+[ 1715.64 ->  1721.18] It was sort of a triangular structure,
+[ 1721.18 ->  1729.66] under which we could suspend two dummies in a sort of a partially laid out position.
+[ 1730.50 ->  1733.10] But we wanted the dummies not in contact with each other,
+[ 1733.10 ->  1735.50] so we had the upper dummy and the lower dummy.
+[ 1737.14 ->  1740.90] But in order to work on the package, we had to have legs
+[ 1740.90 ->  1744.24] so that we could have the launch rack freestanding.
+[ 1744.24 ->  1753.24] Once we got it tied to the balloon and picked up by the launch truck, the bomb service truck,
+[ 1753.24 ->  1767.24] we would have to unbolt the front legs of the rack so that it would be no longer freestanding because it had to be suspended.
+[ 1767.24 ->  1779.24] And this way you did not have any excess equipment or material that could possibly interfere with the dummy dropping away properly.
+[ 1779.24 ->  1787.24] So these launches, you did them, you said you did some on base, but then you remember doing some west of Holloman Air Force Base?
+[ 1787.24 ->  1799.64] over, as I recall, west of Las Cruces, but I'd have to refer to the research report to
+[ 1799.64 ->  1800.64] be specific.
+[ 1800.64 ->  1807.12] Yeah, the records do show that there were definitely dummies launched from that, over in that area
+[ 1807.12 ->  1809.80] that we described there, west of Las Cruces.
+[ 1809.80 ->  1810.80] Right.
+[ 1810.80 ->  1814.80] Did you ever go farther north?
+[ 1814.80 ->  1833.80] Yes, on one of the trips, we got the word that some of our research package had been turned in by a rancher in the Roswell area.
+[ 1833.80 ->  1842.80] Over the other side of the mountain. But you never went as far north as up near Sapporo or Magdalena, any of those areas.
+[ 1842.80 ->  1854.56] Well, I know on the live jump program involving Captain Kittinger, I know that we did go to
+[ 1854.56 ->  1859.20] truer consequences, we were going to launch from the truer consequences area.
+[ 1859.20 ->  1864.16] I don't recall, I don't believe we were able to make the launch because weather conditions
+[ 1864.16 ->  1866.84] were not satisfactory.
+[ 1866.84 ->  1871.16] And so we had to, we spent a day.

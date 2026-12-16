@@ -1,0 +1,516 @@
+# source: 341-roswell-14-r2-s1.mp3  peak: 1.226
+[    0.00 ->     6.00] You're, you're chairing this, have you done it?
+[    6.00 ->     8.00] No, I don't think so.
+[    8.00 ->    12.00] You may be pursuing the agenda, sir.
+[   12.00 ->    17.00] Sir, this is the, a copy of the letter you wrote to Colonel Weaver.
+[   17.00 ->    18.00] Yes, sir.
+[   18.00 ->    27.00] And one of the things that you talked about in this letter was that
+[   27.00 ->    31.74] the radar test flights were not recorded, which is exactly what we were just
+[   31.74 ->    37.20] discussing a moment ago in your kitchen. Would you go over again what
+[   37.20 ->    43.80] you just described as far as this particular test flight that occurred, what
+[   43.80 ->    53.52] we just went through in there? Well, as I said initially, the essence in trying to
+[   53.52 ->    58.48] develop constant level balloons we needed to know what the altitude was. And at the
+[   58.48 ->    65.46] same time we were under a lot of pressure to carry the test microphones for the
+[   65.46 ->    71.84] Watson Laboratory and Columbia people. We got into an operation at Alamogordo in
+[   71.84 ->    79.76] early June of 1947 in which we were required to make flights and which the
+[   79.76 ->    85.72] The tracking of the flights would be provided by the Watson Laboratory radar that was already
+[   85.72 ->    93.40] in place at Alamogordo for tracking the V-2s and other rockets.
+[   93.40 ->    99.92] The Ordnance Corps people were flying over it at White Sands.
+[   99.92 ->   109.56] We came down to fly balloons in early June in which the tracking of the flights was
+[  109.56 ->   116.56] used to be done by radar tracking corner reflector targets, which I think we brought with us.
+[  116.56 ->   122.56] I don't have any evidence of this.
+[  122.56 ->   132.56] So you made your plan in New York to fly. Your primary research was the acoustical detection.
+[  132.56 ->   133.56] That's correct.
+[  133.56 ->   137.56] The secondary was the refining the technique of constant level boarding.
+[  137.56 ->   145.56] And that was on hold until we got the delivery of the polyethylene balloon that was scheduled for the end of June.
+[  145.56 ->   155.56] And so in the first of June, we came really just for the test flights of microphones doing service flights for Watson Laboratories.
+[  155.56 ->   158.56] to fly the balloons in association with V2.
+[  158.56 ->   167.56] Fly meteorological balloons tracked by Watson Library radar on the ML307B targets.
+[  167.56 ->   169.56] I think we brought with us.
+[  169.56 ->   172.56] And you've launched these balloons in conjunction with V2 firing?
+[  172.56 ->   176.56] Well, those went independently.
+[  176.56 ->   182.56] Albert Crary was monitoring the V2 firing.
+[  182.56 ->   184.56] That was with the ground microphones?
+[  184.56 ->   188.28] you're right I beg your pardon yes you'll find in that diary that we try we
+[  188.28 ->   195.36] launched flight eight the these cluster and we did we launched those at three
+[  195.36 ->   200.16] o'clock in the morning for a V2 firing you're quite right I'd forgotten that we
+[  200.16 ->   207.30] we launched those in the morning then the rocket got scrubbed while flight eight
+[  207.30 ->   211.56] was in the air and we were out of meteorological but we're out of plastic
+[  211.56 ->   216.88] balloons that day in early July. This is jumping ahead to early July. And we put
+[  216.88 ->   221.52] up a flight of meteorological, but we inflated meteorological blend for the
+[  221.52 ->   228.44] delayed firing of the V-2 rocket on the afternoon of July 3rd, you'll see. And then
+[  228.44 ->   232.24] that, there was an accident over at White Sands, and the V-2 got scrubbed the
+[  232.24 ->   239.40] second time. And what was flight nine, we launched flight nine, as you will see
+[  239.40 ->   247.52] in here as a dummy flight and it probably had radar targets on it let me
+[  247.52 ->   259.12] just read this this is a cray summary for a week of June 30 June 5 July 1947
+[  259.12 ->   265.60] balloon test 7 8 9 and 10 off this week test 7 scheduled slated for July 1
+[  265.60 ->   270.44] postponed to July 2nd because equipment not ready. 100 tanks of helium obtained
+[  270.44 ->   274.88] from Amarillo on Monday evening. Trakowski went over in C-54 and picked them up.
+[  274.88 ->   281.48] Also radios on receiver set up by NYU but sonoply not operable. Test seven
+[  281.48 ->   287.12] that dawned July 2nd with pieball. One hour first falling with
+[  287.12 ->   290.78] the auto lights. Winds were very light and balloons up between base and
+[  290.78 ->   296.30] and mountains most of the time included a cluster of map balloons followed by C-54
+[  296.30 ->   303.34] several hours and finally landed in mountains near road south of Quadcroft. Before gear could
+[  303.34 ->   308.06] be recovered most of it had been stolen. Stations operating in North Hanger,
+[  308.06 ->   313.18] Quadcroft and Roswell. Shots made repeated at Site 4 and picked up good from North Hanger and
+[  313.18 ->   319.58] from Quadcroft for a while. Nothing from Roswell. On Thursday morning July 3rd a cluster of GM
+[  319.58 ->   326.38] plastic balloons sent up for v2 recording but v2 not fired no shots fired balloons up for some time
+[  326.38 ->   331.66] what what is it what do you what is this shot um explosives on the ground you were doing explosives
+[  331.66 ->   337.42] on the ground and you next go to cray cray cray cray was a query would give you the signal that
+[  337.42 ->   343.74] you he's gonna he'd say oh 400 i'm gonna launch a balloon and oh 500 i'm gonna no he wouldn't want
+[  343.74 ->   349.94] I don't know what he would what people would do is say I want to fight up
+[  349.94 ->   354.30] tomorrow morning so the NYU group would get ready to make a flight and then
+[  354.30 ->   358.74] Craig would go out with his crew and fire explosives up and down the two
+[  358.74 ->   368.48] Rosa Basin while I go over in the air Oh sorry so you have you had multiple
+[  368.48 ->   376.48] The explosions on the ground, the V2, and an explosion on the east coast, from the Caribbean,
+[  376.48 ->   379.64] and you had those timed so you'd know when they were going to take place, and then you
+[  379.64 ->   381.12] were simply waiting for them.
+[  381.12 ->   391.20] They had a time, and we balloon types just fit into the schedule, but the master of timing,
+[  391.20 ->   395.28] bringing all this together, we knew nothing about.
+[  395.28 ->   396.28] We were just scheduled to fly balloons.
+[  396.28 ->   399.16] But you did want to launch early morning for the light wind.
+[  399.16 ->   401.34] We did want to launch early in the morning for the light wind.
+[  401.34 ->   405.80] We had freedom to tell them what we could do and what we couldn't do.
+[  405.80 ->   412.52] We actually, as an addition to everything else, Colonel, we actually flew blocks of TNT on
+[  412.52 ->   419.28] free balloons and fired them while we had other balloons in the air.
+[  419.28 ->   423.44] Now did those have radar targets on them also?
+[  423.44 ->   425.32] Probably.
+[  425.32 ->   432.08] they were those detonated by pressure switch pressure switch that's correct
+[  432.08 ->   437.48] so that were those tracked and was there some sort of log that would tell you
+[  437.48 ->   441.24] where those particular balloons were you wouldn't want to just release TNT to
+[  441.24 ->   445.28] float anywhere would you well they wouldn't go there the balloon was just
+[  445.28 ->   450.04] go up until that burst so and we were on we were on the edge of the restricted
+[  450.04 ->   457.88] area. So the answer is yeah, we did. I'll have to get back to this. The radar tracking
+[  457.88 ->   467.96] car turned out to be busily poor. I don't know why, but they were busily poor and that's
+[  467.96 ->   474.96] why I got off onto this part of it. And then when you ask me the V2 question. Anyway, let
+[  474.96 ->   481.24] me finish this and we'll get back to what you asked. Then there's a Thursday
+[  481.24 ->   486.40] morning Coster G ambulance, V2 not fired, no shots fired, balloons up for some time,
+[  486.40 ->   494.68] no recording, pieballs showed no west winds, balloons picked up by radar, WS,
+[  494.68 ->   500.40] now I presume that means white sand, you'll find it's a hard one. And hunted by
+[  500.40 ->   507.24] somebody's name I couldn't get it said it looks like marioles c-54 located on
+[  507.24 ->   513.00] to our own to a rosa range by air out p.m. with several NYU men by weapons
+[  513.00 ->   518.78] carrier but we never located it rocket postponement 730 p.m. Thursday night which
+[  518.78 ->   523.82] was the third but our last minute before balloon went up v2 was called off on
+[  523.82 ->   529.98] account action of white sands sent up cluster balloons with dummy load balloon
+[  529.98 ->   535.08] flight number 10 on dawn July 5th had gone out with C-54 again with Moses and
+[  535.08 ->   539.74] Doofield to hunt for flight 8 but not sure was found then and then I added a
+[  539.74 ->   545.14] note here flight 8 was never recovered. C-54 went to El Paso July 4th and
+[  545.14 ->   551.04] picked up single Smith plastic balloons and GM cluster plastic balloons and so
+[  551.04 ->   556.78] so the answer is yes we did we did try to coordinate the balloon
+[  556.78 ->   563.46] launchings for the V2 firings. And Crary would also take that as a time of
+[  563.46 ->   570.18] opportunity to to go out on the desert and fire TNT. He had he had vast stocks of
+[  570.18 ->   573.62] explosives available to him. Was that primarily though on the White Sands
+[  573.62 ->   579.82] Range or did he go out into other areas say northwest of Roswell and in other
+[  579.82 ->   584.58] words did he contract with any of the ranchers to to use these locales other
+[  584.58 ->   589.38] than the actual missile range itself? I think, Colonel, he sent all the explosions he made
+[  589.38 ->   595.44] were coordinated with the White Sands Proving Ground people. Alan Maguardo Airfield, later
+[  595.44 ->   604.78] Holloman, was just on the fringe of the Proving Ground at that time. Craig sent his men to
+[  604.78 ->   612.74] all sorts of places over to Roswell, to Artesia, to Hagerman up and down the Pecos River area.
+[  612.74 ->   617.28] He had a place you will read about on Phamians, Texas,
+[  617.28 ->   619.28] which turns out to be just down the real grounding
+[  619.28 ->   623.40] from El Paso, maybe 50 miles.
+[  623.40 ->   627.56] And then he had Don Edmondson
+[  627.56 ->   629.76] went to Silver City frequently.
+[  629.76 ->   632.08] And then he had some place he called Donia.
+[  632.08 ->   633.84] There's a county, it's Las Cruises,
+[  633.84 ->   637.68] it's in Donia, Anac County.
+[  637.68 ->   640.60] And, but I don't know where his Donia site was.
+[  640.60 ->   654.28] But I think he had microphones scattered all around in central New Mexico and west Texas.
+[  654.28 ->   661.12] But the explosions were all created either on White Sands Proving Ground, or there were
+[  661.12 ->   664.32] V-2 rockets, or there were things that were coming from me.
+[  664.32 ->   670.08] I won't take your time now, but you'll find that he talked about cruises, which apparently
+[  670.08 ->   677.76] or maybe there was a cruiser or something firing off the Jersey coast.
+[  677.76 ->   686.88] But to get back, we got off into this, we were talking about tracking, and we went down
+[  686.88 ->   693.92] to, in early June, to make service flights, which were to be tracked by radar, and the
+[  693.92 ->   695.88] radar was unsuccessful.
+[  695.88 ->   704.42] And it's my memory that we made a number of flights just to test out the radar.
+[  704.42 ->   707.96] And these would not have had a reward tag on them.
+[  707.96 ->   709.32] These were throwaway flights.
+[  709.32 ->   716.16] Once a target like this comes down from high altitude or drag, you don't want it back.
+[  716.16 ->   721.80] And it's my memory we didn't want to have anything traced back to us if we weren't
+[  721.80 ->   723.84] going to go out and pick it up.
+[  723.84 ->   727.46] So you just kind of let the material just lie wherever it fell.
+[  727.46 ->   732.70] We shot a balloon into the air and didn't want to do any more.
+[  732.70 ->   733.70] There's some pictures.
+[  733.70 ->   743.22] Here are pictures of our going out to recover things.
+[  743.22 ->   751.70] One of the early flights, we went out a hundred miles east of Roswell, and I remember beyond
+[  751.70 ->   756.26] bottom of the lakes going out into an oil well country, picking up one of our flights
+[  756.26 ->   759.74] that had come down. We aggressively tried to recover our own flights.
+[  759.74 ->   761.86] So were you directed to that location by aircraft?
+[  761.86 ->   762.86] By the aircraft.
+[  762.86 ->   767.70] Did they give you a lat and long landmark?
+[  767.70 ->   777.30] We talked to them by radio. The transmitters on these microphones were so low powered that
+[  777.30 ->   784.10] believe it or not, they had B-17 just orbiting under our balloons with receivers aboard the
+[  784.10 ->   791.30] aircraft. We, of course, would talk to the aircraft and they'd tell us when things would come down.
+[  794.02 ->   799.54] It was a coordinated operation. Were they recording? Okay, so you had explosions or V-2
+[  799.54 ->   804.34] going through. So the aircraft had recording devices to get the acoustical pickup on the
+[  804.34 ->   808.42] balloon, and the aircraft had the recording device that would record the sounds. That's
+[  808.42 ->   813.10] correct. It would record the signal from the balloon. Right. And what media was it recorded
+[  813.10 ->   819.72] on? Brush, brush recorders, or maybe brush recorders, strip chart recorders, feeding
+[  819.72 ->   828.58] out at high speed. You'll see them in here, you'll see the sort of records. Just a graphic
+[  828.58 ->   835.34] representation. And that was recorded on the aircraft. So then that was recorded on the
+[  835.34 ->   840.30] aircraft and then? That's correct. There were, as you'll see when I read, they said they had
+[  840.30 ->   847.24] receivers at Roswell at Alamogordo and they had them on the airplane. But most of the
+[  847.24 ->   851.54] detection was via the aircraft because of the low-power receivers. Most of the
+[  851.54 ->   861.26] was really up at the balloon and received the acoustic signal and sent it down by radio to
+[  861.26 ->   862.26] the aircraft.
+[  862.26 ->   866.06] And the aircraft, it often didn't work.
+[  866.06 ->   875.50] That was the reason why for Operation Sandstone in April and May of 1948, we went up and down
+[  875.50 ->   881.34] the Rio Grande Valley.
+[  881.34 ->   887.26] some of the pictures of that. There's a ground cloth for the balloon to be laid out and there's
+[  887.26 ->   895.10] a balloon being inflated just getting ready and so we tried to get up wind. That's a device from
+[  895.10 ->   901.34] White Sands that was picked up around Carrizozo and was reported into us and we thought it was
+[  901.34 ->   910.14] one of ours and so I took a weapons carrier and drove up there. We were aggressively trying to
+[  910.14 ->   914.06] recover our equipment. That just happened to be something that was on the ground and the fellow,
+[  914.06 ->   919.10] the technician that was, that I said that had been in my group who remembered marking on the table,
+[  919.10 ->   923.58] Herbert Crow, that's a picture he took when we were aggressively trying to recover.
+[  924.22 ->   928.38] Well, that turned out not to be ours. Well, what is it and who did it belong to?
+[  928.38 ->   937.34] Probably was flown by on a rocket or by Marcus O'Day, who was the chief scientist at Watson
+[  937.34 ->   942.78] laboratory, Dr. O'Day, and you'll see when you read the Duffy things, where Duffy thinks
+[  942.78 ->   947.90] well maybe there were things that were formed by Dr. O'Day. But anyway, that just happened
+[  947.90 ->   950.46] to be a picture in the collection of NYU photographs.
+[  950.46 ->   952.42] That's a description.
+[  952.42 ->   957.82] So there were a lot of other people either flying balloons or launching balloons.
+[  957.82 ->   958.82] We were the only balloon fliers.
+[  958.82 ->   959.82] Just came down by parachute.
+[  959.82 ->   960.82] I came down by parachute.
+[  960.82 ->   965.98] But there were a lot of rockets being flown in the early days there, and there were a
+[  965.98 ->   970.70] of high-altitude aircraft. Duffy said that there were dropsigns.
+[  970.70 ->   982.98] Yes, yes. So it could be that some of the material found may not have been associated
+[  982.98 ->   987.06] with the balloon. I mean, it is possible that it could have been something, some other type
+[  987.06 ->   993.98] of material. But the description that Brazil gives gives the impression that it is the
+[  993.98 ->   999.54] rubbery, that smoky rubber of a balloon that's been in the sunlight. It's
+[  999.54 ->  1003.90] circumstantial. That fits exactly what would have been done and
+[ 1003.90 ->  1008.44] orthodox use of radar targets would not have produced what he
+[ 1008.44 ->  1014.06] found. But this is quite right. There's debris that was reported to us that
+[ 1014.06 ->  1016.98] just turned out. This turns to another question. It's like some sort of
+[ 1016.98 ->  1020.22] cylindrical instrument though that's obviously an instrument package of some
+[ 1020.22 ->  1027.22] It had a plexiglass. It looked like it maybe had a UV sensor. There was some optical equipment
+[ 1027.22 ->  1032.22] under the plexiglass dome that was shattered in the front.
+[ 1032.22 ->  1037.22] You're familiar with the popular literature about the various crash sites. There's one crash site,
+[ 1037.22 ->  1040.22] two crash sites, three crash sites, and all that crazy stuff?
+[ 1040.22 ->  1041.22] Yes.
+[ 1041.22 ->  1047.22] Okay. This could be it. What I'm thinking is maybe they collected your...
+[ 1047.22 ->  1052.10] We may have two incidents here where they collected your debris from your radar targets
+[ 1052.10 ->  1057.10] and then there may have been another, something else in the area.
+[ 1057.10 ->  1059.34] There could have been other things from White Sands.
+[ 1059.34 ->  1063.26] The only thing, this was on the edge of the proving ground, there's a story behind this
+[ 1063.26 ->  1073.26] and that is a rancher whose land had been taken from him to form the proving ground
+[ 1073.26 ->  1080.82] cattle that were still on the on what had been his land and he had found this
+[ 1080.82 ->  1084.54] while he was looking for his cattle up near I'll show I can show you on the map
+[ 1084.54 ->  1088.26] if you're interested exactly where it was found. Anyway he called in to
+[ 1088.26 ->  1095.58] Alamogordo about this and so I went up and to see if it was one of
+[ 1095.58 ->  1105.74] of our missing balloons. And while we were there, a range security guard came on the
+[ 1105.74 ->  1115.18] rancher and really castigated him for breaking the law coming back onto the range. So this
+[ 1115.18 ->  1121.94] was really on the range. It would be hard for me to understand how the sort of operations
+[ 1121.94 ->  1126.78] which I knew could have fallen as far away as as these other sites you talk
+[ 1126.78 ->  1130.86] about. This was really on the edge of the on the northeast corner of the range
+[ 1130.86 ->  1136.10] just west of the town of Carrizozo if you know. So that's not too far from here?
+[ 1136.10 ->  1140.10] Well, let's see now, let me, oh, I think I turned back here.
+[ 1145.10 ->  1146.10] Let's see.
+[ 1153.10 ->  1154.10] Right here.
+[ 1154.10 ->  1155.10] Right here.
+[ 1158.10 ->  1161.10] And just, uh, this coral is coming along.
+[ 1161.10 ->  1186.58] I thought I was thinking there, the road, it was going to be okay right here.
+[ 1186.58 ->  1189.74] It was found, let's see, that's, am I right?
+[ 1189.74 ->  1195.82] carousels, isn't it? Yes. And so the, right on this road here, right about there, is where,
+[ 1196.46 ->  1201.26] where, where that load there was found. And here is where the Brazil
+[ 1203.90 ->  1208.62] finding was, just north of this bend of the road here. And there's Roswell. Right. So it's
+[ 1208.62 ->  1216.14] talking, they're talking terms of sites around Corona and in that vicinity. So it's quite
+[ 1216.14 ->  1220.50] possible that there had been other types of debris, you know, from the Proving
+[ 1220.50 ->  1229.26] Ground or? As I say, I find it hard to think that something, while we may have
+[ 1229.26 ->  1236.42] been flying TNT on balloons and being very carefree about it, I really doubt
+[ 1236.42 ->  1240.70] that the thing of any military significance would have fallen this
+[ 1240.70 ->  1246.54] far away from the from the proving ground. It could have but other than your
+[ 1246.54 ->  1251.06] balloons. Other than our balloons. Oh yeah our balloons were those first flights we
+[ 1251.06 ->  1258.94] didn't even coordinate with CAA. People were so eager to go get the
+[ 1258.94 ->  1262.06] measurements that these were gonna be flown from a restricted area and he
+[ 1262.06 ->  1267.38] didn't worry about it. We later went before the Civil Air Board in El Paso
+[ 1267.38 ->  1282.34] but that was that was two or three months later so when you left when you
+[ 1282.34 ->  1286.22] weren't on the field trips how did what was your chain of command at that point
+[ 1286.22 ->  1294.30] when you arrived were who did you report to did you we were somewhat self-contained
+[ 1294.30 ->  1300.30] but we got housing provided by, I guess,
+[ 1300.30 ->  1303.30] cray was our contact, if you will,
+[ 1303.30 ->  1307.30] and somewhere another barracks were made available
+[ 1307.30 ->  1312.30] for us to live in at Alamogordo.
+[ 1312.30 ->  1314.30] Would anyone at Roswell, Army Airfield,
+[ 1314.30 ->  1317.30] have known about your activities, what your purpose was?
+[ 1317.30 ->  1318.30] Not at all.
+[ 1318.30 ->  1323.30] In fact, we went over and tried to get in to the weather station at Roswell,
+[ 1323.30 ->  1329.36] Roswelling because of the atomic bomb security of the 509 we had trouble as I
+[ 1329.36 ->  1335.46] remember we couldn't even get on the base we drove up in weapons carrier to to
+[ 1335.46 ->  1340.06] the Roswell Army Airfield and tried to get on the base and we wanted to go to
+[ 1340.06 ->  1343.46] the weather station wanted to see if we could put a radio sound receiver there
+[ 1343.46 ->  1347.58] and as I remember we got turned away but you ultimately did put a radio sound
+[ 1347.58 ->  1352.34] receiver in a motel we put motels and we just lived out worked out of motels
+[ 1352.34 ->  1357.78] in Roswell. Okay, now I thought I saw that you had a radio sound receiver in Roswell Army Airfield.
+[ 1357.78 ->  1364.82] Well, you're ahead. Again, forgive my memory, but I do remember being turned away, but
+[ 1366.66 ->  1372.18] if you can find it, I'd be glad to have my memory refresh. Okay, next question, just a quick question,
+[ 1372.18 ->  1378.34] is I saw that you had a copy of the file when I found the history there. Right. In the file when
+[ 1378.34 ->  1384.34] when I found history from September, I saw a meeting where Dr. Peeples met with Lieutenant
+[ 1384.34 ->  1393.38] Colonel Joe Briley, 830th Bomb Squadron Commander, 509th Air Group Roswell. Could you know why
+[ 1393.38 ->  1399.70] Dr. Peeples would meet with a squadron commander of a B-29 outfit?
+[ 1399.70 ->  1407.70] Only if he wanted to get in to put a receiver on the base there. That'd be my only guess.
+[ 1407.70 ->  1417.78] We had a big operation. We went back to Alamogordo in September. We had our first 20-foot diameter
+[ 1417.78 ->  1426.18] General Mail balloons. We had a very successful set of balloon launches at Alamogordo in September
+[ 1426.18 ->  1433.34] of 1947. My only guess is trying to have a downwind receiving station.
+[ 1433.34 ->  1449.42] What about then Colonel Blanchard and General Ramey, do you think they may have had any knowledge
+[ 1449.42 ->  1452.70] of what your ultimate purpose was?
+[ 1452.70 ->  1453.70] I think not.
+[ 1453.70 ->  1463.06] I want to tell you something about Colonel J.D. Ryan, are you familiar with the chief of staff
+[ 1463.06 ->  1470.82] of the Air Force later, but Dr. Peebles, Hackman, Murray Hackman, and First Lieutenant Thompson
+[ 1470.82 ->  1475.62] from Air Material Command right over the field to inspect Air Material Commandment installations
+[ 1475.62 ->  1480.34] and to confer with Lieutenant Colonel Braley.
+[ 1480.34 ->  1487.42] Oh, well, Hackman was one of our radio sound operators.
+[ 1487.42 ->  1490.58] There's Colonel John D. Ryan right there.
+[ 1490.58 ->  1497.50] That's interesting. On the morning of this famous press release, July 8th, in the
+[ 1497.50 ->  1505.62] Roswell Daily Dispatch, there is a statement about a flying disk being
+[ 1505.62 ->  1511.66] identified and Colonel J.D. Ryan, who's on the staff of 8th Air Force,
+[ 1511.66 ->  1517.90] said that the Air Force was now using radar targets to measure winds aloft in
+[ 1517.90 ->  1525.46] some stations. And I find that adventurous because apparently in reading the various
+[ 1525.46 ->  1532.10] things that happened in General Ramey's office, apparently someone that afternoon did think
+[ 1532.10 ->  1538.54] that this was a radar target that had been brought in. But the Roswell morning paper
+[ 1538.54 ->  1542.90] clearly showed that there was a knowledgeable person in Fort Worth.
+[ 1542.90 ->  1549.70] Now, is that the, is that in the article, the 8th, 8th July article that Ryan made the
+[ 1549.70 ->  1550.70] statement?
+[ 1550.70 ->  1553.70] Yes, but it's maybe not the article you're talking about.
+[ 1553.70 ->  1556.74] This is the 9th July, 9th July.
+[ 1556.74 ->  1560.10] I can give you a copy of this.
+[ 1560.10 ->  1562.50] You got a copy of 8th July?
+[ 1562.50 ->  1564.58] No, this will be after this.
+[ 1564.58 ->  1566.14] Is this the one that William Holt?
+[ 1566.14 ->  1570.90] No, this is in early that morning, not that afternoon.
+[ 1570.90 ->  1571.90] So, okay.
+[ 1571.90 ->  1576.90] Let's see, I mean, where are my newspaper clipping file?
+[ 1578.90 ->  1581.90] I don't have one. No, I haven't seen one of these.
+[ 1584.90 ->  1589.90] Somewhere in here, there's a folder marked newspaper clipping.
+[ 1593.90 ->  1596.90] It's all yours? Yes.
+[ 1596.90 ->  1598.90] Stuff there.
+[ 1601.90 ->  1626.14] There's the 85 officer, that's not the one I'm looking for.
+[ 1626.14 ->  1632.62] Nuke Goldenberg, in case you mentioned him earlier in one of our conversations,
+[ 1634.94 ->  1637.66] that's one of our altitude controls.
+[ 1645.66 ->  1651.34] Okay, here's the morning paper, report flying disk found.
+[ 1651.34 ->  1659.38] And you can, now that I've identified this, right here, down here is Colonel, somewhere
+[ 1659.38 ->  1667.94] about Colonel Ryan, Colonel J.D. Ryan, and he mentioned the existence of radar wind measuring
+[ 1667.94 ->  1672.86] equipment in the Air Force.
+[ 1672.86 ->  1692.86] Okay, and this is, if you want a copy of that, if you want that, here's the article down there.
+[ 1692.86 ->  1697.86] I hear J.D. Ryan's biography entry became Chief of Staff.
+[ 1705.86 ->  1714.86] Here again, there's subsequently no mention of the radar targets until General Ramey discusses it on the 9th, talking about the material being a balloon.
+[ 1714.86 ->  1716.86] On the afternoon of the 8th.
+[ 1716.86 ->  1717.86] General Ramey?
+[ 1717.86 ->  1718.86] Yes, sir.
+[ 1718.86 ->  1720.86] Let's see.
+[ 1720.86 ->  1727.86] I don't know, they may have been published, may have been published on the night, but apparently it came out of...
+[ 1727.86 ->  1734.86] Okay, you're right, evening of the 8th. That's correct, examination by the Army, revealed last night.
+[ 1734.86 ->  1738.86] This is the high altitude weather balloon.
+[ 1738.86 ->  1739.86] Right.
+[ 1739.86 ->  1743.86] General Ramey, Commander 8th Air Forces, cleared up the mystery.
+[ 1743.86 ->  1754.36] You notice that these pictures here don't show these flaps.
+[ 1754.36 ->  1763.76] This I think is my stepladder that I used to reach high targets when we have these big
+[ 1763.76 ->  1765.92] balloon trains going way up in the air.
+[ 1765.92 ->  1769.72] I'm sure you've seen this.
+[ 1769.72 ->  1777.32] again is an unorthodox use of radar targets, and we did that, and as far as I know other
+[ 1777.32 ->  1778.32] people didn't.
+[ 1778.32 ->  1781.40] Did you ever use radar targets with the polyethylene boom?
+[ 1781.40 ->  1782.40] Yes, sir.
+[ 1782.40 ->  1783.40] Did?
+[ 1783.40 ->  1784.40] Yeah.
+[ 1784.40 ->  1787.48] In fact, somewhere I have a picture of where we flew a missile.
+[ 1787.48 ->  1796.64] We launched a missile for ONR Special Devices Center in 1949, and I have a picture showing
+[ 1796.64 ->  1805.84] the the targets up and down the balloon train there. Do you remember trying to
+[ 1805.84 ->  1810.80] pin down some of these flights that could possibly cause this misunderstanding? Do
+[ 1810.80 ->  1814.76] you remember in those days did you launch you talk about putting the targets with
+[ 1814.76 ->  1819.16] them with the neoprene balloons but at that time period you also launched them
+[ 1819.16 ->  1823.96] with the polyethylene? Well this picture I showed you right here this is a
+[ 1823.96 ->  1831.96] So you used the visual by the aircraft to watch the balloon?
+[ 1831.96 ->  1835.96] They would surf underneath. Were they watching?
+[ 1835.96 ->  1839.96] The aircraft certainly had a balloon to really pick up the microphone signals.
+[ 1839.96 ->  1842.96] That was part of the watching lab operation.
+[ 1842.96 ->  1849.96] Our operation, we depended on radio signs and where we could get radar tracking
+[ 1849.96 ->  1853.96] for our constant level and for, well, for tracking our balloons.
+[ 1853.96 ->  1861.96] But the aircraft operation here was entirely to support Project Mobile.
+[ 1861.96 ->  1866.96] We didn't consider ourselves mobile, so I didn't even know the name.
+[ 1866.96 ->  1872.96] And the one of those things I handed you there, the summary of flights, honey?
+[ 1872.96 ->  1886.40] We've got, you know, you'll find it in the book, let's see there, you've got it, that's
+[ 1886.40 ->  1891.24] one of the flights with a missing, mixed interpretation because of the radio's on.
+[ 1891.24 ->  1897.32] Now, and that took back some, but it talks about the observation, here's a summary of
+[ 1897.32 ->  1906.32] In the one column it says tracking percent and then sometimes it will say by aircraft.
+[ 1906.32 ->  1907.32] Okay, that's true.
+[ 1907.32 ->  1908.32] There it is.
+[ 1908.32 ->  1913.32] Oh, aircraft observation, was that a visual observation or electronic?
+[ 1913.32 ->  1923.32] Oh, that's really saying did we have aircraft on it or not and what percentage?
+[ 1923.32 ->  1926.42] here, the B-17 was on it for 40% of the time.
+[ 1926.42 ->  1929.76] So that's just the aircraft, indeed,
+[ 1929.76 ->  1932.96] that was the aircraft tracking for the mobile operation.
+[ 1934.54 ->  1937.34] Okay, that was for the electronic to daddy-daddy.
+[ 1937.34 ->  1938.18] That's correct.
+[ 1938.18 ->  1940.26] Not observing the balloon to tell you where it went down.
+[ 1940.26 ->  1941.10] That's right.
+[ 1941.10 ->  1946.10] Well, we did have the aircraft stay as long as we could.
+[ 1948.80 ->  1950.70] As long as we could end up with that very expensive
+[ 1950.70 ->  1952.94] aircraft chasing our balloon, we were happy.
+[ 1952.94 ->  1959.14] And on the flight that came down east of Roswell, one of these flight fibers, one came down east
+[ 1959.14 ->  1963.58] of Roswell, the aircraft spotted it on the ground for us and told us where to go to look
+[ 1963.58 ->  1964.58] for it.
+[ 1964.58 ->  1967.18] It was about 17 miles, I believe, east of Roswell.
+[ 1967.18 ->  1977.66] And then we had another one that, flight 11, that's the one that appears to have come
+[ 1977.66 ->  1978.66] down northwest of Roswell.
+[ 1978.66 ->  1979.66] That's correct.
+[ 1979.66 ->  1983.66] It appears they've almost come down exactly where they're talking about.
+[ 1983.68 ->  1987.68] That's right. That was a very good fight. That's the one where you provided
+[ 1987.70 ->  1991.70] a depiction to Colonel Wieber. No, I don't think so. That's yet another one.
+[ 1991.72 ->  1995.72] Okay, that's an early one. That's right. Where is that old
+[ 1995.74 ->  1999.74] new report under here?
+[ 1999.76 ->  2003.76] Well, actually, sir,
+[ 2003.78 ->  2007.78] I think I have that already taken out of here.
+[ 2007.78 ->  2009.78] Already taken out here
+[ 2011.30 ->  2014.52] Here is this is flight five east of Roswell
+[ 2018.10 ->  2024.00] Yeah, that's the one with the with this front there. There's the ground right there, and here it is
+[ 2025.50 ->  2030.28] Here it is right here, and that's more. It's just due west of Walker
+[ 2030.28 ->  2043.28] And that was followed in this graphic that shows number 11 coming down north.
+[ 2043.28 ->  2049.28] I assume that's that circle is that the Rodwell reporting station?
+[ 2049.28 ->  2056.28] No, that's about right.
+[ 2056.28 ->  2060.60] this circle is that of a rate of weather reporting station which would be Rodwell
+[ 2060.60 ->  2064.08] okay I see what you mean yeah okay yes you're right because this has it coming
+[ 2064.08 ->  2073.32] down northwest and that's the location where what's the origin of this is that
+[ 2073.32 ->  2081.16] out of here yeah I'm gonna say it's in the in the back of one of the report so
+[ 2081.16 ->  2087.16] It looks to me like it may have been out of this report.
+[ 2087.16 ->  2094.16] So I don't think this one right here would be in the back.
+[ 2094.16 ->  2102.16] Almost all the way in the back.
+[ 2102.16 ->  2110.16] So not every report had this graphic depiction like this, which was number 8.
+[ 2110.16 ->  2114.88] hmm, you'll probably find it in there
+[ 2114.88 ->  2118.00] I think it was in one of the sticker ones
+[ 2118.00 ->  2120.00] I thought it would be in here, okay
+[ 2140.16 ->  2165.04] I can tell you this, Lieutenant, with those numbers, it wouldn't have been in that first
+[ 2165.04 ->  2171.54] report because these flights were much later so that flight ended second for
+[ 2171.54 ->  2180.16] report number one right and quite 58 and 55 aren't going to be in and in that
+[ 2180.16 ->  2189.88] early report they occurred after that report was written yeah it's in one of
+[ 2189.88 ->  2203.04] one of the later reports.
+[ 2203.04 ->  2210.64] Well I would say that what was in that first report is more accurate than this.
+[ 2210.64 ->  2216.88] This I think occurred after I left NYU and I would, it's kind of a general summary.
+[ 2216.88 ->  2218.68] It's a general summary.
+[ 2218.68 ->  2227.68] Flight 11 was a very important flight. They got very good data on it. They carry in people.
+[ 2227.68 ->  2233.68] This spill house wrote his article from General Meteorology on it.
+[ 2233.68 ->  2242.68] He wrote a paper in the bullet. The fact that the balloon trajectory has this hook in it when it went over the mountain ridge.
+[ 2242.68 ->  2251.24] Hanos Aquatic winds along. And so he and Bernard Harvitz were very excited about the fact that the
+[ 2251.24 ->  2255.96] Boone and nominal constant level had a change in direction when the air was forced over the mountain
+[ 2255.96 ->  2263.08] barrier. And they published a special paper on that. So everybody would happen with this fight.
+[ 2263.96 ->  2268.36] As soon as that fight was made, the next day that was during the 7th and we went home on the 8th.
+[ 2268.36 ->  2275.04] And that would be the reason why there'd be no one there in the area who could explain
+[ 2275.04 ->  2279.52] this debris that was brought in.
+[ 2279.52 ->  2283.16] There were no experts there who dealt with this particular type of material or radar
+[ 2283.16 ->  2284.16] reflectors.
+[ 2284.16 ->  2290.28] Well, but there's really no contact between, at that time, as far as I know, between people
+[ 2290.28 ->  2291.28] in Roswell.
+[ 2291.28 ->  2296.76] And there's no way Roswell, other than my getting turned away by the, my memory being
+[ 2296.76 ->  2302.40] turned away with the MPs at the gate. There's no way that the people of Roswell
+[ 2302.40 ->  2307.28] would have known what was going on over at Alamogordo. We operated, we sent people to
+[ 2307.28 ->  2314.08] Roswell, they worked, Hackman worked out of a motel to receive. And so the more
+[ 2314.08 ->  2319.60] puzzling thing in line of what you say is comes from Curry's diary. So here's
+[ 2319.60 ->  2323.96] Here's what Craig's diary says.
+[ 2323.96 ->  2328.32] It's the Alamogordo balloon flight 11A off at 507.
+[ 2328.32 ->  2332.80] Big plastic balloon with small auxiliary plastics, et cetera.
+[ 2332.80 ->  2338.28] Watchin' lab and gear.
+[ 2338.28 ->  2340.28] Followed a theodolites and receiver to about 11.
+[ 2340.28 ->  2345.96] Picked up on radios on receiver at Roswell and then followed, then came down, came down.
+[ 2345.96 ->  2349.84] At 10,000 feet, caps should have punctured plastic.
+[ 2349.84 ->  2352.60] And then it came down near Highway 70 between Roswell
+[ 2352.60 ->  2354.00] and Tula Roswell.
+[ 2354.00 ->  2360.40] Second balloon, Met Balloons with radios on up about 630.
+[ 2360.40 ->  2363.04] Third balloon with a 2 and 1�2 pound stick of TNT
+[ 2363.04 ->  2366.68] and caps set by pressure helmet set to fire at 35,000 feet
+[ 2366.68 ->  2367.96] up at 620.
+[ 2367.96 ->  2369.56] And what day is that again?
+[ 2369.56 ->  2370.56] July 7.
+[ 2370.56 ->  2371.06] July 7.
+[ 2371.06 ->  2381.14] Service bombing at Site 4 from 545 to 845 at 15-minute intervals.
+[ 2381.14 ->  2386.18] Ireland followed main receiver only three-quarters an hour, but followed radios on about three hours.
+[ 2386.18 ->  2391.90] 35,000 foot implosion, question mark, off about 655.
+[ 2391.90 ->  2397.18] Vivian got instructions for completing work on flights 1 to 30 and packed all records and photo.
+[ 2397.18 ->  2402.98] sent off TWX route regarding Bermuda flight and wrote up memo on it, worked
+[ 2402.98 ->  2409.88] with Eileen on April 1st rocket plotting H Delta 5, HT, SST, whatever they is. Now
+[ 2409.88 ->  2415.74] July 8th, C-54 off about 1030 with 23 people, all NYU, Watson Lab, including
+[ 2415.74 ->  2422.30] Vivian, Eileen, and somebody else I can't go. Lieutenant Thompson, Edmondson, Reynolds,
+[ 2422.30 ->  2428.38] myself left, wrote a report on East Coast Flights for Peoples. Now here's 9 July, the
+[ 2429.58 ->  2434.62] time this occurred at Alamogordo. Worked today on balloon flights, studied, watched the lab
+[ 2434.62 ->  2438.78] records of them briefly, and wrote memorandum to people about the results. Left in car
+[ 2439.82 ->  2445.34] this PM later. Flat tire between Roswell and two rows unstayed there. July 10th,
+[ 2445.34 ->  2449.10] changed tire and went into Roswell, bought new tire off to El Reno, Oklahoma today,
+[ 2449.10 ->  2454.42] stopped in Cafe in Hereford, Texas and met Danny Harnes from UGC, went up to
+[ 2454.42 ->  2459.50] office and saw Bob Cowden, somebody in charge and supervisor, and that's the end
+[ 2459.50 ->  2465.78] of it. So there's no hint that Crary was involved in any cover-up such
+[ 2465.78 ->  2471.38] as this clearly is. This is a cover-up right here because they talk
+[ 2471.38 ->  2478.82] about, they talk about our operations, we thought went to Colorado, and they all
+[ 2478.82 ->  2485.70] claim it to be part of Prichard's radar operation. But he wasn't launching one. So where did
+[ 2485.70 ->  2489.46] they get the equipment to take the picture? Did you leave equipment behind? Or are these
+[ 2489.46 ->  2496.50] historical photos? No, this is the right side of our hangar. Those are your people? It's
+[ 2496.50 ->  2501.30] our equipment and my steplighter. Did you leave equipment there? Yes, everything. Because
+[ 2501.30 ->  2506.02] you were expecting to return? We were just going back there. How did they know? It
+[ 2506.02 ->  2509.54] It looks pretty tricky. How did they know how to do that?
+[ 2509.54 ->  2516.26] I just don't know anything about the hierarchy above us. I do know that I worked carefully
+[ 2516.26 ->  2522.38] with a guy named Larry Dybed, a pilot, who later became a private pilot running a fixed
+[ 2522.38 ->  2527.54] base operation in Alamogordo and got killed 20 years ago. But I know I worked with Larry
+[ 2527.54 ->  2534.42] Dybed, whose name you'll see here. I don't remember Pritchard at all, but Dybed was
+[ 2534.42 ->  2542.10] my contact with a radar. And I know that they didn't have balloons or anything else, yet
+[ 2542.10 ->  2544.22] they talk about boiling balloons there.
+[ 2544.22 ->  2548.66] So when you returned on your next field trip September, did you see that someone had tampered
+[ 2548.66 ->  2551.06] with your equipment and used up some of your balloons?
+[ 2551.06 ->  2554.02] Didn't ring a bell. If it did, it didn't ring a bell.
+[ 2554.02 ->  2557.82] And no one mentioned it to you. No one said, hey, look, we had to do something while you
+[ 2557.82 ->  2558.82] were gone.
+[ 2558.82 ->  2565.78] I think we were just some ignorant little innocent graduate student contractors on a military
+[ 2565.78 ->  2570.02] base and things were going on that we didn't know anything about.
+[ 2570.02 ->  2573.14] So no one approached you to say that they used some of your equipment?
+[ 2573.14 ->  2574.14] Not at all.
+[ 2574.14 ->  2583.10] Well the thing is, this photo that's depicted here in the July 10th alma gourd of news,
+[ 2583.10 ->  2587.98] this could have been taken during one of your actual launches versus?
+[ 2587.98 ->  2595.86] I think not because they say that the whole thing is that this was a demonstration and
+[ 2595.86 ->  2605.50] I would have thought since we were, Craig was our, well he was a senior person and he
+[ 2605.50 ->  2612.50] had peoples with our contact with the base but we had, other than dive in, we had no
+[ 2612.50 ->  2617.66] we'll contact with anyone I remember. I do remember being very disappointed with
+[ 2617.66 ->  2624.64] the radar. Well if this were a demonstration sometime on the 9th or 10th
+[ 2624.64 ->  2630.20] of July prior to this being published they talk in terms of here these radar
+[ 2630.20 ->  2635.18] reflectors these particular radar reflectors is having labels on them. The
+[ 2635.18 ->  2639.08] radar reflectors that you are using do they have any type of labels talking
+[ 2639.08 ->  2642.08] about being property to the U.S. Army or Watson Laboratories?
+[ 2642.08 ->  2652.08] None that I know of. We were strongly encouraged not to mix in the Air Force with what we did.
+[ 2652.08 ->  2657.08] Everything we had had an NYU label, and I may be able to dig back on my files somewhere else.
+[ 2657.08 ->  2661.08] So they may have had an NYU label on it. Even the service ones.
+[ 2661.08 ->  2667.08] No, we didn't do it on service, but on radar test flights, there's no way we would have put a label on it.
+[ 2667.08 ->  2669.72] those are just shakedown flights. You were just saying, hey, what's going to work the
+[ 2669.72 ->  2674.92] best to get the data, so let's use some of these equipment that we have and let's see
+[ 2674.92 ->  2678.28] what works. That's correct. So you'd have someone on the radar and say, yeah, this
+[ 2678.28 ->  2682.36] configuration works, this one doesn't. That's right. And that's what you were doing. And
+[ 2682.36 ->  2686.92] then later on you would find your technique. Well, what we would do is we would put up
+[ 2686.92 ->  2691.20] things and they'd come back and say it didn't work. And so we'd scratch our head and
+[ 2691.20 ->  2695.56] do something else. But we were running at that end of the balloon end of operation.
+[ 2695.56 ->  2699.56] nobody else would find balloons around us. There may have been a radio sound operation
+[ 2699.56 ->  2705.52] out over at White Sands, but there was not one, as far as I know, at either Roswell or
+[ 2705.52 ->  2712.56] Alamogordo. If there had, I would have used them, because we were using standard AMQ-1
+[ 2712.56 ->  2713.56] radio.
+[ 2713.56 ->  2717.56] But you did coordinate with Big Spring, Texas.
+[ 2717.56 ->  2719.56] We did?
+[ 2719.56 ->  2734.56] It's in the reports. You guys, when you came back to New Jersey, or wherever you were in New Jersey, you were sending thank you letters to various organizations that helped you while you were in the field.
+[ 2734.56 ->  2741.56] And one was in Big Springs, Texas, some other places that you had coordinated.
+[ 2741.56 ->  2746.68] Thank you for... I didn't, I didn't... The New York University reports are very
+[ 2746.68 ->  2751.88] voluminous. They're bound, three big bound volumes. You actually have them? Oh yeah.
+[ 2751.88 ->  2756.72] They had them. I had the originals with your signature. And still have the signature.
+[ 2756.72 ->  2763.32] Well, you're making my point that there was not, there probably wasn't any other
+[ 2763.32 ->  2768.72] nearby a radio sound station for us to receive them. I've forgotten all about
+[ 2768.72 ->  2775.28] big friends, but I'm sure we've made every effort we could to get radios on reception.
+[ 2776.40 ->  2786.08] Okay. Sir, can you think of, just in general, any other explanation for what became the so-called
+[ 2786.08 ->  2792.40] Roswell incident than what we've discussed here as far as potentially your balloon project,
+[ 2792.40 ->  2797.12] which at that time was a very secretive project. Is there any other explanation you can think of?
+[ 2798.72 ->  2816.72] No. And the particulars of this case are sufficiently, nearly unique that I think no one else had anything that could have fit into providing these results.
+[ 2816.72 ->  2825.72] No, we were doing something that was unorthodox, using targets that as far as I know had not been flown before in New Mexico.
+[ 2825.72 ->  2831.52] There's no way that the Ranger could have ever seen one, and there's no way that either
+[ 2831.52 ->  2840.52] Major Marcell or General Ramey or General Ramey's people could have come up with providing a
+[ 2840.52 ->  2843.36] radar to substitute for the real debris.
+[ 2843.36 ->  2854.88] The answer is I think there's very high likelihood that the unusual things we were doing provided
+[ 2854.88 ->  2859.04] debris however whatever all the other stuff that's in and a lot of the
+[ 2859.04 ->  2867.00] material I can't explain I can't explain bodies or material that can't be
+[ 2867.00 ->  2872.60] hit by full or by sledgehammer. Now let's dwell on the bodies just for a
+[ 2872.60 ->  2879.32] second here it turns out that during this time frame 1947 1948 1949 there
+[ 2879.32 ->  2884.72] were numerous aircraft accidents a lot of fatal aircraft accidents in this
+[ 2884.72 ->  2888.72] in the general vicinity. Did you all ever come across any of those?
+[ 2888.72 ->  2890.72] Measure.

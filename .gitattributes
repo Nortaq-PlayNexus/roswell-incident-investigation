@@ -4,3 +4,4 @@
 *.jpg binary
 *.mp3 binary
 *.tif binary
+*.sha256 text eol=lf

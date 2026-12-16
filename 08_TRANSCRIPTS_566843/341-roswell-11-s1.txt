@@ -1,0 +1,550 @@
+# item: item 11 side s1 | NAID 566843 | localId 341-ROSWELLa
+# interviewer: Col. Richard L. Weaver, USAF ret.
+# interviewee: Col. Joseph W. Kittinger Jr., USAF ret.
+# date: undated, c. 1994-95
+# place: Altamonte Springs, Florida
+# transcribed: faster-whisper small.en, psm n/a, machine output — verify names
+# source: 341-roswell-11-s1.mp3  peak: 1.421
+[    0.00 ->     7.92] Colonel Joseph W. Kittenger, Jr., Alamontte Springs, Florida, and the purpose of the interview
+[    7.92 ->    12.48] is to determine if Colonel Kittenger was involved in what has now become known as the Roswell
+[   12.48 ->    13.48] incident.
+[   13.48 ->    21.32] I guess the first question I'll just ask you, has anyone else approached you or asked you
+[   21.32 ->    26.36] other than myself that you had involvement in this Roswell incident?
+[   26.36 ->    27.36] No.
+[   27.36 ->    28.36] No one.
+[   28.36 ->    29.36] You're the only person.
+[   29.36 ->    36.72] I'd just like to start off by, before we get into the details of the particular project
+[   36.72 ->    42.92] and incident that we think was responsible, I just would like you to give an overview
+[   42.92 ->    47.92] of your Air Force career when you joined the Air Force and what were some of your jobs
+[   47.92 ->    50.04] you held in the accomplishments.
+[   50.04 ->    58.20] Okay, I entered the United States Air Force in March of 1949 and the aviation cadet program
+[   58.20 ->    69.38] Went to Goodfellow, flew the T-6s, and went to P-51s at Nellis Air Force Base, and I graduated in March of 1950 from Las Vegas Air Force Base.
+[   70.78 ->    78.70] I went from there to Germany to the 86th Fighter Bomber Group, flew P-47s and then F-84s and then F-86s.
+[   78.70 ->    86.70] I returned to the United States in 1953 and was assigned to Holloman Air Force Base in New Mexico.
+[   86.70 ->    93.70] I was assigned to the fighter test section there and was stationed there until 1958.
+[   93.70 ->   100.70] During my five years I spent on Holloman Air Force Base, I was very much involved in research
+[  100.70 ->   104.70] associated with aircraft and with space.
+[  104.70 ->   109.98] I was the first pilot to fly on the zero-gravity work in the United States,
+[  109.98 ->   119.02] first of all using T-33s and then F-94Bs, F-94Cs, F-89s, F-100s.
+[  119.02 ->   123.74] And I also associated with the Project Man High.
+[  123.74 ->   129.02] I flew the first Man High balloon flight to June of 1957.
+[  129.02 ->   133.66] And I went from there to Wright-Patterson Air Force Base 1958,
+[  133.66 ->   137.98] where I was assigned to the escape section there.
+[  137.98 ->   141.42] And I was a project officer on the project Excelsior.
+[  141.42 ->   143.98] I made three parachute jumps from high altitude
+[  143.98 ->   145.84] on that project.
+[  145.84 ->   148.70] I also flew and I was a project officer
+[  148.70 ->   150.54] for the Project Stargazer,
+[  150.54 ->   155.34] which was taking a telescope aloft above the earth
+[  155.34 ->   160.34] and made one flight on that project in December of 1962.
+[  160.34 ->   170.70] In 1962, I went to the Air Commandos, checked out the B-26, went to Vietnam, 63-64, I went
+[  170.70 ->   180.90] back to Vietnam, I went back to Vietnam in 66-67 in A-26s, then I went to Germany where
+[  180.90 ->   187.50] I was liaison with the Special Forces there for a year, then I had a joint assignment at
+[  187.50 ->   197.66] headquarters of UCOM in 1971. I returned to the United States and well 1966-67 I flew
+[  197.66 ->   205.94] in Thailand in 826s. I returned to the United States in 1971 from Germany, entered into
+[  205.94 ->   215.26] F4 training, went to Vietnam in 71-72. I was in command of the triple nickel squadron,
+[  215.26 ->   223.02] Fighter Squadron. I shot down a MiG on the 1st of March, 1972, and on the 11th of May
+[  223.02 ->   228.94] I was shot down and spent a year in Illinois. I had to return to the United States. I went
+[  228.94 ->   234.14] to World College for a year, then I went to Germany as a vice wing commander of the 48
+[  234.14 ->   246.46] type firemen flying F-84s, F-4s, D models, and in 19, returned the United States in
+[  246.46 ->   254.70] 1977 and retired 1978 as a rank of colonel. So that's my basic Air Force
+[  254.70 ->   259.58] career. Okay, a couple questions for you. What year did you receive the Harman
+[  259.58 ->   266.86] I received the Harman Trophy actually in 1960. It was pursued to me by President
+[  266.86 ->   271.14] Eisenhower. And what was that accomplishment? It was actually for a
+[  271.14 ->   279.42] parachute jump that I made in 1959, which was 76,000 feet, but I had in the
+[  279.42 ->   283.50] meantime I had made one from 103,000 feet, but I got the Harman Trophy for the one
+[  283.50 ->   286.00] when I actually made 1979-59.
+[  295.24 ->   296.60] Well, you covered it all.
+[  296.60 ->   301.60] Okay, and since your retirement in 1978 from the Air Force,
+[  301.74 ->   304.84] what type of, what other works have you done
+[  304.84 ->   306.08] and accomplishments?
+[  306.08 ->   307.88] Well, when I retired from the Air Force,
+[  307.88 ->   310.04] I went to work for Martin Marietta
+[  310.04 ->   312.52] as an engineer on the Pershing missile,
+[  312.52 ->   317.82] which is kind of funny for an Air Force officer to be associated with, but at the same time
+[  317.82 ->   324.10] I was flying for an organization on the weekends called Rosalie Gray's Flying Circus. And
+[  324.10 ->   329.14] then finally in 1983 I went to work full-time and I ran the Flying Circus doing sky-riding
+[  329.14 ->   335.18] and banner-toeing and flying hot air balloons and helium balloons all over the United States.
+[  335.18 ->   345.66] In 1984, I flew a balloon from Caribou, Maine, to Caraumontino, to Italy, flew it solo, and
+[  345.66 ->   349.42] it was the first solo balloon crossing of the Atlantic Ocean.
+[  349.42 ->   350.42] What month was that?
+[  350.42 ->   356.74] It was September 14th through 18 1984.
+[  356.74 ->   370.54] And I went to Las Vegas with the proprietor of the previous Church Week station from 1971-72
+[  370.54 ->   374.30] and then I returned back here to my home in Orlando in Altamont Springs.
+[  374.30 ->   381.62] Do you have any further tests scheduled or any?
+[  381.62 ->   384.74] Well I'm working to fly around the world in a balloon.
+[  384.74 ->   389.46] project I've been working on for several years and technically we have the
+[  389.46 ->   394.34] answers and the team the only problem that we have right now is a financing
+[  394.34 ->   398.18] but that's my next great challenge is to fly around the world in a balloon. And
+[  398.18 ->   401.26] that'd be the first time that's ever been done. First time's ever been done. It's the last
+[  401.26 ->   408.10] great aeronautical challenges left and I'm the one to do it. And just getting
+[  408.10 ->   412.58] back into discussing your air force ballooning, is it fair to say if you
+[  412.58 ->   416.74] have more time in balloons than anyone else in the Air Force?
+[  416.74 ->   423.34] Oh yes, yes. I had, I was, I made actually five high altitude balloon flights in the
+[  423.34 ->   434.10] Air Force. One on Mann High and three on Excelsior and one on Stargazer and I know that no one
+[  434.10 ->   437.78] else has ever flown that much time in the United States Air Force as a balloonist.
+[  437.78 ->   442.14] And is it true that you were also the last person to fly a high altitude balloon in
+[  442.14 ->   447.40] the Air Force. The last high-altitude flight ever made was in since was 1962
+[  447.40 ->   452.38] December 1962 and there's not been a high-altitude balloon flight made since
+[  452.38 ->   456.02] that date. Is that within the Air Force or within the whole world? That was well
+[  456.02 ->   459.26] that was within my in the Air Force I can't speak for the rest of the world
+[  459.26 ->   465.26] but that was the last high-altitude balloon flight within this country.
+[  465.26 ->   477.06] Well, now I guess we'll get down to the particular project that appears that you were involved
+[  477.06 ->   480.82] in that may be responsible for some of these things that show up in some of these books
+[  480.82 ->   485.66] as being what's called the Roswell incident.
+[  485.66 ->   492.30] The Pickler Project we're interested in is Project 7218, later it became 7222, first
+[  492.30 ->   494.78] known as high dive and then Excelsior.
+[  494.78 ->   500.38] So if you could just give what your involvement was in that project when you became involved
+[  500.38 ->   503.22] along those lines.
+[  503.22 ->   510.34] Okay, when I went to Wright Field, Dr. Stapp assigned me to the escape section and I was
+[  510.34 ->   514.18] given a project which had previously been called High Dive and the purpose of this project
+[  514.18 ->   519.26] was to conduct research on how to protect a man in a space environment and how to get
+[  519.26 ->   522.94] him back in the event of an emergency.
+[  522.94 ->   530.46] I was a project officer, and I started working on this project in 1958 with a team that I
+[  530.46 ->   536.78] assembled there at Wright Field.
+[  536.78 ->   541.66] At the same time I was working on this project, I was also working on Stargazer.
+[  541.66 ->   550.50] It became evident that we needed an additional pilot or two to be checked out in balloons.
+[  550.50 ->   557.14] I was the only person in the AirMed lab that had a balloon rating, had balloon training,
+[  557.14 ->   560.90] and all the marbles were wrapped up in me.
+[  560.90 ->   567.14] So Dr. Stapp decided that we needed at least one or two more people checked out in balloons
+[  567.14 ->   570.26] because of all the projects we had coming along.
+[  570.26 ->   578.30] And so I was directed to set up a training program to check out some additional pilots.
+[  578.30 ->   583.98] And what was Dr. Stapp's involvement? Dr. Stapp was the Chief of the Airmen Lab at this time at
+[  583.98 ->   590.82] Wright-Pat. He had transferred there in 1958 and I went there at his request. I
+[  590.82 ->   599.98] followed him there. I put out the request for volunteers within the Airmen Lab to
+[  599.98 ->   607.66] all the pilots. There were several active pilots in the Airmen Lab and two
+[  607.66 ->   613.06] of the members of the Air Med Lab volunteered to be checked out balloons. One of them was
+[  613.06 ->   618.54] Dan Folger, one of them was Bill Kaufman. Both of these were pilots, or were active duty
+[  618.54 ->   627.10] pilots at the time. So I don't have the date. What was the date? Was it September? What
+[  627.10 ->   634.50] was the date that we went there to Holloman? In? It was 59? With Crash? Yeah. It was 59.
+[  634.50 ->   644.30] May of 59. The three of us went to Holloman Air Force Base. There was a gondola there that
+[  644.30 ->   656.54] we used. It was instrumented like a high altitude flight would be. We used it on a plastic balloon
+[  656.54 ->   665.08] with an electric valve, with a actual switch to open the valve. Another switch
+[  665.08 ->   670.44] was set up to cut away the balloon on landing, since it was not a rip panel on
+[  670.44 ->   680.16] the balloon. We made one flight, one short flight, that we took off. We headed
+[  680.16 ->   684.28] down the direction toward El Paso, and so we terminated the flight fairly
+[  684.28 ->   693.92] quickly and a couple of nights later we took off really late in the evening and
+[  693.92 ->   699.76] in this balloon, the three of us in the balloon, we had an airplane chasing us, we
+[  699.76 ->   703.72] had a helicopter chasing us, we had a ground crew chasing us, and we flew
+[  703.72 ->   710.40] through the night and Duke Guilenburg, the meteorologist at Holland, had
+[  710.40 ->   716.00] caution us that there was a possibility of a front moving in from the west that
+[  716.00 ->   725.88] would catch us next morning early. So even before we took off we had an idea
+[  725.88 ->   730.74] we had to land fairly early in the morning to preclude this front catching up with
+[  730.74 ->   741.80] this. As SUNUP approached, we were approaching Roswell, New Mexico, and we
+[  741.80 ->   748.88] prepared for landing. As we came in for landing, I decided that I would let Dan
+[  748.88 ->   755.28] Fulgium do the landing. Of course, we need being the instructor pilot watching him
+[  755.28 ->   761.24] closely. As we were coming in to approach the landing, we were getting in close to
+[  761.24 ->   765.36] Roswell. As a matter of fact, in the outskirts of Roswell, when we look back over...
+[  765.36 ->   772.80] Which direction from town? We were coming in from the west, northwest of town, and
+[  772.80 ->   779.16] we could look back 15 or 20 miles and we could see this dust cloud coming, so
+[  779.16 ->   784.20] we knew that the front and the high winds were not too far behind us, so we
+[  784.20 ->   790.64] knew we had to get down to land pretty quick. We really had one pasture left
+[  790.64 ->   795.64] where we were, or we would have had to have flown all the way across El Paso, I mean
+[  795.64 ->   801.08] Roswell, because of the direction we were going in and the wind direction. So we
+[  801.08 ->   806.12] really had just one approach that we could make. And Dan set up a good
+[  806.12 ->   813.32] landing approach for this rather small field. And I can remember the the trees
+[  813.32 ->   819.88] the leaves and the trees whooping back and forth as we came over the top of them. I knew it was
+[  819.88 ->   827.68] going to be a pretty fast landing. And just about time we got ready to touch down, we must have
+[  827.68 ->   837.68] been going 10 to 12 knots at least horizontal speed across the ground. And just before we got close
+[  837.68 ->   845.68] close to the ground, Dan cut the balloon away just as we touched down. He did a
+[  845.68 ->   850.24] perfect job but we had this horizontal velocity and as a result with a
+[  850.24 ->   856.28] high CG that we had in the gondola, the gondola flipped. Absolutely did a
+[  856.28 ->   862.88] complete flip like you take a dice cup and we ended up inside of this gondola,
+[  862.88 ->   870.14] the three of us, with the gondola over the top of us. You can imagine that the
+[  870.14 ->   881.00] rapid rate of this thing rotated. Well Dan was hurt. We knew that. And Bill
+[  881.00 ->   886.08] Kaufman and I actually lifted the gondola, which was quite heavy, off and we
+[  886.08 ->   894.34] pulled Dan out underneath the basket, the gondola. He had been hit on the
+[  894.34 ->   900.26] scalp. We could see the blood rising very quickly and I was really concerned about
+[  900.26 ->   903.94] him because the way that the rapid rate his blood was accumulating I was wondering
+[  903.94 ->   907.20] if he was going to die or not. But he didn't seem like he was in shock. We
+[  907.20 ->   914.10] treated him for shock and about that time our chase crew got there and the
+[  914.10 ->   921.94] helicopter got there and we took three of us in the helicopter and we flew just a
+[  921.94 ->   928.46] few miles away to Roswell Air Force Base where we landed. In the meantime, our chase
+[  928.46 ->   935.34] crew included a tech sergeant by the name of Hap Lutz, L-U-T-Z, who is from the
+[  935.34 ->   942.34] hospital at Holloban. He called the duty officer at the hospital at Roswell and
+[  942.34 ->   949.74] alerted them to the fact that there had been an accident with Air Force air crews associated
+[  949.74 ->   958.10] and that he needed emergency doctors and technicians to immediately proceed to the base hospital.
+[  958.10 ->   963.70] Now this was very early in the morning. It must have been 6, 6.30. The sun was up but
+[  963.70 ->   970.78] it was early in the morning. We arrived at the hospital and the treatment, of course
+[  970.78 ->   977.42] This just was a SAC base, and they have security, you know, intense security at all SAC bases,
+[  977.42 ->   982.06] particularly since when somebody lands like this out of the unknown, they automatically
+[  982.06 ->   987.14] in SAC, they thought it was an IG team, and they're always concerned about being caught
+[  987.14 ->   993.94] by the inspector general, so we may have gotten some extra attention from the security aspect
+[  993.94 ->  1003.36] of it, but we were administered to, my main concern was one, was Dan Folgin, you know,
+[ 1003.36 ->  1007.62] his physical condition, but during that I wanted to get the hell out of there as quick
+[ 1007.62 ->  1013.70] as we could because, you know, we had had an accident and I just wanted to get the hell
+[ 1013.70 ->  1014.70] out of there.
+[ 1014.70 ->  1016.50] So I was really pushing everybody to get out of there.
+[ 1016.50 ->  1019.66] What were the specific reasons you were interested in getting out of there?
+[ 1019.66 ->  1022.18] Well, first of all, we had had an accident.
+[ 1022.18 ->  1026.22] We were at a sack base, and I knew they'd make a big deal out of it.
+[ 1026.22 ->  1033.42] We had tried to keep our project not classified, but not known.
+[ 1033.42 ->  1035.42] We wanted to keep it quasi-classified.
+[ 1035.42 ->  1040.30] Well, I noticed in your book, Long, Lonely Leap, you discussed that.
+[ 1040.30 ->  1048.10] So in the Long, Lonely Leap, I noticed that you discussed that the project wasn't classified,
+[ 1048.10 ->  1051.62] however, you guys just amongst yourself treated it as such?
+[ 1051.62 ->  1061.04] we did well we didn't want any publicity we don't want publicity we we you know my
+[ 1061.04 ->  1066.22] belief was it if you did something then you could get publicity but then what we
+[ 1066.22 ->  1071.02] were doing at this point was preparation for something so we didn't want any
+[ 1071.02 ->  1076.90] premature releases about anything we were doing so it would have appeared as
+[ 1076.90 ->  1083.10] someone not conversant with the project that we were hush-hush, that we were
+[ 1083.10 ->  1086.10] secret, that we wanted to get the hell out of there. And we did want to get the
+[ 1086.10 ->  1090.46] hell out of there. But you know, to an innocent bystander, it might look like
+[ 1090.46 ->  1096.50] that, you know, that we were in fact trying to cover up a classified mission.
+[ 1096.50 ->  1100.90] Because one of the nurses I talked to who was at the hospital that day did
+[ 1100.90 ->  1105.50] say that she thought that it was a classified mission, but according to
+[ 1105.50 ->  1108.66] official records that I've been able to locate. This project was always unclassified.
+[ 1108.66 ->  1113.66] No, it was unclassified. Never a classified element. But I wanted to get the hell out
+[ 1113.66 ->  1117.74] of there and I was pushing to get out of there and then you know I I wasn't too
+[ 1117.74 ->  1122.02] verbose and what we were doing and why we were doing it.
+[ 1124.86 ->  1133.02] Okay so then you went to the hospital and did you? So finally when I was
+[ 1133.02 ->  1137.18] determined that full gym was okay we quickly went outside and got in a
+[ 1137.18 ->  1142.26] helicopter and flew away and our chase crew who had picked up the balloon
+[ 1142.26 ->  1149.68] gondola and balloon and equipment followed back toward Holloman we got we
+[ 1149.68 ->  1153.54] got out as quick as we could he drove back to Holloman we flew back in the
+[ 1153.54 ->  1160.50] helicopter all right and once you're back at Holloman what were the next
+[ 1160.50 ->  1169.50] Well, then Folgium was, of course, put in the hospital and his head kept swelling and they took steps to reduce the swelling.
+[ 1169.50 ->  1179.50] And the next day I flew a quick sortie with Bill Kaufman and the FAA man was there.
+[ 1179.50 ->  1186.50] And then I got out and Bill Kaufman flew and got his write-off by the FAA for his balloon license.
+[ 1186.50 ->  1192.98] Okay. Then were you involved in Fulgham's transportation back at the right pad or something?
+[ 1192.98 ->  1201.98] Yes. There was some question about how we were going to get him back and I said well we can't take him back on an airliner because he looked so horrible so...
+[ 1201.98 ->  1203.48] How just about horrible did he look?
+[ 1203.48 ->  1212.58] Oh, he was just a big blob. You could barely see his eyes. His nose was just barely protruded out. He was really in bad shape.
+[ 1212.58 ->  1217.62] look like he'd been in a fistfight, black eyes, but his whole face was swollen up
+[ 1217.62 ->  1223.90] from the ruptured hemorrhaging of the blood vessels beneath the scalp. He
+[ 1223.90 ->  1228.74] really looked bad. He couldn't see and eyes were black,
+[ 1228.74 ->  1235.58] eyes were black, you could barely see his nose, he was so swollen. So I called back
+[ 1235.58 ->  1244.40] to right field and got them to send a 131 to Holloman to fly us back to right
+[ 1244.40 ->  1249.46] field and they came there one day and then we took off the next day and flew
+[ 1249.46 ->  1256.30] back to right Patterson. What kind of reception did you get there on right Patterson?
+[ 1256.30 ->  1262.22] Well when we stopped on the ramp they dropped the ramp and I looked down the
+[ 1262.22 ->  1270.70] bottom and there was Dan Foljum's wife standing at the bottom of the steps. So
+[ 1270.70 ->  1274.10] Dan couldn't see worth a damn, so I grabbed him by the arm and said, okay follow me
+[ 1274.10 ->  1278.06] down the steps Dan. So we start down the steps and we get to the bottom of the
+[ 1278.06 ->  1284.94] steps. Dan's wife sees, sees me leading this blob down the staircase of his
+[ 1284.94 ->  1292.10] 131. She looks right at me, she says, where's my husband? And I said, ma'am this
+[ 1292.10 ->  1297.46] your husband. I presented her this blob on my, that I was leading down the ramp. She didn't even
+[ 1297.46 ->  1301.30] recognize him. That's how bad he looked. That's, that's what he's something with a wife doesn't
+[ 1301.30 ->  1307.86] even recognize her on a husband. She let out a scream you could hear a mile away, but he was,
+[ 1307.86 ->  1313.86] he was such a horrendous looking thing that she had no idea that the thing I was leading down
+[ 1313.86 ->  1321.22] that ramp was in fact her husband. For you some idea of what he looked like.
+[ 1321.22 ->  1326.50] All right. Okay, I'm gonna ask you some specific questions about about this whole
+[ 1326.50 ->  1329.26] episode.
+[ 1329.26 ->  1349.26] Well, you pretty much covered everything I was going to ask you, okay.
+[ 1349.26 ->  1366.58] I think at one time they had all three of us in three different rooms with the hospital.
+[ 1366.58 ->  1371.10] I think at one time they had three different groups of people working on us.
+[ 1371.10 ->  1374.62] I had a lot of the steel filings in my eyes.
+[ 1374.62 ->  1382.58] I had a bad cut over my eye, and I could remember that all three of us being worked
+[ 1382.58 ->  1388.86] on simultaneously in the hospital, and it didn't take very long.
+[ 1388.86 ->  1391.26] I don't think we were in the hospital.
+[ 1391.26 ->  1395.10] I can't believe we were there more than 45 minutes from the time we got there until
+[ 1395.10 ->  1398.54] the time we were ready to leave.
+[ 1398.54 ->  1401.58] We were in and out there as quick as we could get.
+[ 1401.58 ->  1409.32] Okay. So during this time, I've pointed out some references to you in this book,
+[ 1409.32 ->  1416.36] which I'll call the Little Green Book. Yes. And there's been reference to a
+[ 1416.36 ->  1422.08] red-headed captain, an angry red-headed captain, that was at the hospital, what
+[ 1422.08 ->  1425.68] they say was Roswell Army Airfield, but it appears that perhaps it was it was
+[ 1425.68 ->  1432.30] walk for the same hospital but many years 12 years later while you were
+[ 1432.30 ->  1436.42] there did you have contact with any any civilians especially a male civilian
+[ 1436.42 ->  1442.88] not that I know of I was a red-haired but I don't think I was angry I was
+[ 1442.88 ->  1447.76] anxious to get the hell out of there I cannot remember talking with anyone
+[ 1447.76 ->  1454.84] except the medical personnel doctors and nurses in corman there at the hospital if
+[ 1454.84 ->  1458.64] If there were a civilian there, I didn't see them.
+[ 1458.64 ->  1461.52] I would probably remember them, but I did not remember them.
+[ 1461.52 ->  1462.52] All right.
+[ 1462.52 ->  1467.36] And while you were there, do you remember having an altercation with anyone or shouting at
+[ 1467.36 ->  1471.00] someone and specifically, did you call anyone an SOB?
+[ 1471.00 ->  1472.92] No, absolutely not.
+[ 1472.92 ->  1480.00] That's not my vocabulary and there would be no reason to ever say such a thing.
+[ 1480.00 ->  1481.40] No, definitely not.
+[ 1481.40 ->  1486.84] Plus, it probably tracked attention to you, trying to move out of there.
+[ 1486.84 ->  1488.52] Well, I would not do it.
+[ 1488.52 ->  1491.84] There was no need for it.
+[ 1491.84 ->  1495.36] Did you threaten to kill any male civilians while you were there?
+[ 1495.36 ->  1499.44] Did you tell them they'd be picking your bones out of the sand?
+[ 1499.44 ->  1505.60] No, absolutely not.
+[ 1505.60 ->  1512.40] you have a black NCO that was traveling in the hospital with you assisting you
+[ 1512.40 ->  1516.08] someone who would have been carrying a clipboard and walking like a like an
+[ 1516.08 ->  1521.84] assistant to you? No no absolutely not there there may have been a black
+[ 1521.84 ->  1526.28] sergeant on the chase crew recovery crew but I'm not positive about that but
+[ 1526.28 ->  1530.56] there would be there would have been no need for him to bend in the inside and no one
+[ 1530.56 ->  1534.32] none of the crew members that would be out there would have a clipboard or
+[ 1534.32 ->  1535.76] or any official function.
+[ 1535.76 ->  1538.18] If they were there, they were just standing there
+[ 1538.18 ->  1539.28] wondering what was gonna happen,
+[ 1539.28 ->  1541.28] but that was definitely not.
+[ 1542.92 ->  1543.76] All right.
+[ 1543.76 ->  1546.00] Did you have any contact with any nurses
+[ 1546.00 ->  1547.12] when you were there?
+[ 1547.12 ->  1549.88] Just as an official function,
+[ 1549.88 ->  1550.96] maybe they were helping
+[ 1552.64 ->  1555.64] doctor us or take care of our medical problems,
+[ 1555.64 ->  1558.92] but I can't remember talking with any nurse.
+[ 1558.92 ->  1563.92] I may have, but I can't remember any of that incident.
+[ 1564.32 ->  1567.52] Do you remember any nurse that may have been startled
+[ 1567.52 ->  1570.96] to see Captain Folger's injuries?
+[ 1570.96 ->  1572.44] No, but that could have happened,
+[ 1572.44 ->  1574.88] because he looked pretty gruesome.
+[ 1574.88 ->  1579.28] A person walking in the room that saw Dan Folger
+[ 1579.28 ->  1581.80] would probably gasp, because he was
+[ 1581.80 ->  1583.60] a ugly looking son of a bitch.
+[ 1588.60 ->  1591.04] And I'm obligated to ask you all these questions.
+[ 1591.04 ->  1593.44] While you were there, did you see any body bags
+[ 1593.44 ->  1596.36] or any would look like human or other types of remains
+[ 1596.36 ->  1598.20] in which you would know to be a body bag?
+[ 1598.20 ->  1600.36] No, I know what a body bag looks like
+[ 1600.36 ->  1602.36] and I did not see any.
+[ 1602.36 ->  1603.20] Okay.
+[ 1605.52 ->  1606.36] All right.
+[ 1620.28 ->  1621.88] All right, well, it looks like that kind of wraps
+[ 1621.88 ->  1628.72] the hospital involvement. I'd just like to go back to the project Excelsior. First
+[ 1628.72 ->  1633.24] thing is, did you name the project? It was HiDye. I did. I named it and it meant
+[ 1633.24 ->  1641.64] higher ever higher. And after HiDye was cancelled, I thought about a title for
+[ 1641.64 ->  1646.40] the project and that was our objective was to go higher ever higher. So I
+[ 1646.40 ->  1649.80] named it Project Excelsior. And it was also one of the names of one of the
+[ 1649.80 ->  1657.12] first Union balloons. Was it? Civil War. Oh, good. I thought, I thought that's what it was after,
+[ 1657.12 ->  1661.48] one of the very first, very first military balloons. Only if it was a Confederate
+[ 1661.48 ->  1675.12] balloon. I think it was a Union balloon. And I would never name my project after that. So, so that couldn't be it, right? No. But as part of our project, there were, as part of
+[ 1675.12 ->  1678.56] high dive and then carried on to my project there were dummy drops from
+[ 1678.56 ->  1683.02] balloons. There were two objectives of the dummy drops. First of all was to
+[ 1683.02 ->  1686.94] determine rates of spin that you could get from very high altitudes. These were
+[ 1686.94 ->  1692.58] the unstabilized dummies. These were anthropomorphic dummies, 95th percentile,
+[ 1692.58 ->  1698.22] a different variety of different dummies based upon when we were going there, how
+[ 1698.22 ->  1701.58] many drops they had. I mean they've been bashed. Some of them didn't have a leg,
+[ 1701.58 ->  1705.86] Some of them didn't have arms, some of them looked really gruesome, but some of them were
+[ 1705.86 ->  1709.10] actually looked just like a man.
+[ 1709.10 ->  1714.62] We did, as I said, two series of tests, one series unstabilized and then one series stabilized
+[ 1714.62 ->  1719.18] up to altitudes of 110,000 feet.
+[ 1719.18 ->  1725.18] These dummies were dressed just like a man, flying suits on, helmets, boots, everything.
+[ 1725.18 ->  1728.26] This is like an air crew member.
+[ 1728.26 ->  1730.46] Why was that important?
+[ 1730.46 ->  1737.02] Well because we wanted to duplicate as closely as possible an air crew member bailing out
+[ 1737.02 ->  1739.06] at 100,000 feet.
+[ 1739.06 ->  1743.74] So we had kits on them and boots and gloves and helmets just like they would be actually
+[ 1743.74 ->  1745.90] jumping out.
+[ 1745.90 ->  1751.14] If you did a test with just a blob you would never have any idea how that could relate to
+[ 1751.14 ->  1753.54] an air crew member.
+[ 1753.54 ->  1757.62] Some of these dummies, they were dropped all over the place.
+[ 1757.62 ->  1763.58] We tried to drop on the range but we'd take them up to 100,000 feet and send a signal.
+[ 1763.58 ->  1767.54] Sometimes they dropped on the range, sometimes they didn't drop on the range.
+[ 1767.54 ->  1772.82] A person that saw one of these dummies from a distance would swear it was a man because
+[ 1772.82 ->  1775.46] they looked just like a man.
+[ 1775.46 ->  1780.10] But as I said, some of them were different configurations and they looked really weird
+[ 1780.10 ->  1784.82] because they didn't have the facial expression, the face itself didn't have sharp characteristics.
+[ 1784.82 ->  1786.82] They were kind of blobs.
+[ 1786.82 ->  1791.46] You could tell a nose or you could tell maybe an eye cavity,
+[ 1791.46 ->  1795.34] but they would look kind of different to a person
+[ 1795.34 ->  1796.98] from a distance.
+[ 1796.98 ->  1801.98] And a person that didn't know what they were looking at
+[ 1802.98 ->  1806.32] was very well thinking they might be an alien
+[ 1806.32 ->  1808.14] because they looked so different.
+[ 1808.14 ->  1810.14] Yeah, and looking at some of the photographs
+[ 1810.14 ->  1812.24] in the published reports,
+[ 1812.24 ->  1816.84] This is important to the high altitude drop.
+[ 1816.84 ->  1818.84] We've been able to identify some of these dummies,
+[ 1818.84 ->  1822.48] like this particular dummy is one of the Alderson type dummies.
+[ 1822.48 ->  1824.20] And it shows the back of the head.
+[ 1824.20 ->  1826.84] And one of the traits that the aliens are supposed to have
+[ 1826.84 ->  1829.76] is they're not supposed to have very well-defined ears
+[ 1829.76 ->  1830.56] or protruding ears.
+[ 1830.56 ->  1832.12] Well, this doesn't have any ears at all.
+[ 1832.12 ->  1835.12] Well, that's on page 15 of that report.
+[ 1835.12 ->  1837.04] Well, none of the ephemeral dummies
+[ 1837.04 ->  1840.76] that I could ever had ears protruding.
+[ 1840.76 ->  1854.00] none of them had noses, protruding. There were holes there where these normally are. So if
+[ 1854.00 ->  1859.78] you looked at a picture of all the different types of dummies, Alderson and Sierra dummies,
+[ 1859.78 ->  1867.38] you can see that none of them actually had ears. None of them actually had noses. They
+[ 1867.38 ->  1874.66] like aliens if you don't know what you're looking at. Sure. Okay. And some of them were
+[ 1874.66 ->  1880.10] small too, not all of them were the large anthropomorphic dummies. I remember a couple
+[ 1880.10 ->  1883.94] of dummies that didn't even have any legs on them, so they're just kind of like a torso
+[ 1883.94 ->  1888.54] looking. And some of the dummies were small dummies, they were not the full man-sized
+[ 1888.54 ->  1895.42] dummies. By the 50 percent island. 50 percent island. You should have made 5 percent island.
+[ 1895.42 ->  1903.94] So there were some small dummies that were dropped too.
+[ 1903.94 ->  1909.10] While you were on that project, did you ever have occasion to go out on any of the recoveries?
+[ 1909.10 ->  1910.50] Yes, several of them.
+[ 1910.50 ->  1913.06] Several times they went out on recoveries.
+[ 1913.06 ->  1920.12] Both of the project officers and before that as a pilot just chasing balloon loads.
+[ 1920.12 ->  1924.74] So before you even got involved in this project, you were a test pilot?
+[ 1924.74 ->  1926.90] Yes, it was a test pilot at Hollis Air Force Base.
+[ 1926.90 ->  1928.98] And what are your responsibilities with the states balloons?
+[ 1928.98 ->  1931.82] Well, this was one of ours.
+[ 1931.82 ->  1934.58] Additional missions that we did was to fly airplanes chasing
+[ 1934.58 ->  1935.94] balloons.
+[ 1935.94 ->  1937.42] And this was, of course, they started
+[ 1937.42 ->  1940.86] flying balloons back at Hollis and back in the 47.
+[ 1940.86 ->  1942.30] But there was a lot of balloons that
+[ 1942.30 ->  1946.14] was flying during 53 through 58, a lot of them.
+[ 1946.14 ->  1949.94] And what type of aircraft would you track these in?
+[ 1949.94 ->  1954.30] Oh, everything from a C-47 to an L-19 to L-20s
+[ 1954.30 ->  1960.70] The helicopters, just a variety of different aircraft were used to chase these dummies,
+[ 1960.70 ->  1963.30] these corrections, these balloon projects.
+[ 1963.30 ->  1966.30] Can you also add chase aircraft on your dummy drops?
+[ 1966.30 ->  1975.30] Yes. Once again, choppers. If they were going to be on the range, we'd usually have choppers to help us locate them.
+[ 1975.30 ->  1977.30] And then fixed-wing aircraft offering?
+[ 1977.30 ->  1978.30] Yes.
+[ 1978.30 ->  1982.14] Yeah, look, I developed a database
+[ 1982.14 ->  1988.30] from the official records that show where the dummies landed.
+[ 1988.30 ->  1989.30] I have them.
+[ 1989.30 ->  1992.34] Actually, I have a map where I've roughly
+[ 1992.34 ->  1993.46] plotted where they landed.
+[ 2001.94 ->  2005.10] Like I said, that's all taken out of the official records.
+[ 2005.10 ->  2007.46] That's pretty much what I do remember,
+[ 2007.46 ->  2011.62] pretty much scattered all over the place we had a different places there's a lot
+[ 2011.62 ->  2014.84] of most of it on the range these are not these are just the ones that hit off
+[ 2014.84 ->  2021.62] range right but most of it on range these are the ones that hit off range okay so
+[ 2021.62 ->  2026.80] when you did you ever go on an off range cover oh yes yes how would typically how
+[ 2026.80 ->  2031.54] would you find the dump we would watch him come down the parachute with the
+[ 2031.54 ->  2037.22] eyes the parachutes would open at ten or twelve thousand feet above the ground
+[ 2037.22 ->  2042.90] they would give us a countdown five four three two one hack dummies would cut
+[ 2042.90 ->  2047.46] away normally we would not watch them during their free fall but we'd be in the
+[ 2047.46 ->  2050.94] general vicinity where they were got where they were when the parachutes
+[ 2050.94 ->  2054.54] opened we could then see where the pair where their dummies were and then we
+[ 2054.54 ->  2058.78] would follow them down to the ground mark where they were land on the
+[ 2058.78 ->  2064.12] closest road or airport and going in vehicles to go in and to recover them.
+[ 2064.12 ->  2067.78] So you say you landed on... Sometimes you went with the vehicle, sometimes we would get airborne again and
+[ 2067.78 ->  2071.38] leave the vehicles into it. So you say sometimes land on the road? Yes, on roads.
+[ 2071.38 ->  2078.82] And what type of aircraft would you land on? L-19s are helicopters or L-20s. I personally land on an
+[ 2078.82 ->  2087.74] L-20s and L-19s. The L-19 is a small Army airplane that we use to chase them.
+[ 2088.78 ->  2094.38] Okay, so when you went out on these recoveries, were there ever civilians that were, that had seen them?
+[ 2094.38 ->  2100.28] Oh yes, there'd be civilians that had saw them come down, or sometimes we'd go and find a civilian and say,
+[ 2100.28 ->  2105.78] you know, we need to get in your ranch, or where can we get them around this fence, but no, there were a lot of civilians.
+[ 2105.78 ->  2110.18] And, you know, they would, they didn't know if it was a dummy or a man on that, under that parachute,
+[ 2110.18 ->  2115.28] so that attracted a lot of attention. Just, first of all, the parachute coming down, an airplane circling it,
+[ 2115.28 ->  2121.20] a helicopter circling it, we attracted attention by just the airplane circling the parachutes
+[ 2121.20 ->  2127.68] coming down. And then they looked like a man. So people were curious, people always curious.
+[ 2127.68 ->  2134.56] And if there's any civilians in the area, invariably they would be there to look at
+[ 2134.56 ->  2142.06] these dummies because it attracted so much attention. And then sometimes there'd be one
+[ 2142.06 ->  2146.08] parachute open and there'd be a dummy that didn't open and they would hit the
+[ 2146.08 ->  2152.62] ground. Sometime we'd find them, sometime we wouldn't find them. Okay. But there was
+[ 2152.62 ->  2157.02] always, usually there'd be some civilians either that saw these systems coming
+[ 2157.02 ->  2162.54] down or we actually contacted to ask them how we get into their ranch. All
+[ 2162.54 ->  2168.22] right. When, if the civilians came out were, were you guys, you guys were in
+[ 2168.22 ->  2176.26] uniform air force vehicle? Yes in flight suits or uniforms and once again you
+[ 2176.26 ->  2180.22] know we were dealing with with the equipment that we didn't particularly
+[ 2180.22 ->  2184.18] want to share what we had and then you know we didn't keep it secretive or we
+[ 2184.18 ->  2188.06] didn't threaten anybody but we would try to pick it up as quickly as possible and
+[ 2188.06 ->  2192.46] get it the hell out of there. First of all we wanted to reduce the
+[ 2192.46 ->  2198.42] visibility that we had with the civilians. And, you know, we were never
+[ 2198.42 ->  2204.10] obtrusive, we were never disrespectful, we were never, never crude or or rude to
+[ 2204.10 ->  2208.22] anyone, but we we try to get out there as soon as we could. Would there be any reason for
+[ 2208.22 ->  2212.62] anyone on any of your recovery crews to carry weapons? No, I've never seen a
+[ 2212.62 ->  2216.86] weapon carried on any recovery, ever.
+[ 2216.86 ->  2217.86] Okay.
+[ 2217.86 ->  2224.82] Obviously, during any of these recoveries, would you ever personally become involved
+[ 2224.82 ->  2229.26] in an altercation or like you said disrespecting anyone?
+[ 2229.26 ->  2231.94] Never, never, ever.
+[ 2231.94 ->  2236.54] And nor did I ever hear of anyone, ever having any altercation or problem with anybody.
+[ 2236.54 ->  2241.06] You know, those ranches out there are very friendly and no, never any problem.
+[ 2241.06 ->  2246.22] As a matter of fact, we went out of our way to keep good relations with the people.
+[ 2246.22 ->  2248.90] We did not want to alienate anyone.
+[ 2248.90 ->  2249.90] We went out of our way.
+[ 2249.90 ->  2255.62] We would invite them to Holloman to come to the flight line and whatever we could do for
+[ 2255.62 ->  2259.86] good public relations with the people.
+[ 2259.86 ->  2264.26] You also told me that at some point when you had balloon packages, be it this dummy
+[ 2264.26 ->  2270.26] project or any other project, that it was important to collect up as much of the material
+[ 2270.26 ->  2274.40] all the debris. We picked up everything that we could and we went out of our way
+[ 2274.40 ->  2280.22] to do it. First of all we had reports of the cows eating discarded balloon
+[ 2280.22 ->  2284.54] plastic material. As a matter of fact claims were filed against the government
+[ 2284.54 ->  2288.98] for cows that had died because they ate plastic. So we went out of our way to
+[ 2288.98 ->  2293.92] pick up every bit of debris not only because of the environmental concern we
+[ 2293.92 ->  2298.80] didn't want to make the place look like a trash barrel but the fact that the
+[ 2298.80 ->  2303.86] government could be sued for removal of the equipment or damage to animals or
+[ 2303.86 ->  2308.64] property so our rules were to pick up every piece of paper everything we could
+[ 2308.64 ->  2312.94] now to an uninitiated observer watching this they might say gosh those are guys
+[ 2312.94 ->  2317.36] are so secretive but we weren't we just wanted to make certain that the terrain
+[ 2317.36 ->  2321.08] was clean of debris so how would you do if you had the guys fan out we'd fan out
+[ 2321.08 ->  2326.96] and make certain that we picked up every piece of string tape balloon anything
+[ 2326.96 ->  2332.96] there we didn't want to leave any debris at any landing site all right because
+[ 2332.96 ->  2336.84] there's been claims that the government went out there and collected up strange
+[ 2336.84 ->  2341.44] alien vehicles while you were out there did you ever see a strange alien vehicle
+[ 2341.44 ->  2347.08] of any type that never never ever and you know some of these balloons would
+[ 2347.08 ->  2352.78] land with a payload still attached and this would be a long train of crap that
+[ 2352.78 ->  2357.16] was laid out across the countryside and it would be you know three or four
+[ 2357.16 ->  2361.48] hundred five hundred six hundred feet long from the beginning of the of the
+[ 2361.48 ->  2366.64] train of equipment to the top of the balloon so it encompassed a lot of area
+[ 2366.64 ->  2371.38] and once again you guys had picked all that up picked up everything and told it
+[ 2371.38 ->  2377.40] back in the got out of there how many guys would you typically go out oh it
+[ 2377.40 ->  2386.56] varied, I would say most of the time it would be at least five or six people. And
+[ 2386.56 ->  2390.36] then why was it going back to the... It would always be a vehicle to load the
+[ 2390.36 ->  2395.28] equipment on. It would always be a vehicle that would take the dummies and the
+[ 2395.28 ->  2398.48] equipment and the balloon and everything back. One or two or three time, three
+[ 2398.48 ->  2403.60] vehicles that would be on the chase party. Okay, because in some of these
+[ 2403.60 ->  2410.74] descriptions of some of these books that describes a convoy of people coming with with a tanker truck and a crane
+[ 2411.34 ->  2415.74] Well, that would be for the launch. See sometimes they would launch the equipment
+[ 2416.38 ->  2419.14] Actually, we were by Roswell to fly to Holloman
+[ 2419.30 ->  2424.14] Depending upon the type of the year what the winds were and what they would do with the actually what it wanted to do
+[ 2424.14 ->  2428.12] Is to release the dummies so they would impact on the white sand missile range
+[ 2428.54 ->  2432.72] So sometimes they would launch the balloons from Roswell. Sometimes they do it with their consequences
+[ 2432.72 ->  2436.20] It just depended upon which the wind direction was.
+[ 2436.20 ->  2440.44] So yes, there would be vehicles, there would be cranes, there would be tank cars, there
+[ 2440.44 ->  2446.40] would be communications vehicles, there would be a, you know, 15, 10, 20 different vehicles
+[ 2446.40 ->  2451.28] out there, people and cranes and tank cars and so forth for a remote launch.
+[ 2451.28 ->  2452.80] Airplane land on the road?
+[ 2452.80 ->  2455.08] Yes, airplane land on the road.
+[ 2455.08 ->  2457.08] Helicopter land right there alongside of it.
+[ 2457.08 ->  2461.16] I mean, it was a three-range circus when you started launching these equipment off-range.
+[ 2461.16 ->  2467.54] range. Okay. All right. And then why was it so important, talking with some other
+[ 2467.54 ->  2471.80] people around the project, why was it so important to recover the dummies and
+[ 2471.80 ->  2476.28] their data kits? Well, because the data, there's a lot of, most of the data was
+[ 2476.28 ->  2482.04] covered in a camera that was installed in the kits. The data and the
+[ 2482.04 ->  2485.70] accelerometers and the tape record and so forth were inside the kit that the
+[ 2485.70 ->  2494.74] dummy war. So all of our data was from that kit. So it was imperative that we, you know,
+[ 2494.74 ->  2498.58] the equipment was expensive, the dummies were expensive, but the data that we were getting,
+[ 2498.58 ->  2503.74] which is a lot very expensive, was all contained in those kits.
+[ 2503.74 ->  2515.06] Okay. And someone, I think it was Beau Beaupre, related a story to me that some dummies came
+[ 2515.06 ->  2519.46] down near the Mascolero Indian reservation. Do you remember that
+[ 2519.46 ->  2524.62] particular? I remember the incident. Not too much about it, but I remember. He said
+[ 2524.62 ->  2527.98] this is just kind of kind of funny. He said that he thought that you had to go
+[ 2527.98 ->  2532.70] out there and negotiate for the for the safe return of some of the... Well they
+[ 2532.70 ->  2537.62] were picked up by the Indians and they were actually held for ransom. They wanted
+[ 2537.62 ->  2541.86] I think we paid them 50 bucks to get them back or something like that, but yes
+[ 2541.86 ->  2546.78] they actually had recovered them and there was a reward notice on them and they
+[ 2546.78 ->  2555.00] called up and we went out and negotiated the return of these hostages. Okay the
+[ 2555.00 ->  2558.24] other last question kind about the dummies is that you also indicated that
+[ 2558.24 ->  2562.74] the dummies are not only used and dropped for your project at Holloman
+[ 2562.74 ->  2568.10] in that area but also at Wright-Patterson. Yes. Why were you dropping them there?
+[ 2568.10 ->  2573.74] Well, because we were testing parachutes there and they've been for many, many, many, many
+[ 2573.74 ->  2580.02] years, I mean, for since the 40s, 30s, the 20s. Back in the 20s, they dropped dummies
+[ 2580.02 ->  2585.82] at Wright-Patterson Air Force Base. That was at Parachute Test Center there and the dummies
+[ 2585.82 ->  2591.34] were dropped originally at Wright Field and then they moved over to Patterson Field. There
+[ 2591.34 ->  2596.38] have been thousands and thousands of dummies dropped there in the Patterson area since
+[ 2596.38 ->  2603.86] the 20s. And then you had one particular one that you had mentioned involving
+[ 2603.86 ->  2608.14] General Rawlings. Well yes, one of the dummy drops General Rawlings, the
+[ 2608.14 ->  2613.34] commander of the Air Force logistics command, his wife was having a tea party
+[ 2613.34 ->  2619.94] in her backyard which faced the drop zone and she had a hundred or so women
+[ 2619.94 ->  2626.94] out there having tea and crumpets and we were doing a test and one of our full
+[ 2626.94 ->  2630.80] anthropomorphic dummies dropped out of an airplane and the parachute didn't
+[ 2630.80 ->  2638.06] open and this man-like looking anthropomorphic dummy with space helmet
+[ 2638.06 ->  2643.46] kit reserve parachute everything impacted a couple of hundred yards in front of
+[ 2643.46 ->  2649.50] these women having tea and it created quite a concern they thought it was a
+[ 2649.50 ->  2653.66] real man. There was no doubt in their mind that they just watched the man fall to his death.
+[ 2653.66 ->  2658.98] I come running up with a couple of guys and we grabbed the dummy and threw me the back of the
+[ 2658.98 ->  2664.90] pickup truck and drove off and the women including Mrs. Rawlings thought we were very callous about
+[ 2664.90 ->  2669.78] how we took care of a dead body. Just throwing it haphazardly in the back end of a pickup truck.
+[ 2669.78 ->  2675.46] So Dr. Stapp, when I got back, called me wondering what the hell happened. He got
+[ 2675.46 ->  2679.86] a phone call. I want to know what kind of people he had working for him. They're just throwing a
+[ 2679.86 ->  2686.30] dead body in the back of a pickup truck. So we got a big laugh out of that. And we explained to
+[ 2686.30 ->  2693.90] Mrs. Rawlings that it wasn't a dummy. It wasn't a body, it was a dummy. All right. I guess the last
+[ 2693.90 ->  2703.86] question is briefly about the Stargazer Project. Stargazer Project started actually in 1958. I
+[ 2703.86 ->  2709.86] I got a query from a fellow from the Smithsonian Astrophysical Observatory wanting to know
+[ 2709.86 ->  2715.86] if we could possibly convert the high dive gondola which had been built there at right
+[ 2715.86 ->  2722.86] field into a observatory for a telescope. I immediately thought it was a great idea
+[ 2722.86 ->  2727.86] because the system was adaptable to it. It was going to be unused. There had been a lot
+[ 2727.86 ->  2735.06] Air Force money spent on the building of this beautiful capsule, a very large, eight feet
+[ 2735.06 ->  2740.06] across, ten feet high, just an ideal observatory for a telescope.
+[ 2740.06 ->  2742.14] And why did they build that capsule?
+[ 2742.14 ->  2743.70] It was for the HIDI project.
+[ 2743.70 ->  2744.70] For the HIDI?
+[ 2744.70 ->  2747.90] Originally there were going to be two men go up in the pressurized gondola, they were
+[ 2747.90 ->  2750.02] going to go to altitude, depressurize it.
+[ 2750.02 ->  2755.70] One man jumps out and the other person brings the balloon down, similar to the story in
+[ 2755.70 ->  2764.20] the movie Threshold of Space. That was the Threshold of Space movie was about that project.
+[ 2764.20 ->  2768.30] So I went to Dr. Staff and explained to him that I thought we could get a lot of very
+[ 2768.30 ->  2772.72] good basic research with this, taking this telescope up with an astronomer. Dr. Staff
+[ 2772.72 ->  2776.38] approved the project and we thought it was going to take about a year and a half. It
+[ 2776.38 ->  2782.80] actually took four and a half years. We did a series of balloon tests all over the United
+[ 2782.80 ->  2790.60] States, trying to develop the balloon. We did a chamber test. The chief scientist for
+[ 2790.60 ->  2796.28] the observatory for the telescope part was a Dr. J. Alan Heineck, who was at that time
+[ 2796.28 ->  2802.28] the director of the Smithsonian Astrophysical Observatory. He subsequently went to Northwestern
+[ 2802.28 ->  2807.36] where he was in charge of the astronomy there at Northwestern. He was also a consultant
+[ 2807.36 ->  2814.36] on the Blue Book Project. The telescope start tracker and electronics were...

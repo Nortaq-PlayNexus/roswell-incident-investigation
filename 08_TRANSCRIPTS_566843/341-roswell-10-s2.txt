@@ -1,0 +1,33 @@
+# item: item 10 side s2 (partial, 70s) | NAID 566843 | localId 341-ROSWELLa
+# interviewer: Col. Richard L. Weaver, USAF ret.
+# interviewee: same subject as item 10 s1 — unidentified Aeromed Lab officer
+# date: undated, c. 1994-95
+# place: unknown
+# transcribed: faster-whisper small.en; machine output, verify names
+# source: 341-roswell-10-s2.mp3  peak: 1.161
+[    0.00 ->    12.52] And I was certainly unaware of any talk or even the existence. I'm sure there was a morgue
+[   12.52 ->    19.48] somewhere on the base. There must have been with a major hospital there. But I think I
+[   19.48 ->    28.24] knew our laboratory fairly well and we did not have a morgue. Or I was unaware of any
+[   28.24 ->    34.96] cold storage facilities that we might have or deep freezes and building 29 and then the
+[   34.96 ->    39.36] surrounding buildings. There was the biophysics building behind and there was the vivarium
+[   39.36 ->    48.40] up the hill and there was the bioacoustics laboratory up the hill and the psychology
+[   48.40 ->    57.28] and respiration building over a half block away and so on. I can't imagine that in any
+[   57.28 ->    66.16] of these buildings. We had a major cold storage facility. We did some animal experimentation
+[   66.16 ->    74.16] there and the posts of the animals that were in terminal experiments were done by the veterinarians
+[   74.16 ->    83.36] in postmortems and their facilities. But no, the whole time I was there, I was certainly
+[   83.36 ->    95.66] unaware of any physical aspects of this or even rumors. I think a lot of us, if it ever
+[   95.66 ->   103.62] came up, sort of chuckled at the idea of UFOs or aliens and things like that. If there was,
+[  103.62 ->   107.58] it was the best kept secret there has ever been.
+[  107.58 ->   114.58] Well, that kind of wraps it up. Do you have any final remarks?
+[  114.58 ->   128.58] No, only that I thoroughly enjoyed my experiences with balloons and Joe Kittinger and Dan Folger.
+[  128.58 ->   134.02] It was a wonderful time. We did very exciting things, which, of course, couldn't be done
+[  134.02 ->   140.10] now with the human experiments committees and things like that. Outstanding
+[  140.10 ->   147.34] facilities find people to work with. We complain regularly about obstructionists
+[  147.34 ->   153.40] and things like that, but we still manage to get most things done. The laboratories
+[  153.40 ->   161.50] we had, I think regularly, what a great facility we had there with a shop and
+[  161.50 ->   167.26] capable engineers and physicists, electronics people, to help you build
+[  167.26 ->   175.50] equipment. Thermal equipment, you know, that you could use, when they finished their
+[  175.50 ->   181.34] testing, you could use to build something else out of it. It was just a great time.
+[  182.46 ->   187.78] And I think it's a time that may never occur again, of course.
+[  187.78 ->   193.06] Okay, well, that's everything I have, so I'd just like to thank you very much.
+[  193.06 ->   200.98] I think that I've been pleased to work with you again, again, the whole time.

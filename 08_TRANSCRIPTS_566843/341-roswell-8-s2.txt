@@ -1,0 +1,4 @@
+# source: 341-roswell-8-s2.mp3  peak: 1.263
+[    0.00 ->     7.00] You have reached out on your way to Captain Point, and that's your problem.
+[    7.00 ->    10.00] Please don't have to go to the front door at all.
+[   10.00 ->    13.00] Please re-enter your cell phone and tell us what you have.

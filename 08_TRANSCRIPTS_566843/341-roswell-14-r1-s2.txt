@@ -1,0 +1,571 @@
+# source: 341-roswell-14-r1-s2.mp3  peak: 1.209
+[    0.00 ->     3.92] She has declined saying it takes her some effort to read read the diary
+[    3.92 ->     9.88] But if you but to establish really the fundamentals if you want a copy of this you're welcome to it
+[    9.88 ->    11.88] You know, I believe that we won't
+[   12.00 ->    15.12] Point try to get um, anyway in here
+[   15.12 ->    19.76] Let me let me just read so I don't get off track here. Let me just read to you
+[   19.96 ->    25.84] Here's the diary starting May 24th 47 and May 28
+[   25.84 ->    31.48] he has B-17 from Watson with Mears, Hackman, NYU, and Alden. They plan to
+[   31.48 ->    35.76] testify balloons tomorrow. Other gang with recording equipment due to leave
+[   35.76 ->    41.44] Watson Laboratory Saturday. Got everything ready for Hermes rocket today. And then
+[   41.44 ->    46.32] May 29th, Mears and Hackman got balloon ascension off at 1 p.m. today
+[   46.32 ->    51.88] without plane to follow it. Don and God be out to donia. Bill and I out to
+[   51.88 ->    59.08] e-white sands to record Hermes. And then, let's see, I've marked the key things here
+[   59.08 ->    63.48] with red, then I've given you a page without my red if you have any need for
+[   63.48 ->    71.14] that. Anyway, here June 1st, C-47 with Moore, Schneider, and others from NYU, also
+[   71.14 ->    79.36] Ireland, Minton, Olsen. NYU men worked on balloons Northanger. On June 4th,
+[   79.36 ->    84.36] Altitude arose a rain and fired charges between zero zero and zero six this something
+[   84.68 ->    89.00] No balloon fight again on the count of clouds flew regular sonnably
+[   89.36 ->    93.80] Mike with cluster balloons and had good luck with receiver on ground, but poor on plane
+[   94.12 ->    97.56] So I think that's flight four right there. So that's June the
+[   98.36 ->   101.92] June 4th June the 4th and I think that's flight four
+[  103.32 ->   107.18] Now as to that flight made by mirrors and Hackman on earlier
+[  109.36 ->   113.22] We have no record of it here in the NYU in the summery
+[  113.96 ->   119.86] now if if he flew that on June June the 4th, and it carried the microphones the
+[  120.46 ->   124.18] Radar reflectors that would have been with a neoprene type balloon
+[  126.76 ->   133.32] Yes, we had not no note. There were no plastic balloons delivered until the 28th or 29th of June
+[  134.44 ->   138.30] That year so everything then would as evidenced on the hell going
+[  138.30 ->   143.10] flight that we made and the other flight. They were all meteorological balloons
+[  143.10 ->   147.84] prior to late June. Okay, but that would also have the B model reflector, this type
+[  147.84 ->   153.34] of reflector, but the B model? My memory, Colonel, to answer that, my memory is that
+[  153.34 ->   160.62] Jim Peeples, because we were being sent down by B-17 and by air, didn't let us
+[  160.62 ->   165.14] take the Radiosan receiving equipment, which at that time was very heavy. It
+[  165.14 ->   172.74] It was a 500-pound rack with a receiver, frequency meter, recorder, et cetera.
+[  172.74 ->   175.22] And we weren't allowed to use that.
+[  175.22 ->   182.90] Instead, the idea was that people would provide tracking on the boat with radar targets and
+[  182.90 ->   183.90] so on.
+[  183.90 ->   185.98] So this is where I think the radar targets come in.
+[  185.98 ->   196.48] If you look at these reports, you will find here statements, radios on reception, and
+[  196.48 ->   203.12] you will see 60 percent with recorder, 50 percent without recorder, 100 percent without recorder
+[  203.12 ->   204.12] for June 5th.
+[  204.12 ->   206.72] Okay, here is the one, 100 percent without recorder.
+[  206.72 ->   213.32] So I think we tried to rate our targets, as I remember, our contact, who was a Captain
+[  213.32 ->   221.88] Larry Dived found that they weren't able to track our flights at all. They had a radar
+[  221.88 ->   228.12] that was entirely aimed at looking at the missiles and to look at slow-moving balloons
+[  228.12 ->   238.12] with poor signal return was difficult for them. And so we started off with making single
+[  238.12 ->   243.00] target flights. I think we went to multiple target flights and still didn't have any
+[  243.00 ->   248.84] success and so I began putting radio signs and then just visually or audibly
+[  248.84 ->   252.48] as the tones would change I would write that and I would log it on a
+[  252.48 ->   256.58] piece of paper and I'd count the pressure contact. Are you familiar with radio signs?
+[  256.58 ->   261.54] Somewhat. You know, the commutator with pressure contacts, etc. I would
+[  261.54 ->   266.68] count contacts and record it and you'll see in some of these flight
+[  266.68 ->   270.00] reports there's two different interpretations possible depending on
+[  270.00 ->   273.36] how the contact sequence was.
+[  273.36 ->   277.64] An ordinary radiosonde is very good for something that's going one way, or for something that's
+[  277.64 ->   279.48] going to go up and float.
+[  279.48 ->   280.48] You can have ambiguities.
+[  280.48 ->   285.80] You don't know whether it went up or down when you get the next pressure contact switch.
+[  285.80 ->   290.48] And you'll find that, as sort of uncertainty described in the report.
+[  290.48 ->   298.52] So I'm quite sure that as a result of the failure of the radar tracking, I went back
+[  298.52 ->   302.52] to start using radio signs, even though I didn't have the right equipment.
+[  302.52 ->   303.52] Right.
+[  303.52 ->   309.52] Going back to the, you mentioned a few moments ago, the Watson Laboratory gear, the microphones,
+[  309.52 ->   314.52] and it was also Columbia that was developing the low-frequency microphones.
+[  314.52 ->   318.52] But you had all of that gear on these buildings, is that correct?
+[  318.52 ->   321.52] No, not on all of them.
+[  321.52 ->   327.52] That mention of a sonoboid microphone in the early, while the improved low-frequency
+[  327.52 ->   333.22] low-frequency microphones were being designed and built. We flew on balloons,
+[  333.22 ->   338.38] believe it or not, sonobuoys from used to detect submarines. We find
+[  338.38 ->   347.26] sonobuoy microphones on the balloon. But the material that's been
+[  347.26 ->   353.32] identified as Watson lab gear shows up as very generic in all of these
+[  353.32 ->   358.56] reports and things. That was all part of mobile also, is that correct? That's
+[  358.56 ->   367.52] correct. I think, Colonel, what happened is, because the watch and
+[  367.52 ->   372.08] laboratory radar wasn't very successful, I think we made a number of flights like
+[  372.08 ->   376.80] this. I think I sent a sketch like that to you. Yes. We've made a number of flights
+[  376.80 ->   384.04] like that which was an unorthodox use of radar targets and it's my opinion that
+[  384.04 ->   387.84] the thing that caused the debris that was picked up was probably from a cluster of
+[  387.84 ->   393.36] meteorological balloons carrying a cluster of targets. When something
+[  393.36 ->   398.68] like the idea of a cluster of balloons was not only to carry the weight but was
+[  398.68 ->   402.56] also to keep the target in the air for a long time. If one balloon burst we still
+[  402.56 ->   406.60] would have enough buoyancy for a while to keep the thing airborne when it
+[  406.60 ->   412.64] would come to the ground, this would drag along the ground and get shredded.
+[  412.64 ->   417.40] But this would still be carried downwind until another balloon burst, whereupon this one
+[  417.40 ->   418.40] would start getting shredded.
+[  418.40 ->   424.00] So I think the explanation of why things were over such a large area was indeed because it
+[  424.00 ->   427.76] was a cluster, it was multiple targets and a cluster of balloons.
+[  427.76 ->   434.56] Of course, the issue of the large area has been different in different reports.
+[  434.56 ->   435.56] Different people have stated.
+[  435.56 ->   446.44] seen, I think, the 200 yards, vice-cavit, in his description, described it in terms of
+[  446.44 ->   449.84] his living room, you know, which was not that large.
+[  449.84 ->   455.96] Well, even a single target, if it came down, wouldn't have filled a single living room,
+[  455.96 ->   463.08] but multiple targets being dragged sideways and then blown transversely by any later wind
+[  463.08 ->   464.92] could have filled a reasonable area.
+[  464.92 ->   471.92] I just left kind of pieces of debris everywhere, depending on how much the wind did.
+[  471.92 ->   472.92] Exactly.
+[  472.92 ->   473.92] Exactly.
+[  473.92 ->   478.36] The description that Brazel gives here, that everything would weight about five pounds
+[  478.36 ->   483.56] when it was all together, gives more than you've gotten from a single balloon.
+[  483.56 ->   489.08] Because those were measured in terms of, what, 300 to 500 grams or something like that?
+[  489.08 ->   493.88] 350, at that time, we didn't have any bigger balloons than 350 grams, so the balloons
+[  493.88 ->   500.32] would have been 350 grams. So that's about one pound. That's correct. And the
+[  500.32 ->   506.96] target, the targets are nominally maybe a quarter of a pound. Those targets
+[  506.96 ->   511.26] are only about the target four or five ounces? Let's see, here's a
+[  511.26 ->   517.52] specification. Let's see, here was the specification spelled out for it and
+[  517.52 ->   524.78] approximate weight 100 grams. He sensed that. Yes. I just didn't recall that it
+[  524.78 ->   529.10] was that lightweight. These as I say are somewhat heavier than the ones we had.
+[  529.10 ->   533.94] You indicated that the balsa wood was coated with some sort of glue such as
+[  533.94 ->   538.82] Elmer's glue. That's my memory. Yeah. It wasn't completely good. Some of it wasn't.
+[  538.82 ->   546.50] Some of the balsa wood is fairly dense. I mean as far as being durable and one
+[  546.50 ->   551.38] One of the descriptions concerning this wood-like, in quotation marks, wood-like material was
+[  551.38 ->   556.18] that you couldn't dent it with your fingernail, so if you had a fairly dense balsa wood coated
+[  556.18 ->   561.94] with a glue, it may be quite possible that a person would not be able to put their fingernail
+[  561.94 ->   562.94] in it.
+[  562.94 ->   563.94] That's correct.
+[  563.94 ->   571.72] It's my memory that the reflective material is more aluminum foil than here.
+[  571.72 ->   578.06] are certainly optimized these are secondary or third iteration targets and
+[  578.06 ->   583.88] as evidenced by this picture wherever that picture is down in here of the of
+[  583.88 ->   592.68] the 1948 flight that it certainly looks more aluminum foil like yes okay yeah I
+[  592.68 ->   600.08] was just interested in what year did you discharge from the active duty 46 46 at
+[  600.08 ->   604.16] At that point, before you left that committee, while you were still working with Duffy and
+[  604.16 ->   609.72] Spillhouse, did they invite you to join the staff at New York University or to continue
+[  609.72 ->   611.52] your studies there?
+[  611.52 ->   617.52] I came back from overseas and was assigned to Colonel Duffy.
+[  617.52 ->   624.80] He had a little flight attachment assigned to him with a B-29 and a B-25 and some other
+[  624.80 ->   625.80] aircraft.
+[  625.80 ->   628.00] I ended up being the executive officer
+[  628.00 ->   630.12] of a flight attachment at Newark Airport.
+[  630.96 ->   635.96] And I got back from overseas in February of 46, I think.
+[  640.32 ->   645.32] And after getting out of the replacement depot,
+[  646.32 ->   648.64] I got assigned back to Colonel Duffy
+[  648.64 ->   650.50] and was assigned at Newark.
+[  650.50 ->   662.16] And I went on terminal leave something like July of 46 and went back to Georgia Tech and
+[  662.16 ->   663.16] finished two quarters.
+[  663.16 ->   666.30] I had two quarters to finish at Georgia Tech.
+[  666.30 ->   675.32] And while I was at Georgia Tech, I began working with a microwave, an anomalous propagation
+[  675.32 ->   682.76] research group that turned out, oddly enough, was under Colonel Duffy's direction. I didn't
+[  682.76 ->   688.40] know it. I had nothing to do with my getting employed there, but as a student I had a student
+[  688.40 ->   693.76] assistantship working on that. And I made some report and my name came back in front
+[  693.76 ->   702.28] of Colonel Duffy in September, I think, of 46, and I got asked to come up to his office.
+[  702.28 ->   704.28] And where was his office?
+[  704.28 ->   712.28] I think it was still at Bradley Beach at Shark River Hills Hotel there near Belmar, New Jersey.
+[  712.28 ->   715.28] And when I was there, who should come in but Spellhouse?
+[  715.28 ->   722.28] And they told me that they had a problem involving balloons
+[  722.28 ->   725.28] and asked if I would be interested in working with them.
+[  725.28 ->   728.28] And they offered me a graduate assistantship at NYU,
+[  728.28 ->   731.28] and I wanted to go to graduate school in physics.
+[  731.28 ->   734.54] And so I was delighted to have that opportunity.
+[  734.54 ->   736.24] And this was fall of 46?
+[  736.24 ->   740.42] I was either September or October of 46.
+[  740.42 ->   744.84] So Spillhouse invited you to, since he was on the staff there, he invited you to come
+[  744.84 ->   745.84] to New York University.
+[  745.84 ->   746.84] Currently, yes.
+[  746.84 ->   747.84] He did.
+[  747.84 ->   757.84] So when you were at, you went to New York University, when would you say that was?
+[  757.84 ->   758.84] Right after Christmas.
+[  758.84 ->   767.40] January 1st, 47. And the program, the program had already started. I presume
+[  767.40 ->   775.00] you have all the details of, you have, I have a copy of Mark's letter to General
+[  775.00 ->   778.44] Spots. I presume you have all that. I believe that we do, but I'd still like to review it.
+[  778.44 ->   785.82] Make sure it's the same letter. In any event, there was a big push. I guess after
+[  785.82 ->   792.46] operation crossroads. There was a, there was a nuclear, the first nuclear test in the Pacific
+[  792.46 ->   803.14] was in July, I think, of 46. And Curry, because of the long-range detection concept, Curry
+[  803.14 ->   809.42] was sent to Ascension Island to, which is the antipode for a century, as close as they
+[  809.42 ->   821.06] to get to the antipode for Bikini and failed to detect any signal from Operation Crossroads,
+[  821.06 ->   822.50] from the nuclear explosion.
+[  822.50 ->   826.38] You mentioned detection there.
+[  826.38 ->   829.78] What drove that all together, the aspect of detection?
+[  829.78 ->   831.70] Was it because of our test?
+[  831.70 ->   836.46] Yes, our test was being used as a signal source.
+[  836.46 ->   846.10] The question was, in order to detect any Soviet test, could we detect our own tests?
+[  846.10 ->   853.54] So Aquaria was essentially sent to Ascension to see if he could detect the nuclear explosion.
+[  853.54 ->   854.54] He was unsuccessful.
+[  854.54 ->   855.54] He was unsuccessful.
+[  855.54 ->   858.62] What method did he employ?
+[  858.62 ->   860.14] Well frequency microphones on the ground.
+[  860.14 ->   863.54] Are you familiar with the Krakatoa measurements?
+[  863.54 ->   864.54] No.
+[  864.54 ->   877.02] In 1983, Krakatoa, near Java, made an enormous explosion, and the pressure wave from that
+[  877.02 ->   887.02] went around the world seven times and was picked up, and with the report for a big analysis
+[  887.02 ->   898.86] by Lord Rayleigh and others, volcanic eruption, and somewhere in here, here are the ice cones
+[  898.86 ->   908.70] of the pressure wave from Krakatoa as it went out. From the time it took the signal to go
+[  908.70 ->   913.26] out and come back, it went to the Antipode, which is around Columbia or Venezuela, and
+[  913.26 ->   918.82] Then we come back with a big spherical wave that went back and forth along the Earth.
+[  918.82 ->   926.78] The British investigators were able to show that there was a duct up around the tropophobe,
+[  926.78 ->   933.62] and the speed of sound, as I remember, was something like 310 meters per second instead
+[  933.62 ->   937.78] of the regular 334 that we have at sea level.
+[  937.78 ->   943.38] that they could deduce the temperature of the medium in which the sound was propagating
+[  943.38 ->   946.26] and it was something like minus 25.
+[  946.26 ->   951.58] How was this detected as a pressure wave in that time frame though?
+[  951.58 ->   952.58] Bearcraft.
+[  952.58 ->   956.22] So, what year were you thinking?
+[  956.22 ->   957.22] 1883.
+[  957.22 ->   958.98] You're not familiar with this report?
+[  958.98 ->   965.06] Not this report, but I'm familiar with Krakatoa's explosion, but I had no idea that, you know.
+[  965.06 ->   967.26] Well, this is what prompted Ewing.
+[  967.26 ->   970.82] Marometer-type measurements were being used to measure that pressure wave and the fact
+[  970.82 ->   977.82] that it traversed the earth seven times.
+[  977.82 ->   988.50] So this Ewing, Mars Ewing, had been an oceanographer at Woods Hole and had found a similar acoustic
+[  988.50 ->  1001.74] duct in the ocean, that we may recall so far, and he wrote a letter to Spot suggesting that
+[ 1001.74 ->  1002.74] this might be useful.
+[ 1002.74 ->  1016.38] In 1945, he wrote a letter to Spot suggesting that this might be useful in detection of
+[ 1016.38 ->  1025.38] activity. So this 1945 letter was kind of the initiative as a means of detection.
+[ 1025.38 ->  1034.54] That's correct and that caused the Air Force, Army Air Force, to begin this
+[ 1034.54 ->  1040.18] research. How did you come in possession? Todd. Okay. Todd does everything. I'll show
+[ 1040.18 ->  1045.10] you Colonel Duffy's letter. Yeah I believe I do have a copy of this.
+[ 1045.10 ->  1050.50] not you're welcome all right okay where do you say he got these documents he said
+[ 1050.50 ->  1058.96] looks like he's been a freedom of information I think right okay he got
+[ 1058.96 ->  1067.72] these from what's like National Archives yeah I believe I have it so so Ewing was
+[ 1067.72 ->  1072.70] at he was that woods hold that hold that it was going to head up the geophysics
+[ 1072.70 ->  1079.88] department at Columbia. And these are subsequent documents of people in the
+[ 1079.88 ->  1087.82] Air Force considering the desirability of it and get rid of that stuff out of here.
+[ 1087.82 ->  1098.10] Anyway, after crossroads then there seemed to be an enormous push to try to
+[ 1098.10 ->  1107.74] put microphones into the sound duct. Sound channel right. During World War II, the
+[ 1107.74 ->  1115.06] Signal Corps had weighed on them the requirement to develop a constant level balloon. It had
+[ 1115.06 ->  1122.14] not been very successful. I knew a bunch of people in the balloon branch. Just for the
+[ 1122.14 ->  1128.78] record, I got in, the reason I got into balloons is that while I was working on
+[ 1128.78 ->  1134.60] this manual, there was a great problem in the winter of 43 with the supply of gum
+[ 1134.60 ->  1139.12] rubber felt, meteorological sounding balloons weren't flying very well. In the
+[ 1139.12 ->  1145.18] summertime, the balloons would go through the depth of the troposphere, but in
+[ 1145.18 ->  1149.02] the wintertime, the balloons began bursting down at levels of 15,000 feet
+[ 1149.02 ->  1156.98] or so, because the neoprene wouldn't stretch at low temperatures.
+[ 1156.98 ->  1160.90] And somewhere, Spillhouse came up with the idea, talked to somebody in the weather bureau
+[ 1160.90 ->  1163.22] that maybe you ought to heat the balloons.
+[ 1163.22 ->  1168.26] And he told a couple of us second lieutenants that I wonder if that would work.
+[ 1168.26 ->  1172.66] We've got a blowtorch and a mop bucket, and we had a radiosonde.
+[ 1172.66 ->  1178.82] He was in charge of the Air Force push on radiosonde technology, and I was his light
+[ 1178.82 ->  1185.72] on that and we put a blowtorch on a mop bucket and heated the water to boiling and flew the
+[ 1185.72 ->  1193.12] balloon and much to our surprise the balloon went to about 60,000 feet. So it just allowed
+[ 1193.12 ->  1198.44] to stretch without rupturing. Well it turns out that neoprene crystallizes and you can
+[ 1198.44 ->  1203.96] make it back into an amorphous state with high elasticity. The elasticity changes the
+[ 1203.96 ->  1209.96] function of the degree of crystallinity. And by heating, we removed that. And in any event,
+[ 1209.96 ->  1219.66] there was a group in Spillhouse's detachment known as the balloon burlures. And the signal
+[ 1219.66 ->  1223.56] court turned out it was very unhappy with this idea. They wanted no interest in it at all,
+[ 1223.56 ->  1230.52] and their manual doesn't describe, doesn't use it. But that was my introduction, really,
+[ 1230.52 ->  1236.76] to, it's how I got attached to ballooning as a result of just doing this simple
+[ 1236.76 ->  1242.92] thing for spell house and it's of interest in the in the Holloman report
+[ 1242.92 ->  1248.16] there's a big talk about boiling balloons and that is that's a certain
+[ 1248.16 ->  1256.28] heritage of the association from our early balloon boiling days and when you
+[ 1256.28 ->  1261.28] If you look at the instructions on the modern
+[ 1261.28 ->  1266.28] You see that it is really a physical effect that can be controlled.
+[ 1266.28 ->  1271.28] Where do we need to go from down?
+[ 1271.28 ->  1276.28] We talked about how you got involved. You went on board there at New York University
+[ 1276.28 ->  1281.28] and immediately set out, as documented in the reports, acquiring the various materials
+[ 1281.28 ->  1287.80] materials, putting out bids, things like that, of this nature. At that point you were working
+[ 1287.80 ->  1292.76] at New York University under the direction of who?
+[ 1292.76 ->  1300.08] Well, Spillhouse was the nominal principal investigator and director of the project, but
+[ 1300.08 ->  1301.08] he just turned us loose.
+[ 1301.08 ->  1302.56] So you were the project engineer at this time?
+[ 1302.56 ->  1309.60] I was the project engineer, and Schneider was the project administrator. And we rapidly,
+[ 1309.60 ->  1318.14] We employed a lot of students, a lot of people that we could, and we're a mixture of trying
+[ 1318.14 ->  1328.60] to develop a constant level balloon and providing service flights for peoples, peoples was entirely
+[ 1328.60 ->  1329.60] our contact.
+[ 1329.60 ->  1334.40] And he would come to New York University and he would go down to Red Bank and...
+[ 1334.40 ->  1338.64] He'd call us, he wanted certain things, can you do it?
+[ 1338.64 ->  1344.96] And so we made this fight out at Lehigh, and then we made the fights at the Helgeland flight
+[ 1344.96 ->  1347.00] down at Red Bank.
+[ 1347.00 ->  1348.80] And he wasn't really happy.
+[ 1348.80 ->  1353.20] There were all sorts of constraints flying balloons in the New York City area, even
+[ 1353.20 ->  1354.20] then.
+[ 1354.20 ->  1355.20] Right.
+[ 1355.20 ->  1356.20] That's right.
+[ 1356.20 ->  1359.80] About all the problems with air traffic and getting the F.A. and their equivalent at that
+[ 1359.80 ->  1361.56] time, approval, etc.
+[ 1361.56 ->  1368.48] And so up in the stratosphere above my level, a decision was made that we go to Alamogordo.
+[ 1368.48 ->  1371.12] And there'd be just a big flight.
+[ 1371.12 ->  1374.64] We had balloons promised, but even ahead of that time,
+[ 1374.64 ->  1376.84] people wanted to test microphones.
+[ 1376.84 ->  1381.84] And so then he had Crary already from about December of 40...
+[ 1385.48 ->  1387.24] I'd say December of 46.
+[ 1387.24 ->  1391.88] I think Crary went to Alamogordo and ran a field station.
+[ 1391.88 ->  1398.56] And that field station was for ballooning a jet?
+[ 1398.56 ->  1399.56] For mobile.
+[ 1399.56 ->  1400.56] For mobile.
+[ 1400.56 ->  1401.56] No, it was more than that.
+[ 1401.56 ->  1405.48] Aquaria was operating sound ranging microphones on the ground there.
+[ 1405.48 ->  1412.40] He was having bombs dropped off the New Jersey coast and trying to pick up the signals in
+[ 1412.40 ->  1415.12] the acoustic signals in New Mexico.
+[ 1415.12 ->  1419.04] He was having the bombs dropped in New Jersey, off the New Jersey coast and trying to detect
+[ 1419.04 ->  1420.04] them in New Mexico?
+[ 1420.04 ->  1421.04] That's correct.
+[ 1421.04 ->  1423.04] And what technique, balloon-borne?
+[ 1423.04 ->  1425.04] No, no, we were the balloonists.
+[ 1425.04 ->  1426.04] Okay.
+[ 1426.04 ->  1428.04] This was all ground-based stuff.
+[ 1428.04 ->  1431.04] He also had, there was also an operation in Bermuda.
+[ 1431.04 ->  1432.04] You've got to get your attention.
+[ 1432.04 ->  1433.04] Right.
+[ 1433.04 ->  1434.04] And then later you'll find...
+[ 1434.04 ->  1436.04] The carrier was also initiated that?
+[ 1436.04 ->  1438.04] He was in charge of it. He was running it.
+[ 1438.04 ->  1441.04] And he went and got a whole bunch of 500-pound bombs
+[ 1441.04 ->  1445.04] out of the Earl Ammunition Depot in New Jersey.
+[ 1445.04 ->  1448.04] And later you'll find that they did a bunch down at Canal Zone.
+[ 1448.04 ->  1449.04] Panama, right.
+[ 1449.04 ->  1450.04] Panama, Bermuda.
+[ 1450.04 ->  1453.52] And then eventually they went to Alaska.
+[ 1453.52 ->  1458.52] And now, that brings the next question, was this, this was prior to 47?
+[ 1458.52 ->  1466.08] The New Jersey, and I think it's a Bermuda operation, you'll find a hint in this diary
+[ 1466.08 ->  1473.12] I gave you, you'll find a hint in there about Bermuda and so on, in there, and you're talking
+[ 1473.12 ->  1479.00] about trying to measure the sky waves coming in.
+[ 1479.00 ->  1485.62] if you're interested we can go extract there's a paper in the journal
+[ 1485.62 ->  1496.74] meteorology and something like 47 and I can get you go get your I believe that
+[ 1496.74 ->  1502.10] the same one or no no no this is the query is well this year very good fight a
+[ 1502.10 ->  1507.38] few publications for for Red Bank and then for Cambridge line that's correct
+[ 1507.38 ->  1512.38] But you'll find one, and I think it's either 47 or 49.
+[ 1512.38 ->  1516.38] If you want, we'll go to our library and make you a Xerox of it.
+[ 1516.38 ->  1520.38] Yeah, I'm familiar with that one. I reviewed it at the Naval Research Lab at ENCOP.
+[ 1520.38 ->  1526.38] He doesn't mention it. It's very circumspect as far as classified matter.
+[ 1526.38 ->  1530.38] Okay, so people in inquiry had Columbia University affiliation?
+[ 1530.38 ->  1534.38] Well, they were derived from Columbia. Both of them were derived from Columbia.
+[ 1534.38 ->  1544.62] people got his Ph.D. under Ewing at Columbia, and Crary didn't get his doctorate until later.
+[ 1544.62 ->  1549.26] Okay. Now, did Crary have, you said his ground station was Alamogordo, but he was actually
+[ 1549.26 ->  1554.30] doing explosions in Alaska, off Bermuda, Panama, Jersey coast?
+[ 1554.30 ->  1563.74] Well, in the late 46th, early 47th era, he was in Alamogordo. In and around Alamogordo,
+[ 1563.74 ->  1571.26] he had stationed in and around Alamogordo and he was very concerned about explosions off the
+[ 1571.26 ->  1579.90] Jersey coast and I think off Bermuda. The Panama Canal operation I think was not, I think was not
+[ 1579.90 ->  1588.70] associated with Alamogordo at that time. Have you seen this, again here's a nice paper by,
+[ 1588.70 ->  1598.26] here's a nice paper by came through courtesy of Todd. I know it's
+[ 1598.26 ->  1602.94] available I'm going to make a trip up to. We can use your option today for you if
+[ 1602.94 ->  1610.46] you want anything to make it easier for you. In 48 there was a big operation on
+[ 1610.46 ->  1616.46] the Pacific for Operation Sandstone are you and we were heavily involved in that
+[ 1616.46 ->  1622.94] And we did pick up. That's one of my questions. Here's the fifth wave. Fifth wave, yeah, okay.
+[ 1622.94 ->  1632.88] And I was a Schneider and J.R. Smith. My chief associate technically was a
+[ 1632.88 ->  1637.06] colleague Dick Smith, James Richard Smith, who unfortunately died two years ago.
+[ 1637.06 ->  1645.82] And Smith and Schneider and some other of my associates went out on
+[ 1645.82 ->  1653.62] sandstone to Kwa Joang, Guam, and then Oahu.
+[ 1658.50 ->  1665.26] Interesting tidbits there? Yeah, I've seen that in publication. I have to
+[ 1665.26 ->  1674.38] acquire it. Anything? Let's see. Were you getting moving
+[ 1674.38 ->  1683.26] I'm trying to just proceed a little chronologically.
+[ 1683.26 ->  1689.10] The quick question is, Professor Ewing had an affiliation with Woods Hole, he was a meteorologist
+[ 1689.10 ->  1690.10] by trade.
+[ 1690.10 ->  1691.10] No, oceanographer.
+[ 1691.10 ->  1692.10] Oceanographer.
+[ 1692.10 ->  1696.10] Well, he was an amateur, he was a physicist.
+[ 1696.10 ->  1697.10] Okay.
+[ 1697.10 ->  1698.10] Geophysicist.
+[ 1698.10 ->  1700.98] So exactly what was he doing at Columbia?
+[ 1700.98 ->  1704.46] I think he ended up head of the Department of Geophysics.
+[ 1704.46 ->  1706.58] I don't know the details.
+[ 1706.58 ->  1709.62] And for the Watson, for the AMC contract,
+[ 1709.62 ->  1710.74] he was developing them?
+[ 1710.74 ->  1714.34] He was a, he as we were contractors.
+[ 1714.34 ->  1715.82] He was developing the acoustical gear?
+[ 1715.82 ->  1716.96] That's correct.
+[ 1716.96 ->  1717.80] Okay.
+[ 1717.80 ->  1720.42] Now that acoustical gear,
+[ 1720.42 ->  1723.82] this is a later flight but it's a fairly good depiction.
+[ 1723.82 ->  1725.98] It shows payload here
+[ 1727.62 ->  1729.96] and payload is mentioned in a lot of the reports
+[ 1729.96 ->  1733.68] without any further elaboration of what the payload was.
+[ 1733.68 ->  1736.32] That was primarily the low-frequency microphones.
+[ 1736.32 ->  1741.68] That was always that, and that was our euphemism for...
+[ 1741.68 ->  1743.72] So as not to be able to talk about
+[ 1743.72 ->  1745.96] what was the then a classified payload.
+[ 1745.96 ->  1748.36] Here are the sort of instruments,
+[ 1748.36 ->  1751.64] a chamber with a leak in it,
+[ 1751.64 ->  1756.28] so they can, and then a method of sensing
+[ 1756.28 ->  1758.14] the pressure inside the chamber,
+[ 1758.14 ->  1761.74] And that affected the frequency of an oscillator that came to ground.
+[ 1761.74 ->  1764.94] And that's the sort of thing that was developed at Columbia.
+[ 1764.94 ->  1766.62] Okay.
+[ 1766.62 ->  1772.98] And Dr. Spillhouse also mentioned about the
+[ 1772.98 ->  1777.90] trying to detect particulate matter.
+[ 1777.90 ->  1782.94] That was another
+[ 1782.94 ->  1786.10] operation, Tracer Lab.
+[ 1786.10 ->  1794.18] If you come across Charlie Ziegler at Brandeis, he worked for Tracial Avenue, just to bring
+[ 1794.18 ->  1796.34] out a book on the early detection system.
+[ 1796.34 ->  1800.34] That was Project Center, Mx968.
+[ 1800.34 ->  1804.94] Then there was another one that was followed on to measure Krypton.
+[ 1804.94 ->  1806.94] Do you remember the project?
+[ 1806.94 ->  1812.26] It was called Grab Bag in our lexicon.
+[ 1812.26 ->  1814.70] You ever hear of the project, the Queat?
+[ 1814.70 ->  1815.70] No, I can't.
+[ 1815.70 ->  1826.20] Being a civilian and outside, I was more knowledgeable, essentially, of the intent and what was required rather than the project names.
+[ 1826.20 ->  1828.70] What type of clearance did you hold at that time?
+[ 1828.70 ->  1842.70] At various times I had Top Secret and Q and I don't remember exactly when I got various clearances and I also had a clearance with the CIA.
+[ 1845.70 ->  1851.70] So at this time, New York University, you were cleared, but at that point, you didn't have to need to know.
+[ 1851.70 ->  1859.70] I knew exactly what we were doing. I knew about Helgwin. I knew about, of course, just being an atmospheric physicist.
+[ 1859.70 ->  1869.70] I knew about the sound duct, the channel, and I knew what we were doing, but I just didn't know any of the operational details and wasn't concerned with them.
+[ 1869.70 ->  1881.02] From a security standpoint, did anyone ever discuss with you, other than the letter that
+[ 1881.02 ->  1886.50] I showed you, stating this is now unclassified, did anyone ever tell you never to discuss
+[ 1886.50 ->  1888.50] any of this with anyone?
+[ 1888.50 ->  1891.62] I can't say they did.
+[ 1891.62 ->  1896.06] It was just a matter of enforcing the need to know for the classified project then.
+[ 1896.06 ->  1902.18] I guess I was aware this was highly classified, and having been in the military, I was aware
+[ 1902.18 ->  1911.26] this wasn't something to be discussed lightly, but no, I can't say that...
+[ 1911.26 ->  1916.22] The reason I ask the question, sir, is there some statements made in the various publications
+[ 1916.22 ->  1921.70] and books, the popular press, about people being threatened not to talk about things
+[ 1921.70 ->  1929.66] that had seen or that sort of thing. So I just wanted to see if there had been anything
+[ 1929.66 ->  1935.90] stated to you, never to discuss any of the activities related to this project or any
+[ 1935.90 ->  1936.90] other project.
+[ 1936.90 ->  1942.38] Well, there's a gray area here. I was certainly aware that what we were doing at Elm Grove
+[ 1942.38 ->  1951.10] was highly classified and was well aware that that and had I guess had been
+[ 1951.10 ->  1955.34] perhaps encouraged to have a suitable cover story to explain what we were
+[ 1955.34 ->  1959.96] doing. So you were encouraged by whom to have a cover story? Probably by James
+[ 1959.96 ->  1966.78] Peoples who was our scientific monitor and so on. As you may be aware there is a
+[ 1966.78 ->  1976.38] former Colonel or later General DuBose who makes a statement that something was a
+[ 1976.38 ->  1981.30] cover story and I would when I read this I was not at all surprised I had I
+[ 1981.30 ->  1985.60] interpreted that is saying that someone was covering up on mogul that was my
+[ 1985.60 ->  1991.66] interpretation when I read but was attributed to General DuBose so so from
+[ 1991.66 ->  1996.36] this point of view there was certainly no threats but but certainly we we were
+[ 1996.36 ->  1998.48] aware we weren't supposed to be talking.
+[ 1998.48 ->  2007.04] So was it Dr. Peoples then who actually actively said, use meteorology as a cover story or?
+[ 2007.04 ->  2011.76] I don't remember the details, Karen, to be truthful, but it was kind of a natural thing
+[ 2011.76 ->  2013.56] to think of in terms of meteorology.
+[ 2013.56 ->  2023.76] Oh, we were careful around NYU with the various technicians we hired, we kept our knowledge
+[ 2023.76 ->  2026.26] to what we were doing to ourselves.
+[ 2026.26 ->  2029.28] And it's certainly my memory that we were,
+[ 2030.90 ->  2033.04] that we were aware that this was classified,
+[ 2033.04 ->  2034.16] but we weren't threatened.
+[ 2034.16 ->  2036.96] It was just, we were just instructed
+[ 2036.96 ->  2040.52] that this sort of information was not to be passed out,
+[ 2040.52 ->  2043.62] even though the obvious, the technical aspects we,
+[ 2045.84 ->  2046.68] we understood.
+[ 2047.90 ->  2050.08] So the answer is yes, we were very well understood
+[ 2050.08 ->  2051.58] this was classified.
+[ 2051.58 ->  2053.60] And second, there was no physical threat
+[ 2053.60 ->  2059.92] anything like that. We were instructed not to talk about it until Todd told me
+[ 2059.92 ->  2064.68] that Moga had been declassified. I was very reluctant to say anything about it.
+[ 2064.68 ->  2070.40] Did anywhere in the early days there in 47th, were you ever aware of
+[ 2070.40 ->  2074.80] involvement by General LeMay? Not at all. Not at that, not at your level. How about the
+[ 2074.80 ->  2081.96] eight-vote one study group? I became involved with them later, but on
+[ 2081.96 ->  2087.76] project grab bag and others and I knew a bunch of people named folks. One, Doyle, Northrope,
+[ 2087.76 ->  2097.08] and I knew that, but later, we got even more heavily involved in various classified things.
+[ 2097.08 ->  2101.48] What, where were your, do you have locations involved with these folks?
+[ 2101.48 ->  2105.80] Probably at General Mills.
+[ 2105.80 ->  2108.20] Okay. Not ever in Washington?
+[ 2108.20 ->  2121.20] Oh, yeah, I've visited people in Washington, and just sort of pissed with the record now.
+[ 2121.20 ->  2125.20] Major Marcel later worked with Eight Vote.
+[ 2125.20 ->  2132.20] One of the popular, Major Marcel, who they attribute a lot of the story to, he later worked at Eight Vote One.
+[ 2132.20 ->  2135.20] Do you recognize him at all?
+[ 2135.20 ->  2144.88] No, the people I worked with that I was involved with were civilian scientists, and if we looked
+[ 2144.88 ->  2152.72] at a list of people, Northrup sort of sticks my mind, and there are other names I've seen
+[ 2152.72 ->  2153.72] later to that.
+[ 2153.72 ->  2159.92] Yeah, I knew that guy, but the answer is I never knew Marcel.
+[ 2159.92 ->  2167.48] So you went, moving into Mogul, you did go on the June and July field trips.
+[ 2167.48 ->  2170.04] I ran them.
+[ 2170.04 ->  2173.20] How many of the field trips did you go on, all of them?
+[ 2173.20 ->  2176.56] I didn't go to the one in the Pacific.
+[ 2176.56 ->  2183.40] My people, if you look at the planning on the Project Fitzway, my name was listed as the
+[ 2183.40 ->  2189.68] person as being there and then suddenly I'm not and instead what happened my
+[ 2189.68 ->  2193.44] people got taken away from me and I had to recruit brand new people to help me fly
+[ 2193.44 ->  2201.20] balloons in Alamogordo during the April and May 1948 operations so I had new I
+[ 2201.20 ->  2208.12] had new personnel and we we went up down the Rio Grande Valley trying to launch
+[ 2208.12 ->  2212.36] balloons so they would pass over in pass over the ground stations at
+[ 2212.36 ->  2218.60] now on the girdle. During the, during that early period, before you had your full
+[ 2218.60 ->  2223.64] complement of various types of balloons, did you ever use any of the Japanese
+[ 2223.64 ->  2227.96] balloons? You were given the impression that there were at least a few of the
+[ 2227.96 ->  2231.72] Japanese balloons made available. I got very interested in the Japanese balloons
+[ 2231.72 ->  2235.84] and communicated and I have pieces of the pieces of the Japanese balloon
+[ 2235.84 ->  2241.84] downstairs, if you're interested in seeing a piece of it. And I got translations. I met
+[ 2241.84 ->  2248.24] the chief of the, the chief of the Japanese, of the Central Meteorological Office of Dr.
+[ 2248.24 ->  2253.28] Waddati, and he put me in contact. So I have extensive files on the Japanese bulletins.
+[ 2253.28 ->  2258.48] But were any of those used as pre-courses to mobile, or none whatsoever?
+[ 2258.48 ->  2266.48] That was part of a promotion that when I went to General Mills,
+[ 2266.48 ->  2270.48] Wenson, who'd been the great entrepreneur, had gotten fired.
+[ 2270.48 ->  2277.48] He'd gotten caught in a prevarication about whether or not the Navy was going to provide money.
+[ 2277.48 ->  2280.48] And he was replaced by a fellow named Frank Jewett.
+[ 2280.48 ->  2284.48] And Jewett recruited me out of graduate school.
+[ 2284.48 ->  2288.48] and we really
+[ 2288.50 ->  2292.50] promoted balloons, and that's part of the balloon promotion.
+[ 2292.52 ->  2296.52] Okay, but again, none of the Japanese balloons are actually used
+[ 2296.54 ->  2300.54] as far as the precursor to MOCL or anything like that. That is absolutely correct.
+[ 2300.56 ->  2304.56] Could you add them available for study, but you didn't launch them? No,
+[ 2304.58 ->  2308.58] they didn't have any. Now in your university report,
+[ 2308.60 ->  2312.60] it says that you were provided two Japanese balloons.
+[ 2312.60 ->  2317.58] That's interesting, but I have no memory of them whatsoever.
+[ 2317.58 ->  2321.98] Spellhouse may have, but if so, I have no memory that I ever saw them.
+[ 2321.98 ->  2329.42] We, in the spirit of being given proper scientific credit in the paper that you have, the journal
+[ 2329.42 ->  2337.02] meteorology paper, we gave, we were heavily written by Spellhouse, credited the Japanese
+[ 2337.02 ->  2343.26] was doing with their trans-pacific flights and so we didn't know what we were doing certainly
+[ 2344.62 ->  2350.06] was based on that was based came after what they'd done and we didn't want to take credit away from
+[ 2350.06 ->  2357.42] from them but I I until on my own completely free from this I talked with with Dottie and and
+[ 2357.42 ->  2364.54] others and on Japanese going I've never seen a Japanese balloon that I know of I've never seen
+[ 2364.54 ->  2370.78] the payload, but I do have fragments of the mulberry paper.
+[ 2370.78 ->  2378.82] Frankly, what we did was not, did not depend on the Japanese balloons.
+[ 2378.82 ->  2383.66] The Japanese just preceded us, but we didn't pattern what we were trying to do after what
+[ 2383.66 ->  2384.98] the Japanese did.
+[ 2384.98 ->  2390.18] After all, they had opaque balloons, and my belief from the beginning is balloons ought
+[ 2390.18 ->  2393.14] to be transparent, so they don't absorb sunlight,
+[ 2393.14 ->  2395.74] so that at sunset, you don't have the cooling
+[ 2395.74 ->  2400.74] and the ballasting, so we owe nothing to the Japanese
+[ 2401.14 ->  2403.06] other than the fact they were ahead of us.
+[ 2403.06 ->  2407.42] Okay, so getting back, you went on these field trips,
+[ 2407.42 ->  2411.10] so when you left, getting back to the cover story,
+[ 2411.10 ->  2413.42] you were the project engineer, did people come to you
+[ 2413.42 ->  2415.06] and say, hey, you need to put something together
+[ 2415.06 ->  2418.22] in case one of these things followed in somebody's hands?
+[ 2418.22 ->  2421.98] didn't, did you brief your people, like when they were, your personnel, when they
+[ 2421.98 ->  2425.26] were there, if they should go into town for food or something? Someone says, why
+[ 2425.26 ->  2427.70] are you there?
+[ 2431.26 ->  2438.34] Well, we were certainly secretive and not talkative, but at the same time,
+[ 2440.22 ->  2443.66] in other words, he's trying to get it, was there a developed cover story where
+[ 2443.66 ->  2446.94] everyone got together, discussed what you were going to say or not say
+[ 2446.94 ->  2450.94] concerning the various activities that were going on in Alamogordo and other
+[ 2450.94 ->  2461.04] locations? That's a good question. I have no memory of such a thing. I'm just aware
+[ 2461.04 ->  2468.74] that we were under a very strong stricture not to not to encourage
+[ 2468.74 ->  2471.90] speculation on what we were doing. So is that pretty much like maybe a condition
+[ 2471.90 ->  2476.34] of hiring? I noticed you used a lot of former military people. Did you just tell
+[ 2476.34 ->  2482.46] at the outset this is a classified project for AMC or did they were they
+[ 2482.46 ->  2488.66] not read onto the project at all? They just weren't by and large people thought
+[ 2488.66 ->  2491.82] we were just flying balloons in the air force. As far as they were concerned they were just
+[ 2491.82 ->  2495.54] launching meteorological balloons? That's correct. And they didn't particularly
+[ 2495.54 ->  2503.30] quiz you about the microphone you hung in there? No. Okay. All right. The balloons
+[ 2503.30 ->  2507.62] that you did launch for Project Mobile and some of the test balloons, you know,
+[ 2507.62 ->  2514.22] without the actual instrument packages. Did they have reward tags returned to New
+[ 2514.22 ->  2518.60] York University or returned to Roswell Army Airfield or to Alamogordo Army
+[ 2518.60 ->  2523.28] Airfield? You know, they would have been the ones that we wanted to get back, which
+[ 2523.28 ->  2529.06] were the test constant level balloons and the ones that had microphones on them.
+[ 2529.06 ->  2533.06] By and large, they did have NYU reward tanks on them.
+[ 2533.06 ->  2540.06] Now, Dr. Peoples, whoever was directing you, was there ever any concern, voice,
+[ 2540.06 ->  2545.06] that this is a top secret object we're sending into the atmosphere
+[ 2545.06 ->  2547.06] and we're not sure where it's going to come to Earth?
+[ 2547.06 ->  2558.06] Did they ever express any problem with that, wherever it came down?
+[ 2558.06 ->  2567.14] I think the argument was that when it came down, it would be mixed in with our other
+[ 2567.14 ->  2570.46] gear and it was just part of a flight that was to be recovered by NYU.
+[ 2570.46 ->  2576.84] I think he thought nobody would interpret what those sorts of instruments would be.
+[ 2576.84 ->  2581.22] So the tags were kind of a generic, like a meteorological tag, say this consists of
+[ 2581.22 ->  2582.22] meteorological instruments.
+[ 2582.22 ->  2586.66] It was like a research balloon flown by New York University.
+[ 2586.66 ->  2590.10] were you doing other research other than when you went to New Mexico was there
+[ 2590.10 ->  2594.42] was there other research is there other agenda other than the top secret project
+[ 2594.42 ->  2600.90] none what's where right our whole life resolve revolved around the
+[ 2600.90 ->  2605.70] NYU constant level balloon project we're doing constant level balloons and
+[ 2605.70 ->  2611.54] the service flights for people just sort of got hidden in that now the service
+[ 2611.54 ->  2616.46] flights for which ones once carrying the microphones okay so that specifically
+[ 2616.46 ->  2620.06] that term was used for the microphone flights from over that's right you'll
+[ 2620.06 ->  2626.96] notice when you look at this that the flights on the Pacific don't even get
+[ 2626.96 ->  2632.80] get mentioned there's there's no report on the flights in the Pacific and the
+[ 2632.80 ->  2639.04] flights in the spring of 48 that we made for sandstone the there's some flight
+[ 2639.04 ->  2643.12] numbers recorded but there's just no details at all provided and that was
+[ 2643.12 ->  2652.12] No, grab bag was later. Grab bag was to grab stratospheric air to measure the Krypton 85.
+[ 2652.12 ->  2655.12] Okay, so that was essentially particulate detection?
+[ 2655.12 ->  2656.12] Well, that was...
+[ 2656.12 ->  2657.12] That was gas, yes.
+[ 2657.12 ->  2666.12] That was gaseous. The particulate was... I think we were less involved in grabbing particulates.
+[ 2666.12 ->  2672.42] There were a large, there had been thousands of flights made and certain people did carry
+[ 2672.42 ->  2677.50] cascade impactors and other things, but that was a minor part of what we did.
+[ 2677.50 ->  2680.24] Whereas, grab bag was a major, very major effort.
+[ 2680.24 ->  2682.12] That was in 48 though?
+[ 2682.12 ->  2688.72] Grab bag was more 50 to 50 odd.
+[ 2688.72 ->  2690.72] Was that Fitzwilliam?
+[ 2690.72 ->  2698.72] No, Fitzwilliam was entirely acoustic detection, just again trying a long range, a very long
+[ 2698.72 ->  2699.72] range detection.
+[ 2699.72 ->  2702.72] This was, this was, what year was that?
+[ 2702.72 ->  2704.72] Fitzwilliam was spring of 48.
+[ 2704.72 ->  2707.72] Spring of 48 was Fitzwilliam, okay?
+[ 2707.72 ->  2708.72] Right.
+[ 2708.72 ->  2713.72] And it, it had, there were various code names that I have, thanks to our friend Todd, I've
+[ 2713.72 ->  2719.72] learned about being, the code name got turned to Blackheart and there were a whole bunch
+[ 2719.72 ->  2723.72] whole bunch of odd name that black card rockfish he may be wrong he may be wrong
+[ 2723.72 ->  2728.48] on that that part black black he may be right but I think mobile got to heard
+[ 2728.48 ->  2733.40] mogul got converted into brought a rockfish but the detection part of I
+[ 2733.40 ->  2738.92] heard the detection part of Fitzwilliam ended up being called black card he may
+[ 2738.92 ->  2744.32] be an error in that it as I say I've been much more concerned with the
+[ 2744.32 ->  2748.44] technical aspects when the military operations this this is one of the
+[ 2748.44 ->  2754.44] technical reports and it's it's talking about the the various flights and it's
+[ 2754.44 ->  2759.80] this is the report that lists all the numbered flights and it talks about the
+[ 2759.80 ->  2766.76] it says excluded are the flights made to test the technical report number one
+[ 2766.76 ->  2773.36] or excluded of those to test special gear and launches which were not
+[ 2773.36 ->  2780.80] success. That's right. So the special gear that's referred to here is the microphone gear? Yes, sir.
+[ 2782.56 ->  2787.92] And there's another passage I don't have with me that talks about the intelligence gear. Would you
+[ 2789.04 ->  2793.60] was that considered? Did you alternatively call it the intelligence gear? Yeah, we make a
+[ 2793.60 ->  2800.08] sense your full pie is that. It's in there. That's the next question. I have the classification
+[ 2800.08 ->  2807.68] letter from July 46. You might want to review this. Maybe your friend has shown that to you.
+[ 2811.76 ->  2812.80] No, I've never seen this.
+[ 2812.80 ->  2831.94] 8 July. Krakowski argued that even the name Mogul was classified. He said it had the same
+[ 2831.94 ->  2837.86] classification that the Manhattan Project had, which surprises me because in various reports
+[ 2837.86 ->  2844.54] that Todd has sent me such as the monthly progress reports from the people at
+[ 2844.54 ->  2849.06] later Holloman Air Force Base. The word mogul appears in things that are no
+[ 2849.06 ->  2853.76] higher, no higher classification and confidential. But Tchaikovsky insists that
+[ 2853.76 ->  2863.30] that mogul was was super classified. Right, he says there's an engineering
+[ 2863.30 ->  2865.30] preparations for the last final test.

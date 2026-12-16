@@ -1,0 +1,343 @@
+# item: item 12 side s1 | NAID 566843 | localId 341-ROSWELLa
+# interviewer: Col. Richard L. Weaver, USAF ret.
+# interviewee: Chief Roland H. Lutz, USAF (rank garbled — verify; 707 Christmas St, Mary Esther FL)
+# date: undated, c. 1994-95
+# place: Mary Esther, Florida
+# transcribed: faster-whisper small.en; machine output, verify names
+# source: 341-roswell-12-s1.mp3  peak: 1.114
+[    0.00 ->     8.72] I sent you in the mail a copy of a report that we wrote last summer at the Secretary
+[    8.72 ->    17.80] of the Air Force's office, where we were asked by the GAO to investigate or do some research
+[   17.80 ->    22.40] on something that's known as the Roswell incident, and I sent you that, did you have a chance
+[   22.40 ->    23.40] to review that?
+[   23.40 ->    24.40] Yes, I did.
+[   24.40 ->    25.40] Okay.
+[   25.40 ->    29.72] So for the record, I'd just like you to state your name.
+[   29.72 ->    34.72] My name is Chief Roland H. Lutz, Chief Master of Entire United States Air Force.
+[   34.72 ->    35.72] Okay.
+[   35.72 ->    38.72] I live at 707 Christmas Street in Mary Esther, Florida.
+[   38.72 ->    40.72] All right.
+[   40.72 ->    48.72] I guess the first thing I'd like you to do, even though we're just going to discuss a particular incident in 1959,
+[   48.72 ->    55.72] if you could just give a brief overview of your training and positions you held in the Air Force.
+[   55.72 ->    63.72] Well, in the Air Force, let me start at the Navy. In fact, I enlisted in the Navy in October 1947.
+[   63.72 ->    71.72] I spent some 12 years in the Navy, and in 1958 I transferred over to the Air Force from the Navy.
+[   71.72 ->    80.72] And my first assignment was to Harlem Air Force Base in New Mexico as an Aeromedical Technician in the Flight Surgeons Office.
+[   80.72 ->    84.72] subsequent became the N.C.U.I.C. of the Flight Surgeon's Office.
+[   84.72 ->    90.72] And my collateral duties were at the Human Toleruses Branch
+[   90.72 ->    95.72] at Holloman Air Force Base as a sled test subject,
+[   95.72 ->    99.72] riding the sleds periodically and working in the research lab.
+[   99.72 ->   104.72] I'm out there with the Colonel Staff, Captain Meli Beating,
+[  104.72 ->   108.72] and I also was associated with Captain Jim Kittinger
+[  108.72 ->   118.72] Man High Project, where I and I covered his balloon jumps over the ranges of New Mexico,
+[  118.72 ->   128.72] and as well as his sort of medic assistant on many of his incursions in the balloon.
+[  128.72 ->   131.72] Those were my primary duties.
+[  131.72 ->   140.72] Also, I flew search and rescue for incidences on the ranges and in and around Holloman Air Forces.
+[  147.72 ->   159.72] The particular incident occurred on May 21, 1959, a long time ago.
+[  159.72 ->   169.72] So if you could just explain how you became involved in that particular mission and that project and just explain what you remember about that day, that mission?
+[  169.72 ->   178.72] I was assigned that mission by my flight surgeon last season, my captain at that time now out of the Air Force and retired, of course.
+[  178.72 ->   184.56] of course, Dr. Flight Surgeon, and he asked me to cover this particular mission which would
+[  184.56 ->   190.08] emanate from Holloman Air Force Base over the San Andreas Mounds to Roswell, New Mexico,
+[  191.44 ->   198.88] and the surrounding area of Walker Air Force Base. It was a balloon of three individuals involved,
+[  198.88 ->   207.88] The gondola had Captain Hoffman, Captain Fulgum, and Captain Kittinger as the pilot of the balloon.
+[  207.88 ->   216.88] The purpose was to train these individuals in the balloon handling and touch and goes and so forth and so on.
+[  216.88 ->   223.88] My mission was, of course, to cover them medically for any incidents that might occur during this mission.
+[  223.88 ->   230.32] So I launched, they launched, and I launched my ambulance, followed them over the mountains at night and
+[  231.32 ->   236.20] the following morning I took up in the helicopter, H-21 helicopter, and
+[  237.48 ->   244.20] it was during this time that I don't recall, right at daybreak, I must, somewhere around there. But I peered out the
+[  244.76 ->   247.24] window of the helicopter and saw a dust devil catch the
+[  248.32 ->   252.96] gondola as they were doing, catch and go, and dump all three occupants from the gondola.
+[  253.88 ->   260.88] I asked the pilot to land immediately, and I responded to their needs immediately,
+[  260.88 ->   267.88] and noted that Captain Kincher was bleeding, not profusely, but primarily from cuts and bruises,
+[  267.88 ->   273.88] and from whatever kind of weed that he might have tangled with.
+[  273.88 ->   277.88] Captain Fulgham, the leading edge of the gondola, had caught his helmet.
+[  277.88 ->   280.88] I knew that he was in pretty dire straits.
+[  280.88 ->   287.88] Hoffman looked reasonably well, so proceeded to put them in the helicopter and respond
+[  287.88 ->   289.88] to Walker Air Force Base.
+[  289.88 ->   295.48] It was this time when the helicopter landed that ostensibly this man had prize cattle,
+[  295.48 ->   297.48] the rancher, and that's on this...
+[  297.48 ->   298.48] It's always prize cattle.
+[  298.48 ->   299.48] Yeah, right.
+[  299.48 ->   306.08] I came running at the helicopter and me shaking his fish and shouting, my cattle had broken
+[  306.08 ->   309.88] the fence to go round them up, and I insisted that or told him I wasn't a cowboy, that
+[  309.88 ->   313.88] was a medic and I had some injured people and he was not concerned about us, he was concerned about
+[  313.88 ->   320.52] his cattle. I remember vaguely the cattle breaking offense and hopefully they would not come towards
+[  320.52 ->   328.52] us and they didn't but then we went into Walker Air Force Base and took my patients in there
+[  329.08 ->   337.08] as it were and my first thing was to call a flight surgeon of course and I called the
+[  337.08 ->   342.68] duty flight surgeon at home. I told him I had three people that were injured in a gondola accident
+[  343.56 ->   348.28] and I don't recall the flight surgeon's name because it wasn't that important at the time.
+[  349.56 ->   356.44] And he said, go home and sleep it off. I guess he thought I'd been drinking all night. So I called
+[  356.44 ->   362.60] the second flight surgeon and I got the same, not necessarily, but the same initial response,
+[  362.60 ->   368.00] hey I'm having fun sleeping go sleep it off essentially words not exactly to
+[  368.00 ->   371.80] that but the same thing I finally called the house hospital commander and told
+[  371.80 ->   375.20] him and he said I'll be right there sergeant Lutz and that's when he
+[  375.20 ->   381.40] responded to the urgency of the matter it was then that they were taken into
+[  381.40 ->   386.68] into of course they were taken into the emergency room but we had some minor
+[  386.68 ->   392.08] problem with with you know security of the thing I was not involved in that
+[  392.08 ->   398.40] However, my concern was these three individuals. I was staying with them, whatever happened.
+[  398.40 ->   403.04] I remember that and being with them until they got into the
+[  405.12 ->   409.36] emergency room for complete checkout when the hospital commander finally got there.
+[  411.36 ->   420.16] Following that, I saw Captain Fulgham on several occasions, and I knew then that his head was
+[  420.16 ->   426.56] swelling, and we thought about that me being included in the conversation, me not being the
+[  426.56 ->   433.36] person that was going to do it, but aspirating the hematoma that had occurred around his
+[  434.16 ->   439.84] head, which had at this time grown to enormity, and of course his eyes had blackened, or the
+[  440.96 ->   446.24] orbits or the sockets around it turned black as a result of the blood collecting around it,
+[  446.24 ->   452.32] and the hematoma had got larger and talk of aspiration was done, but then we decided I think
+[  453.20 ->   460.32] somewhere in this conversation to put him in a aircraft that was safe to fly him in from there
+[  460.32 ->   468.88] to Holloman Air Force Base and perhaps take up that task at that point. And we got an aircraft
+[  468.88 ->   476.80] C-54 type. I did not go in the aircraft, Captain Kenninger, Captain Kaufman, dead. I responded
+[  476.80 ->   484.40] back to my, I called my boss, Major Joe Gainey, who was hospital commander at Holloman Air
+[  484.40 ->   490.24] Force Base, gave an overview of the details, told him everything was well in hand and asked
+[  490.24 ->   498.16] him to relay this message to Dr. Eason. And I told him as much as I could about the incident,
+[  498.88 ->   504.88] Somewhere along the line, I also mentioned that this was a classified mission.
+[  504.88 ->   509.88] I don't know what the classification, I still don't know what the classification is for that matter.
+[  509.88 ->   516.88] They told me it was classified to the extent that, I guess to keep onlookers and this type of thing away,
+[  516.88 ->   526.88] but there was no secrets involved in the thing or they wouldn't have flown over the mountains or into people's cow pastures.
+[  526.88 ->   532.32] about all I have on the thing. I remember there was, I had been asked if there was a
+[  532.32 ->   536.44] nurse there. I don't recall a nurse being there and a black sergeant. I don't recall
+[  536.44 ->   543.00] any black sergeant being there whatsoever. I remember some folks scurrying around after
+[  543.00 ->   548.64] they finally took, they took note of the fact, yes, that we did have some, what,
+[  548.64 ->   554.08] of an emergency here. And they were more in awe of what the circumstances were than
+[  554.08 ->   558.60] there seemed to be taking care of the matter. So I tried to pitch in and be an
+[  558.60 ->   563.40] assistant medic as well as, but since I was not, it was not on my turf, I sort of
+[  563.40 ->   571.18] laid back on those things. Okay. Alright, I'll just ask you a few specifics. You
+[  571.18 ->   575.84] kind of remembered the way the other guys did. What I'll just ask you about is
+[  575.84 ->   581.40] when you saw the accident, do you remember if there were other Air Force
+[  581.40 ->   585.16] people on the ground that were in the area other than the three pilots in the
+[  585.16 ->   593.28] balloon? I have to be very frank with you. I don't, I simply don't,
+[  593.96 ->   600.64] undoubtedly they were, but it was, it was not to my, that's probably was not a point
+[  600.64 ->   606.88] of my interest. My interest was getting into, you know, into the helicopter and
+[  606.88 ->   609.44] and then covering them. No, I simply don't.
+[  609.44 ->   614.56] Okay. Now, you said that you were in a helicopter and you followed them during the daylight,
+[  614.56 ->   615.92] but then you mentioned an ambulance?
+[  615.92 ->   617.20] No, no, I took the ambulance.
+[  620.00 ->   622.08] Yeah, I wasn't in a helicopter all the time.
+[  622.08 ->   624.48] Oh, okay. At nighttime, you were in an ambulance?
+[  624.48 ->   625.92] Yes, over the mountains.
+[  626.80 ->   629.92] Yeah, I followed their red lights on the gondola.
+[  629.92 ->   630.96] Okay.
+[  631.68 ->   632.48] They're running lights.
+[  632.48 ->   637.48] Okay. So you were an ambulance driver?
+[  637.48 ->   641.48] I drove the ambulance. I started off in an ambulance, right, and drove it over the mountains.
+[  641.48 ->   645.48] So were you, like, were you, did you see them take off?
+[  645.48 ->   646.48] Oh, yeah.
+[  646.48 ->   647.48] From Holland?
+[  647.48 ->   648.48] Oh, yeah. I saw the whole thing.
+[  648.48 ->   649.48] And then you went?
+[  649.48 ->   650.48] Then I followed them.
+[  650.48 ->   653.48] Okay, then you just watched your lights.
+[  653.48 ->   654.48] Right.
+[  654.48 ->   655.48] Okay.
+[  655.48 ->   656.48] Okay.
+[  656.48 ->   659.48] And then at daybreak or thereabouts you transferred from the ambulance?
+[  659.48 ->   661.48] Right, that's right.
+[  661.48 ->   676.92] And when they were dumped out, you looked them over, saw the chatted injury, got them
+[  676.92 ->   677.92] on the helicopter.
+[  677.92 ->   679.64] I had a cursor examination right away, right.
+[  679.64 ->   682.24] I could see that Fulghum's head was starting to swell right away.
+[  682.24 ->   684.72] It was a sudden onset type thing.
+[  684.72 ->   690.44] The blow was so traumatic that the injury response was swelling and they had it almost
+[  690.44 ->   691.44] immediately.
+[  691.44 ->   699.68] that. I did not remember, I may have but don't remember removing his helmet or
+[  699.68 ->   703.20] his helmet got knocked off. I don't remember that. I know it's important
+[  703.20 ->   707.84] probably to the investigation but I don't remember. It may have been one of
+[  707.84 ->   713.24] the things I did as a result of it. If it was still on, I would have removed it
+[  713.24 ->   718.30] because of the swelling to prevent further injury, right? That would be my
+[  718.30 ->   723.24] first reaction so from the time the gondola hit the ground at the time you
+[  723.24 ->   730.64] got there how long was that minutes okay minutes do you know about about where
+[  730.64 ->   738.00] this happened about and I know it happened in a rancher's cow pasture in
+[  738.00 ->   747.40] relation it wasn't that long no five ten minutes flight perhaps at the most
+[  748.30 ->   755.82] Again, the excitement of the time and the shock of the thing happening probably preoccupied
+[  755.82 ->   760.70] my senses as well because my concern was them and that's all I focused on.
+[  760.70 ->   765.14] I wasn't thinking about time or when it started or when it happened or anything like that.
+[  765.14 ->   770.30] I know it was early in the morning, I do know that.
+[  770.30 ->   777.50] It had to be early in the morning to back up what I said about the doctors not wanting
+[  777.50 ->   783.12] to respond also and not come to the emergency room. And it couldn't have been that far away
+[  783.12 ->   787.80] either because it was still light when this incident happened and it was still light when
+[  787.80 ->   794.58] I got there and still early when I got there. That's the thing that I guess I'm trying
+[  794.58 ->   795.58] to verify.
+[  795.58 ->   801.50] Q Okay. So when you got to Walker, do you remember where the helicopter landed?
+[  801.50 ->   812.50] No, because it wasn't that far from the hospital area. I know that. I don't remember where the hospital area was.
+[  812.50 ->   815.50] Do you remember any security people meeting the helicopter?
+[  815.50 ->   821.50] No. No, I don't.
+[  821.50 ->   826.50] You know, this all could well have happened, but my concern was these three individuals.
+[  826.50 ->   832.46] And I was at any whatever I knew what I had to do, and I knew what I was going to do,
+[  832.46 ->   834.54] and that was what I was primarily concerned with.
+[  834.54 ->   840.70] And I don't remember meeting any or having any conversation with any or anybody telling
+[  840.70 ->   846.10] me we couldn't do this or couldn't do that, no, I don't.
+[  846.10 ->   848.10] Okay.
+[  848.10 ->   852.22] When you got to the hospital, you told me that you don't remember any involvement with
+[  852.22 ->   853.22] a nurse?
+[  853.22 ->   854.22] You remember any nurse?
+[  854.22 ->   855.22] No, I don't.
+[  855.22 ->   856.94] I got almost immediately on the phone.
+[  856.94 ->   860.72] I sat him down in a hallway, as I recall.
+[  860.72 ->   863.42] There was sort of a bench-type thing.
+[  863.42 ->   866.10] Joe Kidder might have sat on the left or right,
+[  866.10 ->   868.66] and Fulgham probably was in the middle,
+[  868.66 ->   870.78] and Coughlin was probably on his side,
+[  870.78 ->   872.78] more or less to peer after him.
+[  872.78 ->   874.02] And I went immediately for the phone
+[  874.02 ->   876.66] to get a flight surgeon down there.
+[  876.66 ->   877.50] And I left.
+[  877.50 ->   881.62] Joe was in enough sensibility
+[  881.62 ->   882.94] that he could take care of the others,
+[  882.94 ->   887.26] anything happened during my absence to get on the phone and that's when I got
+[  887.26 ->   891.22] on the phone and told him I needed a flight service. So for all intents and purposes I
+[  891.22 ->   895.86] was away from them probably for five to six minutes trying to get somebody down
+[  895.86 ->   902.18] there to peer at them and examine. Were there people in the hospital? There were. I saw
+[  902.18 ->   908.14] people around me but no one seemed to be the lead individual to take on like I
+[  908.14 ->   910.80] shouldn't have been on the phone for instance somebody else should have been
+[  910.80 ->   915.12] on the phone, but no one seemed to take an injury. And I'm not demeaning him, don't get me wrong,
+[  915.12 ->   922.00] it just seems like they were all quite confused that was going on. And I didn't have time to
+[  922.00 ->   926.40] explain to him, except that I may have mentioned that, yeah, we got three people here injured,
+[  926.40 ->   931.84] I need a flight surgeon, but since no one reacted, I reacted, as I've been, you know, trying to do.
+[  932.64 ->   937.76] So, as you said before, you said the doctors said sleep it off. Yeah. Two of them. And that
+[  937.76 ->   944.24] That was because, was this odd to them for you to say there were three Air Force pilots
+[  944.24 ->   945.84] that were flying on balloon that were injured?
+[  945.84 ->   948.84] Yes, it was completely unknown to them.
+[  948.84 ->   950.84] They had no idea.
+[  950.84 ->   951.84] Right.
+[  951.84 ->   953.84] Who the hell is on a balloon?
+[  953.84 ->   956.16] They were involved in any of the experiments over time.
+[  956.16 ->   957.16] No, no, no, no.
+[  957.16 ->   964.12] Of course, apparently no one was either forewarned or told that we were coming, you know.
+[  964.12 ->   967.12] Guess who's coming at breakfast?
+[  967.12 ->   972.96] Okay, so you didn't remember a nurse, and you also said that you did not remember a black
+[  972.96 ->   973.96] NCO?
+[  973.96 ->   975.86] No, I do not, under any circumstances.
+[  975.86 ->   984.84] The story that's been told is that a black NCO was accompanying an angry, redheaded
+[  984.84 ->   985.84] captain.
+[  985.84 ->   989.48] Is that, is any of that?
+[  989.48 ->   990.48] Nothing.
+[  990.48 ->   992.12] Jill's there with me, number one.
+[  992.12 ->   993.12] He was not angry.
+[  993.12 ->   995.56] He was, if anything, probably the
+[  995.56 ->   997.36] common influence to all of us.
+[  997.36 ->   999.06] I mean, if you're talking about
+[  999.06 ->  1000.06] Joe Kettinger.
+[ 1000.06 ->  1001.22] Will he be the one you think
+[ 1001.22 ->  1002.22] would be the red-headed?
+[ 1002.22 ->  1003.22] Oh, yeah.
+[ 1003.22 ->  1004.22] Well, he's got a shock red hair,
+[ 1004.22 ->  1005.22] absolutely.
+[ 1005.22 ->  1006.22] Oh, he has a bright red hair.
+[ 1006.22 ->  1007.22] Oh, yeah.
+[ 1007.22 ->  1008.22] He's a little gray in it now,
+[ 1008.22 ->  1009.22] but for all the things he's
+[ 1009.22 ->  1010.22] been through, he deserves it.
+[ 1010.22 ->  1011.22] Yes.
+[ 1011.22 ->  1012.22] I'll say.
+[ 1012.22 ->  1013.22] So you don't remember any
+[ 1013.22 ->  1015.22] black NCO companies with a
+[ 1015.22 ->  1016.22] clipboard walking around?
+[ 1016.22 ->  1017.22] No.
+[ 1017.22 ->  1018.22] No, I do not.
+[ 1018.22 ->  1019.22] Do you...
+[ 1019.22 ->  1020.22] No, because I would have
+[ 1020.22 ->  1021.62] challenged that.
+[ 1021.62 ->  1022.88] Why would he even be doing
+[ 1022.88 ->  1027.88] that one I couldn't even get people to assist. So who, so in your group did you
+[ 1027.88 ->  1032.64] remember that you were working when there was the three pilots? Right. Me. Cauchum,
+[ 1032.64 ->  1038.58] Coljum, and Cauchum. Yes. You? Yes. Do you remember the helicopter pilot? Was he at all
+[ 1038.58 ->  1042.56] involved that you stayed with the airplane? I can't tell you. Okay. I can't
+[ 1042.56 ->  1047.40] tell you. But in your little group that went to the hospital no other guy came
+[ 1047.40 ->  1052.12] with you to assist you or to assist? Not that I remember. Okay. Not that I
+[ 1052.12 ->  1062.04] I remember. No, I wish I could say yes, but I just don't remember. Because I followed
+[ 1062.04 ->  1067.00] them right through to the scenario I gave you, the bench, as I recall, they were all
+[ 1067.00 ->  1071.64] through on a bench. And Joe was on one end or the other, and I can't remember. I'm
+[ 1071.64 ->  1075.04] going to call it the left end of the bench, and the coffin was on his and the logon was
+[ 1075.04 ->  1080.28] in the middle. Now, that's the way I perceived it and told him I had to go get a flight
+[ 1080.28 ->  1082.92] certain. I remember telling Captain Kittenger I had to get a flight
+[ 1082.92 ->  1090.92] certain. Go ahead, you know. Do you remember Colonel Kittenger, Captain
+[ 1090.92 ->  1094.44] Kittenger at that time getting involved in any altercations while he was there?
+[ 1094.44 ->  1099.52] Absolutely none. Do you remember a male civilian that he would have, that he had
+[ 1099.52 ->  1106.64] a discussion with? No, I didn't see any male civilians. If it was a civilian,
+[ 1106.64 ->  1111.64] It may have given the appearance of a civilian if it was anybody dressed in whites that may
+[ 1111.64 ->  1118.20] have worked in and around the, you know, the emergency room or the office there.
+[ 1118.20 ->  1122.20] Did you see anyone there that, I don't know how you would tell, but did you see anyone
+[ 1122.20 ->  1127.32] there or any equipment that you'd identify as being from a mortuary or a mortician?
+[ 1127.32 ->  1132.32] No, thank God. That would have been rather awesome.
+[ 1132.32 ->  1133.32] Okay.
+[ 1133.32 ->  1136.32] All bodies away before we even save them.
+[ 1136.32 ->  1145.32] Did you, when you were in a hospital that day, did you see any human remains that were being transported in a body bag?
+[ 1145.32 ->  1146.32] No.
+[ 1146.32 ->  1148.32] Okay.
+[ 1148.32 ->  1160.32] Were you in a particular hurry when you were there, or not in a hurry?
+[ 1160.32 ->  1168.32] A hurry? No, I wouldn't classify it as a hurry. I was in a position of concern. I wasn't in a hurry to...
+[ 1168.32 ->  1175.32] My concern was, of course, that these people got attended to, and that may have given the appearance of being in a hurry.
+[ 1175.32 ->  1180.60] in a hurry, but any emergency situation is, it always gives you appearance of hurriedness.
+[ 1181.40 ->  1186.76] Okay, did you participate in the treatment of Fultrum? I went in the treatment room. I don't
+[ 1186.76 ->  1192.60] think I participated in the treatment. I remember Joe being sewed up cosmetically with 6.0 silk.
+[ 1193.48 ->  1200.12] I remember that with his, he probably got into the bramble bush out there or whatever they call it.
+[ 1200.12 ->  1203.96] But I remember vaguely him being sewed up
+[ 1203.96 ->  1205.40] in a couple of places.
+[ 1205.40 ->  1207.60] I remember his eyes also.
+[ 1207.60 ->  1209.88] He was concerned because he had a flight physical
+[ 1209.88 ->  1211.28] a couple of days later coming up.
+[ 1211.28 ->  1213.88] And he had no, as I wrote in some of the articles
+[ 1213.88 ->  1215.64] I've written about the incident,
+[ 1216.60 ->  1218.32] I told him he didn't have any concern.
+[ 1218.32 ->  1220.04] This is all after the fact now,
+[ 1220.04 ->  1222.00] but he didn't have any,
+[ 1222.00 ->  1224.24] he was worried about not passing the eye part of the thing
+[ 1224.24 ->  1225.68] because his eyes were closing on him
+[ 1225.68 ->  1228.24] after the trauma that he sustained.
+[ 1228.24 ->  1238.72] But a lot of it was precipitated too by the suturing that was done, but no, he was not.
+[ 1238.72 ->  1244.72] I may have participated in taking care of some of their garments or something like this,
+[ 1244.72 ->  1250.28] but again, when you're in other people's turf, you don't know their routine, you don't know
+[ 1250.28 ->  1254.52] what their medical suture trays are or anything, you just don't go in and contaminate the
+[ 1254.52 ->  1255.52] emergency room.
+[ 1255.52 ->  1259.36] Do you remember how many doctors treated Captain Colton?
+[ 1259.36 ->  1263.76] I'm going to say one, but I can't swear to that.
+[ 1263.76 ->  1273.60] I think when the bell finally told and people realized that there was an aircraft incident,
+[ 1273.60 ->  1277.88] non-durable aerostat incident, the people finally got out of bed and responded after
+[ 1277.88 ->  1283.64] Colonel Hospital Command came down there and started shaking the trees.
+[ 1283.64 ->  1289.92] I don't remember them coming in there half dressed or anything like that, but I feel
+[ 1289.92 ->  1295.76] confident they did respond, yes, but at this point I probably was out in the waiting room
+[ 1295.76 ->  1302.56] and taking, or calling my doctor in Hollywood too, I could have been on the phone you see,
+[ 1302.56 ->  1305.36] because I gave him a phone report as much as I could.
+[ 1305.36 ->  1307.20] Where was this phone you were using?
+[ 1307.20 ->  1311.88] I don't know, it was in one of the offices located next to the, or near the, or could
+[ 1311.88 ->  1315.88] Not in the emergency room, but located very close to it.
+[ 1315.88 ->  1320.88] The doctor that treated Colby Kidger, was he a regular staff doctor there?
+[ 1320.88 ->  1323.88] Do you think that he worked there?
+[ 1323.88 ->  1326.88] It's hard for me to say.
+[ 1326.88 ->  1329.88] Undoubtedly, he signed a walker, if that's what you mean.
+[ 1329.88 ->  1330.88] Yes.
+[ 1330.88 ->  1333.88] Nobody that we brought with us now.
+[ 1333.88 ->  1334.88] All right.
+[ 1334.88 ->  1337.88] And do you remember how you left?
+[ 1337.88 ->  1343.88] No, I may have gone back on that aircraft, but I don't remember.
+[ 1343.88 ->  1346.88] Did you leave by helicopter?
+[ 1346.88 ->  1350.88] I could have done that too. I just simply don't remember.
+[ 1350.88 ->  1357.88] I wish I could be more specific about it, but I could have gone back on the C-50, but I don't think I did,
+[ 1357.88 ->  1365.88] because I remember going down to the flight line with Fulgham and Kaufman and saying goodbye or more or less waving off.
+[ 1365.88 ->  1372.88] and I probably went back on the helicopter. I just don't remember.
+[ 1372.88 ->  1376.88] So you think that they left on a fixed-wing airplane?
+[ 1376.88 ->  1383.88] Yeah, this is one of the requirements I asked for was an aircraft that could be pressurized because of his head injury.
+[ 1383.88 ->  1388.88] I specifically remember asking for a pressurized aircraft. We were going to fly him anywhere.
+[ 1388.88 ->  1393.92] And then I think, well, not in a helicopter, it went to altitude, because any amount of
+[ 1393.92 ->  1397.92] pressure after the sustained injury would cause further injury, so.
+[ 1397.92 ->  1406.32] Could just be looking at his official medical record from his file. He was, after he got
+[ 1406.32 ->  1412.88] initial emergency care at Walker, he then, when they got back to Holland, he was admitted
+[ 1412.88 ->  1420.50] it to the hospital by Dr. Eason. And then, about four days later, he was released to
+[ 1420.50 ->  1426.12] go, he was TDY to Hollomans. He was released back to Wright-Patterson. I guess what I'm
+[ 1426.12 ->  1434.88] asking is, was he, because Colonel Kintger and Kauffman and Coljum, they remember getting
+[ 1434.88 ->  1446.88] a transport-type airplane to go back to Wright-Patterson, so do you think you could be infusing his transport back to Wright-Patterson?
+[ 1446.88 ->  1448.88] Absolutely, absolutely.
+[ 1448.88 ->  1455.88] But do you remember this plane, for lack of a better word, was it a special flight?
+[ 1455.88 ->  1467.88] It was, yeah. Yeah, it was, it was absolutely, it was definitely for that purpose, as I recall.
+[ 1472.88 ->  1479.88] Okay. I guess that takes care of 1959. Now I'd just like to ask a question. You said that you had written about this.
+[ 1479.88 ->  1480.88] Yes, I have.
+[ 1480.88 ->  1487.36] was this you showed me something you had written in an air commander newsletter I
+[ 1487.36 ->  1500.80] first wrote this article in September of 19 1993 and I wrote a sequel to this in
+[ 1500.80 ->  1505.90] the March issue of 1994 you know that this was it was involved in this
+[ 1505.90 ->  1511.74] Roswell incident? Absolutely not. What would make you, what made you decide to write about it?
+[ 1511.74 ->  1519.02] I write stories, and I tried to bring interest to the membership about some of my exploits over the
+[ 1519.02 ->  1526.06] years, and this happened to occur to me. Having seen Captain Kendra on many occasions, having
+[ 1526.06 ->  1533.98] served with him since this 1959 incident, and him being the individual, I guess, and his exploits,
+[ 1533.98 ->  1541.90] ongoing exploits is crossing the Atlantic in a balloon. I thought I'd be keen to our readers
+[ 1541.90 ->  1547.82] to write this story. So this incident stuck out in your head. It was a high point in my life.
+[ 1549.74 ->  1555.74] So there was no serious injury, so looking back was kind of hilarious. Well,
+[ 1555.74 ->  1563.10] since everybody's alive and well, absolutely. I wish all the other stories had the same ending.
+[ 1563.98 ->  1571.18] Well, I'll tell you, I think that's all I have, unless you have anything else to say.
+[ 1571.18 ->  1589.18] I wish I could be more specific as I told you, Lieutenant McAndrew, but that's all I remember and if anything occurs or jogs my memory again or since, I'll certainly be glad to get in touch with you and just pass it on. That's all I have.

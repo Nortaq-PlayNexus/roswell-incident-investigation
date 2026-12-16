@@ -1,0 +1,445 @@
+# item: item 10 side s1 | NAID 566843 | localId 341-ROSWELLa
+# interviewer: Col. Richard L. Weaver, USAF ret.
+# interviewee: unidentified — Aeromed Lab physiological training officer, three tours; resolve from reel label or report interview list
+# date: undated, c. 1994-95
+# place: unknown
+# transcribed: faster-whisper small.en; machine output, verify names
+# source: 341-roswell-10-s1.mp3  peak: 1.184
+[    0.00 ->    13.28] Okay, the purpose I came here to interview you for was we responded to a GAO inquiry regarding
+[   13.28 ->    17.04] events come to known as the Roswell incident.
+[   17.04 ->    22.22] And we researched for about the last year, we wrote a quite lengthy report last summer
+[   22.22 ->    26.40] which I provided you a copy.
+[   26.40 ->    32.38] subsequent research has determined that that there was more to the story and we
+[   32.38 ->    37.08] came upon some of the work that you had done previously when you were in the Air
+[   37.08 ->    44.32] Force. So I'd just like to start it out with what year did you join the Air Force?
+[   44.32 ->    52.84] When I when I entered the Air Force I entered the U.S. Army Air Corps from from
+[   52.84 ->    60.20] the Army of the United States Infantry in 1943, it must have been about August of
+[   60.20 ->    72.48] 43, and received my commission as a pilot in December of 1944. And then left the
+[   72.48 ->    83.12] service in January of 46, I believe it was, returned to school at the University of
+[   83.12 ->    90.72] Minnesota, where I flew in the reserve then for four years and re-entered in the U.S. Air Corps,
+[   90.72 ->   102.24] Air Force, United States Air Force, in February of 1950 and remained in the Air Force until
+[  102.24 ->   109.30] I think it was October of 1968, when I retired.
+[  109.30 ->   113.64] Okay, so your main job, when you were pilot?
+[  113.64 ->   119.60] I was commissioned as a pilot, and I remained on flying status until I think it was 61
+[  119.60 ->   131.60] or 62, when many of the pilots who found themselves in primary occupations other than flying, or
+[  131.60 ->   137.24] according to the regulations excused for meeting the requirements of flying.
+[  137.24 ->   139.70] So what was your main occupation?
+[  139.70 ->   149.54] My main occupation after I re-entered, well, my main occupation during World War II, once
+[  149.54 ->   153.36] commissioned, was in B-17s.
+[  153.36 ->   156.64] I was a co-pilot on B-17.
+[  156.64 ->   163.48] When the war ended in Europe, we were transferred to a B-24 outfit in the training command, and
+[  163.48 ->   170.06] I was a copilot in B-24s until I left in 1945 or 1946.
+[  170.06 ->   179.72] When I came back in 1950, I came back as a physiological training officer and had the
+[  179.72 ->   187.56] responsibility for educational programs and use of altitude equipment, oxygen masks, things
+[  187.56 ->   201.76] such as that, parachutes, seat ejection. I got involved in pressure suits and obtained
+[  201.76 ->   209.48] a master's degree in human physiology and then flew for a year during the Korean War
+[  209.48 ->   216.92] and returned to the Air Med Lab as a project officer on altitude suits where my main efforts
+[  216.92 ->   230.24] were in the development of the MC-3, MC-4 altitude suit, the sort that was used by the U-2 pilots.
+[  230.24 ->   242.24] And then returned to the university and obtained a doctorate in human physiology and biophysics.
+[  242.24 ->   250.60] And from that time on in the Air Force, my main function was as a research scientist,
+[  250.60 ->   255.20] applied scientist.
+[  255.20 ->   264.92] We studied a variety of stresses, but mainly temperature, extreme cold or extreme heat,
+[  264.92 ->   273.40] exposure to nuclear detonations, and the last two years in the service I was in charge of
+[  273.40 ->   284.32] a laboratory at Holloman that had the responsibility for studying impact, thermal stress again,
+[  284.32 ->   296.96] to space, vacuum of space. Disrupted circadian rhythms and things such as that, sleep deprivation,
+[  296.96 ->   303.46] isolation. So what year did you arrive at Wright-Patterson? My first assignment to
+[  303.46 ->   313.76] Wright-Patterson was in about May of 1950. After three months or four months at the
+[  313.76 ->   316.66] School of Aviation Medicine in Randolph, Texas,
+[  316.66 ->   318.32] Randolph Field, Texas.
+[  318.32 ->   319.82] So did you remain assigned there pretty much
+[  319.82 ->   323.24] until you took that assigned at Holloman?
+[  323.24 ->   329.04] I was there for my entire, if you will, practical Air Force
+[  329.04 ->   335.68] career, except when I was in university
+[  335.68 ->   341.24] or the one year of flying, and then at Holloman two years.
+[  341.24 ->   341.74] OK.
+[  343.76 ->   351.40] Okay, so that brings us to a project you became involved in where you were actually learning
+[  351.40 ->   352.40] to fly balloon.
+[  352.40 ->   353.40] Yes.
+[  353.40 ->   358.80] And could you just describe how, well, under what circumstances did you become involved
+[  358.80 ->   361.08] in balloon in the Air Force?
+[  361.08 ->   371.08] That must have been my third assignment at the Air Med Lab.
+[  371.08 ->   386.12] Joe Kittinger had begun his balloon projects and wanted some backup pilots.
+[  386.12 ->   395.64] And his requirement was, or the requirement to train for one of these positions was to
+[  395.64 ->   404.72] first be a pilot, a pilot on flank status, and to have made a parachute jump. There were
+[  404.72 ->   411.72] two of us in the laboratory who met that requirement. Dan Folsom, who had been an F-84 pilot and
+[  411.72 ->   419.36] a parachutist, and I had made a parachute jump with the parachute laboratory at Wright
+[  419.36 ->   429.28] field in 1950. So I had the parachute jump and I was also qualified as a pilot and on
+[  429.28 ->   440.04] flying status at the time. So we then, along with Joe Kittinger, did some TDY at Holloman
+[  440.04 ->   447.36] and were checked out as balloon pilots, which at that time I think we flew four nights
+[  447.36 ->   455.32] in a row and we flew at night because the winds were calm. And then we would make landings
+[  455.32 ->   464.20] and vertical ascents and vertical descents and so on in the balloon very early in the
+[  464.20 ->   468.64] morning before the winds came up and then by seven or eight or nine o'clock when the winds
+[  468.64 ->   478.18] had come up for the day we would stop flying and return to the base until that evening
+[  478.18 ->   486.40] when about dark and the winds were going down, we again took off in the balloon. I've forgotten
+[  486.40 ->   490.20] what the requirements were but there were a total number of hours required as I remember
+[  490.20 ->   498.52] and the total number of landings of some sort. And then we had to be observed by FAA
+[  501.40 ->   509.00] examiners and do a little written test. It seems that anybody who was a balloon pilot at that time
+[  509.00 ->   517.48] was also a balloon instructor. So Joe met those requirements and the FAA people came down and
+[  517.48 ->   526.12] watched us that last morning ascend and descend and we did a little written exam before we did that
+[  526.12 ->   530.92] and we were granted a balloon license. These, by the way, were not hot air balloons. They were
+[  532.68 ->   539.72] mylar, I believe, two mil mylar or something of the sort, balloons.
+[  539.72 ->   543.72] All right, we have the photograph.
+[  543.72 ->   547.72] Filled with helium, helium-filled balloons, yes.
+[  547.72 ->   551.72] And here's the gondola,
+[  551.72 ->   555.72] which was sort of like a big garbage can.
+[  555.72 ->   559.72] The balloons, if I remember correctly, were 50 feet
+[  559.72 ->   563.72] across, not quite that large, but
+[  563.72 ->   567.72] they were sizable balloons, and I think we
+[  567.72 ->   578.96] We weighed about 1,200 pounds on launch, and that put us with three occupants and parachutes
+[  578.96 ->   585.50] and ballast, a stabilized altitude of I think about 12,000 feet.
+[  585.50 ->   587.92] So they were sizable balloons.
+[  587.92 ->   589.96] All right.
+[  589.96 ->   596.40] We reviewed your personnel record, and we found a reference that you were involved in
+[  596.40 ->   605.24] non dirigible aerostat accident on the 21st of May 1959. That is probably the
+[  605.24 ->   615.64] third flight which... Who was on the balloon? There were all three of us were in the
+[  615.64 ->   624.20] balloon. That was Kevin Joe Kittinger, Kevin Dan Fulgum, and I, Captain
+[  624.20 ->   638.52] Kauffman. We launched a balloon from Holloman, from the base itself, dark. And the winds
+[  638.52 ->   647.72] were from the southwest and we drifted out across, up over the mountains. We had a, as
+[  647.72 ->   658.12] I remember an aircraft escort at C-131. We had radio contact with them, and we drifted
+[  658.12 ->   667.88] all night. And in the morning, as it became daylight, the C-131 left us, went back to
+[  667.88 ->   679.88] the base and the helicopter came out in anticipation of picking us up. We, we also had a truck
+[  679.88 ->   684.44] escort, if you will, who would at the end of the flight pick up the gondola and the
+[  684.44 ->   695.00] balloon package it all up and return it to the base. We landed the balloon northwest
+[  695.00 ->   702.64] of Roswell. I suppose some distance 25,000 miles. I don't know quite what, but we were
+[  702.64 ->   708.36] some distance from Roswell and talked to the crew of the truck who said they had been in
+[  708.36 ->   718.72] contact with the base, the base weather people who forecast a strong dry front coming through
+[  718.72 ->   724.04] or something of the sort, and they felt that we should shut down then. Well, the sky was
+[  724.04 ->   728.48] beautiful and it was dead calm and so we decided we would
+[  728.48 ->   736.00] have a few more minutes, perhaps, hours in.
+[  736.00 ->   741.44] And something that people always expressed surprise at.
+[  741.44 ->   745.28] We were making touch and go landings in the balloon, which is very simple.
+[  745.28 ->   751.08] In that balloon, you simply valve off a bit of helium and the balloon starts its descent
+[  751.08 ->   758.22] and when it settles to the ground you then dump a bit of ballast and the balloon rises
+[  758.22 ->   763.80] again and then you valve off again and the balloon touches the ground and you can touch
+[  763.80 ->   770.86] rather vigorously or you can touch very gently and you can establish an altitude a few inches
+[  770.86 ->   777.14] above the ground and drift across it and bump into little rice and so on.
+[  777.14 ->   784.70] And this is what we were doing and we had ascended again to perhaps 150 or 200 feet
+[  784.70 ->   790.76] and the wind came up very briskly and very suddenly.
+[  790.76 ->   800.24] And we found ourselves drifting into the northwest corner of Roswell, New Mexico very rapidly.
+[  800.24 ->   804.28] I think Joe said later when he checked the weather that the wind had risen to something
+[  804.28 ->   816.00] like 70 knots. We, I happened to be flying the balloon, if that term can be used, and
+[  816.00 ->   822.40] we decided rather quickly that we should try to set down, since the wind was getting stronger
+[  822.40 ->   826.48] and stronger, that we should try to set down on the northwest side of Roswell before we
+[  826.48 ->   830.16] got over the city rather than wing until we had drifted all the way across the city
+[  830.16 ->   840.44] to try to sit down. In so doing, we set up into a nice rather steep approach into a small
+[  840.44 ->   848.98] pasture in which there was a Palomino Pony grazing. And there was a small cottage next
+[  848.98 ->   856.32] to this little pasture. The pasture was probably an acre or two or three. And the balloon settled
+[  856.32 ->   867.96] very gently, I happened to be facing the direction we were moving to the southeast. And as instructed,
+[  867.96 ->   877.84] a finger on the safety switch, which allowed the second switch to be pushed, which cut
+[  877.84 ->   883.72] the balloon away with explosive bolts. Well, when we touched down, as instructed, and
+[  883.72 ->   890.04] was patting myself on the back, that's a mistake. We touched down in the northwest corner of
+[  890.04 ->   903.48] our little pasture very nicely. The balloon touched the ground, bumped, I hit the gondola,
+[  903.48 ->   909.68] hit the safety switch, then hit the explosive bolt switch and we rolled up in a ball. That
+[  909.68 ->   914.32] is the gondola turned completely upside down with the three of us under it, and it suddenly
+[  914.32 ->   925.32] became very dark. And this balloon was fitted with a cargo chute so that when you cut the
+[  925.32 ->   931.68] balloon away, there was still the cargo chute above, on the risers above the gondola, and
+[  931.68 ->   939.08] I could picture this strong wind inflating the parachute and dragging us across this
+[  939.08 ->   944.36] little pasture and I made some remark like let's get the hell out of here and I
+[  944.36 ->   951.48] heard Dan Fulgham say not yet very insistently and then he said now and
+[  951.48 ->   957.84] the three of us quite readily easily lifted the gondola about 1100 pounds off
+[  957.84 ->   967.96] of us and came out. A rather interesting sight. I find it very humorous looking
+[  967.96 ->   976.92] back at it. The truck apparently had driven through the fence into us to pick up the gondola.
+[  976.92 ->   983.84] We were not far from the little cottage, and the occupant of the cottage in his long winter
+[  983.84 ->   990.52] underwear was out on the porch screaming at us, you can't land that damn thing here. Although
+[  990.52 ->   995.68] we had just. Maybe he was talking about the chopper, which was also landing beside us
+[  995.68 ->  1004.20] at the time. We had a lieutenant get off of the chopper who I had not seen before, and
+[ 1004.20 ->  1011.04] he was busy placating the rancher that everything would be taken care of, and the horse was
+[ 1011.04 ->  1017.04] running through the fence and out down the street. All sort of keystone cops-like.
+[ 1017.04 ->  1021.60] Was it H-21, do you think? Pardon? H-21?
+[ 1021.60 ->  1030.72] Yes, it was a Vyosecki rotor at front and rear, very noisy.
+[ 1030.72 ->  1038.68] Dan Folsom came to me and made some remark about how did he look.
+[ 1038.68 ->  1045.12] And his face was rather, rather badly scraped.
+[ 1045.12 ->  1048.44] He was wearing an experimental helmet, hard hat,
+[ 1048.44 ->  1050.56] which had been crushed.
+[ 1050.56 ->  1058.32] it's different than the standard pilot's helmet. It just kind of covers the top
+[ 1058.32 ->  1063.32] mainly, yes, like bike helmets sort of. Right, yeah. And this thing was like a
+[ 1063.32 ->  1067.68] piece of paper you could shake it and it would flutter. He apparently had been hit
+[ 1067.68 ->  1071.84] in the forehead by the edge of the gondola and you can see the gondola is
+[ 1071.84 ->  1080.44] padded at the top and as the dice cup went over he must have turned around to
+[ 1080.44 ->  1088.16] along with Joe. And I was face down under, in the dirt. Joe must have been on top of
+[ 1088.16 ->  1093.88] me, and Dan on his back on top of Joe, and then the lip of the gondola must have struck
+[ 1093.88 ->  1100.68] him in the forehead. As I remember, one of his eyes and pupils were dilated, and he
+[ 1100.68 ->  1105.44] asked me if he looked all right. And I said, oh Dan, you look fine. You've got a bit of
+[ 1105.44 ->  1113.12] an abrasion there and again rather humorously he he said I think I fractured
+[ 1113.12 ->  1117.12] my skull see that they take good care of me and he laid down on his back and
+[ 1117.12 ->  1126.30] crossed his hands on his chest and closed his eyes. While this was going on
+[ 1126.30 ->  1133.92] the lieutenant was placating the rancher the horse had disappeared the balloon
+[ 1133.92 ->  1141.02] had gone off Skyward deflating itself. The truck crew was doing their job
+[ 1141.02 ->  1144.84] magnificently loading up the gondola into the truck and getting out of there and
+[ 1144.84 ->  1151.74] trying to put the fence up again. And we loaded up into the, I talked to one of
+[ 1151.74 ->  1158.70] the crew members of the chopper and I don't know, I suppose a crew chief. I'm
+[ 1158.70 ->  1164.82] I'm not familiar with choppers, it wasn't that, and said, one of us seems rather badly
+[ 1164.82 ->  1168.26] hurt. Do you have a stretcher? Yes, they had a stretcher, and we put Dan on the stretcher
+[ 1168.26 ->  1176.54] and loaded him at the chopper. And Joe was bleeding rather badly, but superficially from
+[ 1176.54 ->  1183.58] under, I think, his left eye. So Fulgen got the hitting head. You put him on a stretcher
+[ 1183.58 ->  1189.38] took him to the helicopter. And now, Cat and Joe Kindred was also injured.
+[ 1189.38 ->  1196.04] Yes. He had what turned out to be a fairly superficial laceration under, I think it was
+[ 1196.04 ->  1203.36] the left eye, but that's a highly vascular area and he bled profusely. And Joe was very
+[ 1203.36 ->  1208.96] disturbed about this, that we should wreck the balloon and get in all sorts of bad public
+[ 1208.96 ->  1213.70] relations problems here and so on. But the thing at the time was we were
+[ 1213.70 ->  1219.28] concerned about Fulgium and the pilot asked what we should do about it. He said,
+[ 1219.28 ->  1224.22] well Roswell Air Base is right down here. And we decided, I don't remember the
+[ 1224.22 ->  1227.46] details, maybe I said let's go down there to hospital or something.
+[ 1227.46 ->  1231.40] So that'd be Walker Air Force Base. It used to be Roswell Army Air Base.
+[ 1231.40 ->  1237.46] That's right. And it was across town as I remember. And so the pilot called the
+[ 1237.46 ->  1241.00] tower. This must have been about seven o'clock in the morning. It was quite
+[ 1241.00 ->  1248.12] early and called the tower. And then we began to get into trouble about shooting
+[ 1248.12 ->  1253.50] touch-and-go landings in a balloon. That's very confused things. Okay. So now
+[ 1253.50 ->  1257.94] you're in route. We're in route from Northwest Roswell to Walker Airport. You're
+[ 1257.94 ->  1262.10] basically medevac-ing these two injured pilots. That's right. And you're medevaced since he
+[ 1262.10 ->  1266.06] had a head injury. Right. You're taking him to the nearest medical facility. The pilot
+[ 1266.06 ->  1273.62] But called the tower and said, and having come from an experimental base, it was nothing
+[ 1273.62 ->  1280.18] unusual to him to have a balloon accident or to evacuate somebody who might have been
+[ 1280.18 ->  1284.42] hurt a bit or called the tower and say we need an ambulance.
+[ 1284.42 ->  1290.26] He simply said, we've got an injured pilot on board, there's been a balloon accident
+[ 1290.26 ->  1297.22] and we would like the flight surgeon in an ambulance to meet us at the tower. And that
+[ 1297.22 ->  1305.14] was about the time that General Kurt LeMay was running SAC and SAC bases were being invaded
+[ 1305.14 ->  1312.66] by training groups and what have you. And the tower established the fact that, yes,
+[ 1312.66 ->  1317.06] we were an Air Force chopper and that we seemed to have somebody injured. And what had we
+[ 1317.06 ->  1320.26] been doing. We had been shooting touch-and-go landings in a balloon. So this
+[ 1320.26 ->  1323.90] is when Wamae used to do surprise inspections. That's right, surprise
+[ 1323.90 ->  1333.86] inspections. True. And security was very high. So we... And Roswell was a nuclear base.
+[ 1333.86 ->  1338.42] That's right. So we landed the chopper. We got clearance to land, land the chopper
+[ 1338.42 ->  1343.30] right in front of the tower and were met by an ambulance and several MPs with
+[ 1343.30 ->  1348.90] the machine guns. The flight surgeon did not bother to come down. He was busy with the
+[ 1348.90 ->  1361.06] prenatal clinic that morning. We loaded Dan into the ambulance and were accompanied by
+[ 1361.06 ->  1371.22] the MPs to the hospital. And the chopper shut down and waited for us. It was really pretty
+[ 1371.22 ->  1376.56] heady stuff for three captains who were used to getting in line for months to
+[ 1376.56 ->  1379.86] get something done on a big base like Wright Patterson and here we had a
+[ 1379.86 ->  1384.52] chopper assigned to us and everything was going our way. But we got to the
+[ 1384.52 ->  1387.80] hospital and here are all these women who are pregnant sitting in there and we
+[ 1387.80 ->  1391.96] come in with a, all three of us covered with dust from rolling around the
+[ 1391.96 ->  1399.48] desert under the gondola. And Joe got stitched up very quickly. Nothing
+[ 1399.48 ->  1403.84] happened to me. They got me on the phone to the base commander who wanted to know what
+[ 1403.84 ->  1411.08] the hell is a touch-and-go landing in a balloon. I explained it to him and he says, oh, so that
+[ 1411.08 ->  1415.72] sounds very reasonable. He said, I have to call the general. I've forgotten which general
+[ 1415.72 ->  1426.72] it was. But anyway, his commander and tell him what has happened here. And I stood around
+[ 1426.72 ->  1430.78] pulling my heels while they looked Dan over thoroughly and Joe paced up and
+[ 1430.78 ->  1436.48] down and decided he'd better call Colonel, the Colonel back at the base at Wright
+[ 1436.48 ->  1439.36] Patterson and explained to him what had happened. Where do you think he was doing
+[ 1439.36 ->  1445.80] his pacing in the hallway there? Yes and the pregnant ladies were watching us as
+[ 1445.80 ->  1455.36] I remember but yes he checked the weather and checked the winds and things
+[ 1455.36 ->  1463.16] like that. And then he called the Colonel back at the Aeromed Lab. Which Colonel? Colonel
+[ 1463.16 ->  1468.16] Stapp? John Paul Stapp? John Paul Stapp, yes indeed. And I could hear him on the phone
+[ 1468.16 ->  1474.16] explaining to Colonel Stapp in a rather loud voice what had happened. And he told
+[ 1474.16 ->  1478.44] him that Dan Folgem had been injured but he seemed to be not seriously injured
+[ 1478.44 ->  1488.72] and he had a minor cut and that Bill Kaufman wasn't hurt at all. And we got
+[ 1488.72 ->  1494.44] Dan patched up and they wrapped his head up in a big bandage and once again we
+[ 1494.44 ->  1502.60] left by ambulance. Oh the the base colonel called back and wanted to talk to me. And
+[ 1502.60 ->  1507.76] he said, Captain what did you tell me you were doing? I said we were shooting touch
+[ 1507.76 ->  1512.82] and go landings in a balloon. He said, I thought that's what you said. He said, I told the
+[ 1512.82 ->  1518.48] General that, and he said, what in the hell do you mean, touch and go landings in a balloon?
+[ 1518.48 ->  1526.58] He said, I've got to call him back and explain this again. So we then loaded up and flew
+[ 1526.58 ->  1533.04] back to Holloman. So the H-21 helicopter was still waiting. It was your chase helicopter
+[ 1533.04 ->  1537.68] turn into your medevac helicopter, Wade stood by, and then you got back on it.
+[ 1537.68 ->  1543.12] And yes, and then they transported us back across the mountains there to...
+[ 1543.12 ->  1545.68] And how long was that helicopter ride, would you say?
+[ 1545.68 ->  1548.80] Oh, it was...
+[ 1548.80 ->  1553.36] Oh, or at least, I don't remember. We got back there about noon.
+[ 1553.36 ->  1554.40] Okay.
+[ 1554.40 ->  1560.24] And Dan, of course, was put in the hospital.
+[ 1560.24 ->  1569.28] And that sort of ended, no that didn't end our experience. Dan stayed in the hospital and the
+[ 1571.60 ->  1579.60] next morning the FAA people came in and we launched a balloon again right near
+[ 1579.60 ->  1589.84] Holloman and I made my required vertical ascents and descents and did the written before and then
+[ 1589.84 ->  1593.52] did the vertical sense and descents and they said yes that's it and gave me a
+[ 1593.52 ->  1601.88] ticket that said I was a licensed balloon pilot. That's about the end of the
+[ 1601.88 ->  1609.44] story there. We, as I remember, it was a Sunday morning. The next morning was a
+[ 1609.44 ->  1615.48] Sunday morning and that's when we flew back to Wright-Patterson. Holloman
+[ 1615.48 ->  1621.96] provided this again with a, I think a 131, and flew us back to Wright-Patterson.
+[ 1621.96 ->  1626.64] Was it a regular flight or were you guys? No, they set us up. We were the only
+[ 1626.64 ->  1631.08] people on board. Dan was all bandaged up. You've got a picture of him here, I
+[ 1631.08 ->  1637.60] think. I imagine he'd also have to be due to the nature of that injury. Was there
+[ 1637.60 ->  1643.12] some discussion of making sure it was a pressurized airplane? No, no, we just off
+[ 1643.12 ->  1649.52] we went. We knew nothing about it, except that the airplane, the flight, was scheduled
+[ 1649.52 ->  1655.84] for such and such a time Sunday morning, and we'll take you back. And we got back and landed
+[ 1655.84 ->  1662.00] in front of the tower, taxied into the front of the tower at Patterson, and I think the
+[ 1662.00 ->  1667.88] only one to meet us was Dan's wife. And Dan, of course, was all bandaged up and couldn't
+[ 1667.88 ->  1679.88] wear a hat and you can see he has two black eyes. And that was essentially the end of the
+[ 1679.88 ->  1694.64] episode except that the program progressed from there on to Joe did some work with I think
+[ 1694.64 ->  1698.48] was Michigan State or University of Michigan, astronomical.
+[ 1698.48 ->  1700.52] MIT, for the stargazer?
+[ 1700.52 ->  1703.00] Stargazer, that's right.
+[ 1703.00 ->  1707.44] And I did some work for them on the temperatures
+[ 1707.44 ->  1711.40] that they would expect staying up that long and overnight
+[ 1711.40 ->  1713.88] and what have you.
+[ 1713.88 ->  1719.20] And that flight went off rather successfully.
+[ 1719.20 ->  1722.76] That was one I was quite interested in.
+[ 1722.76 ->  1725.64] So you worked on Stargator?
+[ 1725.64 ->  1729.88] In anticipating the sort of temperature exposure
+[ 1729.88 ->  1736.80] that they would experience, and then, of course,
+[ 1736.80 ->  1740.56] the program progressed.
+[ 1740.56 ->  1744.48] The initial idea was that one of us pilots,
+[ 1744.48 ->  1749.44] as it turned out, it would be me because Dan had been hurt
+[ 1749.44 ->  1757.04] and it was out of the program. One of the pilots, after Joe made this final jump,
+[ 1759.04 ->  1764.00] forgotten what it was called, Excelsior, something of that effect, after he made the final jump,
+[ 1764.00 ->  1767.60] I was supposed to fly the balloon back to the ground. Well, they decided,
+[ 1768.72 ->  1772.80] not necessarily with my urging, that since the balloon couldn't be used again, these
+[ 1772.80 ->  1777.52] Mylar balloons were used once, and they could not be used again, that they just cut the balloon
+[ 1777.52 ->  1782.76] loose and dropped the gondola. And so then I fitted Joe again with a pressure suit
+[ 1782.76 ->  1787.82] and with some, or I think somebody else fit in with a pressure suit. We helped
+[ 1787.82 ->  1794.96] him with the cold weather clothing and he ascended by himself and made the jumps
+[ 1794.96 ->  1804.24] one, two, three. The program terminated, I believe, with the final jump from 100,
+[ 1804.24 ->  1811.68] two hundred and two hundred and three thousand feet solo jump. It wasn't quite over because
+[ 1811.68 ->  1821.20] Joe received an award from General Schriever and I don't even remember what it was. But
+[ 1821.20 ->  1829.36] we had a nice banquet and so on and I flew Joe down to Andrews and listened to the dinner
+[ 1829.36 ->  1833.76] in the banquet and I had a pleasant evening with a gentleman named Murray who had flown
+[ 1833.76 ->  1842.56] the X-1 after the original flights had been made. He flew it many times to compressibility
+[ 1842.56 ->  1849.24] and it would spin out of control and he would recover and try again. Very interesting man.
+[ 1849.24 ->  1854.76] Spent the evening talking with him and a couple other people and then we flew back to Wright
+[ 1854.76 ->  1865.64] Patterson after the ceremonies that night. So that was the end of my association with
+[ 1865.64 ->  1866.64] Project Excelsior.
+[ 1866.64 ->  1877.58] Very interesting story indeed. What we've been able to discover, there's been a lot of people
+[ 1877.58 ->  1884.74] writing books, movies, television programs, magazines, things like this where they describe
+[ 1884.74 ->  1891.30] some some odd it's odd goings-on at the hospital oh I think there were odd goings-on all right all
+[ 1891.30 ->  1899.78] right I have some very specific odd but not unexplainable very specific things to ask you
+[ 1899.78 ->  1914.06] Certainly. Going back, let's see. When you, full jump, what, your experience with
+[ 1914.06 ->  1922.74] physiology and what, what, what type of injury, we reviewed his, his medical record and
+[ 1922.74 ->  1928.30] doctor at the time described what he had a behemothoma. Yes. To the forehead with,
+[ 1928.30 ->  1932.94] with an abrasion, I believe, swelling the forehead.
+[ 1932.94 ->  1940.30] My, and I'm not a clinician, but what appeared to me to have happened was that Dan must have
+[ 1940.30 ->  1953.94] been on his back, and as the gondola tipped over the lip of the gondola, this part, if
+[ 1953.94 ->  1961.02] you can picture this, turning and striking him like that, must have brushed across his
+[ 1961.02 ->  1972.48] forehead wiping the helmet off and making a massive bruise to his eyes and his forehead
+[ 1972.48 ->  1980.06] and as I remember him he appeared to have a hematoma, that is a bleeding, like a blood
+[ 1980.06 ->  1987.98] blister. Under the skin that began at about his eyebrows and worked all the way
+[ 1987.98 ->  1994.04] back to the crown of his head and over to each ear. His head was, it couldn't have
+[ 1994.04 ->  1999.98] been an ordinary hematoma because it wasn't all, you know, the deep purple of
+[ 1999.98 ->  2006.70] the blood blister, but rather disruption of the capillaries and swelling. And he
+[ 2006.70 ->  2014.50] had a swelling on his forehead after a week or so that was probably a half inch
+[ 2014.50 ->  2018.18] to an inch in thickness that covered his forehead and went back to his ears and up
+[ 2018.18 ->  2022.66] the top. He didn't wear a cap as I remember for weeks. So if you were to
+[ 2022.66 ->  2030.46] look at him would you would you take a second look? Oh indeed. Well you can
+[ 2030.46 ->  2035.10] see from this picture his eyes were swollen shut and he's got a beautiful
+[ 2035.10 ->  2044.46] of a shiner under each eye. The forehead was pushed forward and around the side, and he
+[ 2044.46 ->  2053.02] had relatively short hair so that this protrusion was not covered by his hair. It was right
+[ 2053.02 ->  2057.66] there. So he had a rather big head.
+[ 2057.66 ->  2067.24] Okay. All right. While you were there, you mentioned that you said that there were women
+[ 2067.24 ->  2073.30] in the hospital getting prenatal care. These were a lot of civilians that were there?
+[ 2073.30 ->  2079.06] Well, no, I think they were service wives. And as I remember, how they explained this
+[ 2079.06 ->  2084.94] to us was that for some reason or another, I think this was a Thursday morning and it
+[ 2084.94 ->  2090.38] may have been on Thursday and then we flew Saturday morning and then went back. That
+[ 2090.38 ->  2094.18] sounds about right. Or maybe it was Friday morning. But apparently the flight surgeon's
+[ 2094.18 ->  2102.38] office for this one particular morning a week became the prenatal clinic. And here were
+[ 2102.38 ->  2109.38] these women, some probably not very pregnant, you know, or in the first stages of pregnancy
+[ 2109.38 ->  2116.74] up to those who were coming pretty near full term. And they were in for their monthly or
+[ 2116.74 ->  2122.26] weekly or whatever examination of their pregnancy. And so they had their regular appointment this
+[ 2122.26 ->  2128.66] morning. And when, except for emergencies such as wayward, nobody bothered to flight search
+[ 2128.66 ->  2136.70] and he did his prenatal work. And then these three very dirty, dusty, one bleeding, one
+[ 2136.70 ->  2143.78] on a stretcher, individuals are brought right into this group and unloaded there. And then
+[ 2143.78 ->  2151.54] of course there was a certain amount of confusion at the time. The usual prenatal clinic was
+[ 2151.54 ->  2162.02] not interrupted by such going so on. I would call it a certain amount of confusion. The
+[ 2162.02 ->  2169.10] people, of course, handled it very well. So, whenever there's a crash on an Air
+[ 2169.10 ->  2173.74] Force base, and there's people being attended to, or a crash anywhere, where
+[ 2173.74 ->  2179.86] people being attended to in that environment, it becomes somewhat very
+[ 2179.86 ->  2186.50] busy. I would say so. Frantic might be a mild descriptor. While you were there,
+[ 2186.50 ->  2192.94] People move very quickly, and there are phone calls being made, and things, and journeys
+[ 2192.94 ->  2196.58] go pushing through with stretchers on them, things like that.
+[ 2196.58 ->  2201.14] So while you were there, you said that there were some military wives there.
+[ 2201.14 ->  2207.68] Did you run into any individuals wearing civilian clothes, male, any men wearing civilian clothes
+[ 2207.68 ->  2209.54] or had interaction that you can remember?
+[ 2209.54 ->  2213.70] I wouldn't remember that.
+[ 2213.70 ->  2217.14] I do not remember details.
+[ 2217.14 ->  2219.94] I was off on the phone, as I said a couple of times,
+[ 2219.94 ->  2224.26] and I was called back to take the phone.
+[ 2224.26 ->  2227.94] Evidently, the base commander called down
+[ 2227.94 ->  2229.40] to the flight sergeant's office to ask
+[ 2229.40 ->  2231.18] what the hell was going on.
+[ 2231.18 ->  2233.34] And could somebody explain it to him?
+[ 2233.34 ->  2237.46] And I think a buck sergeant or a staff sergeant
+[ 2237.46 ->  2243.46] came and asked me if I would talk to the base commander, and I talked to him, and then I went back, and...
+[ 2245.46 ->  2249.46] I remember the phone that Joe was at...
+[ 2251.46 ->  2257.46] I could hear him talking from the sort of small waiting room that...
+[ 2257.46 ->  2260.46] How many women there? I don't know, maybe a dozen.
+[ 2260.46 ->  2264.46] Maybe only six. It's many years ago, as you know.
+[ 2264.46 ->  2274.14] And then I was called back to the phone again to talk to the base commander.
+[ 2274.14 ->  2289.46] And I really couldn't say if I saw or met. I don't remember any mails, let's put it that way, except the medical people were there.
+[ 2289.46 ->  2296.94] you encountering nurses? I think there were a couple nurses involved, yes, and the
+[ 2296.94 ->  2303.10] person who came to me, as I remember, was a male staff sergeant or, you know, of
+[ 2303.10 ->  2307.74] about that rank. He may have been a tech. NCO.
+[ 2308.78 ->  2317.02] Perhaps the, you know, the NCO in charge of the clinic or something. Okay. Was there a lot
+[ 2317.02 ->  2325.30] doctors there? No, I don't think so. I think at most there were two. And I really don't
+[ 2325.30 ->  2331.30] remember having anything to do with them except that I remember one in a white coat, the usual
+[ 2331.30 ->  2339.70] white-coated physician came out and met the gurney with the stretcher on it back down
+[ 2339.70 ->  2344.74] the hallway. I kind of picture it as going down the hallway around the corner into something.
+[ 2348.34 ->  2352.58] I think Dan was still on the stretcher when we took him back to the ambulance. I don't believe
+[ 2352.58 ->  2359.94] he walked out. I don't remember that. But later when we when we left on Sunday morning he was up
+[ 2359.94 ->  2363.94] walking.
+[ 2363.94 ->  2364.94] All right.
+[ 2364.94 ->  2365.94] Kindred, he's...
+[ 2365.94 ->  2367.94] How would you describe him?
+[ 2367.94 ->  2368.94] What would...
+[ 2368.94 ->  2369.94] How would I...
+[ 2369.94 ->  2370.94] Physically.
+[ 2370.94 ->  2376.94] Physically Joe was red-headed.
+[ 2376.94 ->  2381.94] Perhaps red-headed Irishman, Mick.
+[ 2381.94 ->  2385.94] Rather stocky, as I remember him.
+[ 2385.94 ->  2394.90] kind of brusque, a man of several personalities, very enthusiastic about some things, very
+[ 2394.90 ->  2405.06] charming and slick at other times. Outgoing. It could be disturbed, too.
+[ 2405.06 ->  2411.50] Okay. When you were coordinating, getting back to Holloman and you were on the phone
+[ 2411.50 ->  2415.78] with the base commander and things of that. Colonel, or Captain Kidinger, also was involved
+[ 2415.78 ->  2416.78] in this process.
+[ 2416.78 ->  2421.46] He, I don't think he talked to the base commander at all. I think the only phone call he made
+[ 2421.46 ->  2422.86] was to Colonel Stapp.
+[ 2422.86 ->  2425.42] Okay. Who was the, or medical?
+[ 2425.42 ->  2428.06] He was the commander of the Air Med Lab at that time.
+[ 2428.06 ->  2429.06] Head right back.
+[ 2429.06 ->  2430.06] Head right back.
+[ 2430.06 ->  2435.22] Okay. Did you see Colonel Kidinger getting, getting any discussions with any civilian
+[ 2435.22 ->  2449.96] men. No, I don't remember that. The only clear recollection that I have of being closely
+[ 2449.96 ->  2457.62] associated with Joe physically at that time in the flight surgeon's office was that Joe
+[ 2457.62 ->  2468.82] perturbed, that we had had an accident. The program was somewhat controversial to begin with.
+[ 2468.82 ->  2480.18] And as I remember, funding was something of a problem. And as I think back on it,
+[ 2480.18 ->  2486.02] I would think that Joe was somewhat disturbed about misunderstandings that might occur and
+[ 2486.02 ->  2492.94] and the project being shut down, things of that sort. And he was somewhat agitated about
+[ 2492.94 ->  2497.14] this. I remember him calling, I do remember him calling the weather station too and coming
+[ 2497.14 ->  2501.50] out and saying to me that I think he said the wind was up to 70 knots in some of the
+[ 2501.50 ->  2507.02] areas or something, or maybe it wasn't that much, maybe it was 30 or 40. It was very
+[ 2507.02 ->  2516.78] strong at least. And he fussed a little about that and then he said, well, I've got to go
+[ 2516.78 ->  2522.30] call the colonel. I've got to go call Colonel Stappen and tell him what happened. And yeah,
+[ 2522.30 ->  2529.18] he was somewhat agitated as I think any, Joe was very enthusiastic about his program.
+[ 2529.18 ->  2536.54] He just had a crew member injured. And having somebody injured, that's right. And I think
+[ 2536.54 ->  2545.74] that he was understandably agitated at what had happened. Nobody likes to have an accident,
+[ 2545.74 ->  2553.98] certainly you don't like in your own project. Yes, I would say that Joe was somewhat agitated,
+[ 2553.98 ->  2562.70] but I don't remember any incident or any aspect of this other than those two
+[ 2562.70 ->  2570.38] things. I remember him coming to me and talking to me about the weather and he
+[ 2570.38 ->  2574.82] was checking the weather when right after we got in there and him saying well I
+[ 2574.82 ->  2580.10] got to go call Colonel Stapp and I could hear him talking to Colonel Stapp. Whether
+[ 2580.10 ->  2584.62] he was had a phone there or whether he was in an office around the corner. I
+[ 2584.62 ->  2589.26] don't remember. It's what someone has alleged that this this red-haired
+[ 2589.26 ->  2593.90] captain was going through the hallways and he was calling the civilian, he called, said he called the
+[ 2593.90 ->  2601.98] civilian a son of a bitch. I don't remember anything like like that and that's that's highly
+[ 2601.98 ->  2614.94] unlikely because I knew Joe that he would do anything like that. He might, I remember Joe, Joe
+[ 2614.94 ->  2622.54] wasn't, did not use obscenities frequently. Again, I, maybe another side of him that I didn't see,
+[ 2623.50 ->  2636.78] but I would think that he might, you know, he might express his feelings, not toward an individual,
+[ 2636.78 ->  2643.78] but toward the situation. This was a damn rotten situation.
+[ 2643.78 ->  2651.78] During this time did Colonel Kittenger, on working with you, did you have a black NCO?
+[ 2651.78 ->  2653.78] We, well, did we have...
+[ 2653.78 ->  2654.78] In this particular hospital, sir?
+[ 2654.78 ->  2657.78] I don't remember that. I don't remember...
+[ 2657.78 ->  2663.78] But did Colonel Kittenger have a black NCO assistant on that day?
+[ 2663.78 ->  2667.30] Someone who would have would have gone around with him and done things with him
+[ 2670.18 ->  2677.98] May have been a black NCO in that clinic, but he would not be there would it would be that day only you know there
+[ 2679.90 ->  2681.90] I don't remember
+[ 2684.18 ->  2686.18] That there was there was
+[ 2686.18 ->  2690.10] Somebody on the chopper like I say perhaps crew chief
+[ 2690.86 ->  2693.08] But I don't remember that he was black
+[ 2693.78 ->  2702.10] And then one of the medics there in the clinic, if there was such a person, but no, I have
+[ 2702.10 ->  2708.02] no remembrance of that sort of thing.
+[ 2708.02 ->  2713.46] Did you see during this, on this day, did you see any, was there any airplane crashes
+[ 2713.46 ->  2718.14] other than yours where someone would have been killed and put in a body bag?
+[ 2718.14 ->  2720.26] Not that we were aware of.
+[ 2720.26 ->  2721.26] Not that you saw?
+[ 2721.26 ->  2730.10] and we certainly didn't hear anything. You know, if there had been a major accident in the area,
+[ 2730.10 ->  2736.98] we spent two more days down there, and I'm sure we would have heard about it. It had been in the
+[ 2736.98 ->  2741.10] papers or something of the sort.
+[ 2741.10 ->  2751.60] It's a cool coffin. Since you were stationed there at Wright-Patterson, starting in about
+[ 2751.60 ->  2758.98] 1950 on a pretty regular basis until about 1967, I'm obligated to ask you, there's a
+[ 2758.98 ->  2768.62] lot of people who discuss these so-called space aliens being stored in a freezer or being
+[ 2768.62 ->  2776.10] experimented on by the Aeromedical people at Wright-Patterson. In your experience there
+[ 2776.10 ->  2780.70] and the years you were there, did you ever hear these stories or did you have any knowledge
+[ 2780.70 ->  2786.66] of any of these things?
+[ 2786.66 ->  2797.90] We, to my knowledge, my three tours in the Aeromed Lab, if there were any aliens or bodies
+[ 2797.90 ->  2805.26] stored there was a magnificently kept secret because I was never heard anything about it.
+[ 2807.02 ->  2814.22] I think everybody was aware that there was a UFO program going on there at the time,
+[ 2814.22 ->  2818.94] I think it was called Project Blue Book or something of the sort. And we were aware of it,
+[ 2818.94 ->  2823.10] I don't think anybody thought much of it except the people who were working directly with it.
