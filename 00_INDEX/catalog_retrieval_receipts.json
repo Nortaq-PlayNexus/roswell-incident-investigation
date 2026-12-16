@@ -1,0 +1,57 @@
+[
+  {
+    "collection_id": "17618564",
+    "label": "NARA Roswell Report Source Files",
+    "url": "https://catalog.archives.gov/proxy/v3/records/search?ancestorNaId=17618564&limit=200&page=1&abbreviated=false",
+    "retrieved_at": "2026-12-15T10:17:44.684352+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "content_length_header": "2936624",
+    "bytes": 2936624,
+    "sha256": "042f39b0ece7de9430f137a7350abff2c2c80e50764dce7d503eb0dbadbb316a",
+    "local_path": "00_INDEX/CATALOG/nara-17618564-descendants.json"
+  },
+  {
+    "collection_id": "566658",
+    "label": "NARA Moving Images Relating to The Roswell Reports",
+    "url": "https://catalog.archives.gov/proxy/v3/records/search?ancestorNaId=566658&limit=200&page=1&abbreviated=false",
+    "retrieved_at": "2026-12-15T10:17:45.677732+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "content_length_header": "158169",
+    "bytes": 158169,
+    "sha256": "3b129102c257e99126bc3d3aeae31c7cd83b886a70892d46417433560c54cc8b",
+    "local_path": "00_INDEX/CATALOG/nara-566658-descendants.json"
+  },
+  {
+    "collection_id": "566843",
+    "label": "NARA Sound Recordings Relating to The Roswell Reports",
+    "url": "https://catalog.archives.gov/proxy/v3/records/search?ancestorNaId=566843&limit=200&page=1&abbreviated=false",
+    "retrieved_at": "2026-12-15T10:17:46.491059+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "content_length_header": "73348",
+    "bytes": 73348,
+    "sha256": "98c43c203d9b454299a0f7540e666c7a256ecd5eb5aaaa6fda4c1cc92615bea1",
+    "local_path": "00_INDEX/CATALOG/nara-566843-descendants.json"
+  },
+  {
+    "collection_id": "596347939",
+    "label": "NARA Report: Air Force Research Regarding the Roswell Incident, July 1, 1994",
+    "url": "https://catalog.archives.gov/proxy/v3/records/search?naId=596347939&limit=1&page=1&abbreviated=false",
+    "retrieved_at": "2026-12-15T10:29:25.650657+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "content_length_header": "4163",
+    "bytes": 4163,
+    "sha256": "2476f6ba23d73fbdb8abd42568c2dddf90bbd1ca51873c9b8fc8822c96612a1a",
+    "local_path": "04_OFFICIAL_DOCUMENTS/NARA_NAID_596347939_457UAP00027_released.pdf",
+    "object_url": "https://catalog.archives.gov/medialz/electronic-records/rg-615/580103959/457UAP00027_released.pdf",
+    "object_id": "596347940",
+    "object_filename": "457UAP00027_released.pdf",
+    "object_expected_bytes": 24638065,
+    "object_content_type": "application/pdf",
+    "object_head_status": 200,
+    "local_bytes": 24638065
+  }
+]

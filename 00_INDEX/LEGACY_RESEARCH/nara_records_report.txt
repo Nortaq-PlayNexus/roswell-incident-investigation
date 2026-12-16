@@ -1,0 +1,672 @@
+### airgram.json: total=1 returned=1
+01 NAID=445887258 level=recordGroup RG=615 series= objects=0 title=Unidentified Anomalous Phenomena Records Collection
+   files= ... 
+   scope=This Record Group consists of records compiled pursuant to Section 1841 of the National Defense Authorization Act for Fiscal Year 2024. The 2023 Act establishes a special collection at NARA that should consist of “copies of all Government, Government-provided, or Government-funded records relating to unidentified anomalous phenomena, technologies of unknown origin, and non-human intelligence (or equivalent subjects by any other name with the specific and sole exclusion of temporarily nonattributed objects), which shall be transmitted to the National Archives in accordance with section 2107 of title 44, United States Code.”
+
+### bbmp.json: total=0 returned=0
+
+### gb.json: total=1 returned=1
+01 NAID=188537013 level=item RG=59 series=603720 objects=295 title=Volume 74- May 26-December 20, 1859
+   RG title=General Records of the Department of State
+   series title=Despatches from Diplomatic Officers
+   subjects=generalRecordsTypes=Textual Records
+   url_prefixes=https://catalog.archives.gov/medialz/dc-metro/rg-059/603720/M30/M30-070/
+   files=M30-070-0002.jpg|M30-070-0003.jpg|M30-070-0004.jpg ... M30-070-0294.jpg|M30-070-0295.jpg|M30-070.pdf
+
+### maprec.json: total=0 returned=0
+
+### myth.json: total=1 returned=1
+01 NAID=596347897 level=item RG=615 series=580103959 objects=1 title=Department of State AIRGRAM: Flying Saucers are a Myth, March 22, 1968
+   RG title=Unidentified Anomalous Phenomena Records Collection
+   series title=Records from the National Security Agency Relating to Unidentified Anomalous Phenomena
+   subjects=generalRecordsTypes=Textual Records
+   url_prefixes=https://catalog.archives.gov/medialz/electronic-records/rg-615/580103959/
+   files=457UAP00006_released.pdf ... 457UAP00006_released.pdf
+
+### q1.json: total=22 returned=20
+01 NAID=61945 level=item RG=341 series=61934 objects=1 title=CORPUS CHRISTIE, TEXAS
+   RG title=Records of Headquarters U.S. Air Force (Air Staff)
+   series title=Project Blue Book Motion Picture Films
+   subjects=subjects=Motion pictures|generalRecordsTypes=Moving Images|generalNotes=Film File Numbers [Itemno] were derived from the last three digits of the case number. Case numbers were assigned by Military Archives Division which maintains control over the textual records. [Example: 341PBB323 evolved from case no. 1003323.] Agency Film File numbers were code numbers assigned at Maxwell AFB from whence this accession came.[7-3745-plus a three digit number appears on most film from originating agency.] There is a cross-reference list in that order following this list. Agency film file numbers are also in last column of transfer list from NNM. Dates are dates of film or sighting.
+   url_prefixes=https://catalog.archives.gov/medialz/mopix/341/PBB/
+   files=341-pbb-535.mp4 ... 341-pbb-535.mp4
+02 NAID=61941 level=item RG=341 series=61934 objects=1 title=MONTEBELLO, CALIFORNIA
+   RG title=Records of Headquarters U.S. Air Force (Air Staff)
+   series title=Project Blue Book Motion Picture Films
+   subjects=subjects=Motion pictures|generalRecordsTypes=Moving Images|generalNotes=Film File Numbers [Itemno] were derived from the last three digits of the case number. Case numbers were assigned by Military Archives Division which maintains control over the textual records. [Example: 341PBB323 evolved from case no. 1003323.] Agency Film File numbers were code numbers assigned at Maxwell AFB from whence this accession came.[7-3745-plus a three digit number appears on most film from originating agency.] There is a cross-reference list in that order following this list. Agency film file numbers are also in last column of transfer list from NNM. Dates are dates of film or sighting. All 8mm stored in 16mm cans.
+   url_prefixes=https://catalog.archives.gov/medialz/mopix/341/PBB/
+   files=341-pbb-489.mp4 ... 341-pbb-489.mp4
+03 NAID=61943 level=item RG=341 series=61934 objects=1 title=DUNCANSVILLE, TEXAS
+   RG title=Records of Headquarters U.S. Air Force (Air Staff)
+   series title=Project Blue Book Motion Picture Films
+   subjects=subjects=Motion pictures|generalRecordsTypes=Moving Images|generalNotes=Film File Numbers [Itemno] were derived from the last three digits of the case number. Case numbers were assigned by Military Archives Division which maintains control over the textual records. [Example: 341PBB323 evolved from case no. 1003323.] Agency Film File numbers were code numbers assigned at Maxwell AFB from whence this accession came.[7-3745-plus a three digit number appears on most film from originating agency.] There is a cross-reference list in that order following this list. Agency film file numbers are also in last column of transfer list from NNM. Dates are dates of film or sighting. All 8mm stored in 16mm cans.
+   url_prefixes=https://catalog.archives.gov/medialz/mopix/341/PBB/
+   files=341-pbb-492.mp4 ... 341-pbb-492.mp4
+04 NAID=61940 level=item RG=341 series=61934 objects=1 title=LUKE AFB, ARIZONA
+   RG title=Records of Headquarters U.S. Air Force (Air Staff)
+   series title=Project Blue Book Motion Picture Films
+   subjects=subjects=Motion pictures|generalRecordsTypes=Moving Images|generalNotes=Film File Numbers [Itemno] were derived from the last three digits of the case number. Case numbers were assigned by Military Archives Division which maintains control over the textual records. [Example: 341PBB323 evolved from case no. 1003323.] Agency Film File numbers were code numbers assigned at Maxwell AFB from whence this accession came.[7-3745-plus a three digit number appears on most film from originating agency.] There is a cross-reference list in that order following this list. Agency film file numbers are also in last column of transfer list from NNM. Dates are dates of film or sighting.
+   url_prefixes=https://catalog.archives.gov/medialz/mopix/341/PBB/
+   files=341-pbb-382.mp4 ... 341-pbb-382.mp4
+05 NAID=61944 level=item RG=341 series=61934 objects=1 title=RIVER FOREST, ILLINOIS
+   RG title=Records of Headquarters U.S. Air Force (Air Staff)
+   series title=Project Blue Book Motion Picture Films
+   subjects=subjects=Motion pictures|generalRecordsTypes=Moving Images|generalNotes=Film File Numbers [Itemno] were derived from the last three digits of the case number. Case numbers were assigned by Military Archives Division which maintains control over the textual records. [Example: 341PBB323 evolved from case no. 1003323.] Agency Film File numbers were code numbers assigned at Maxwell AFB from whence this accession came.[7-3745-plus a three digit number appears on most film from originating agency.] There is a cross-reference list in that order following this list. Agency film file numbers are also in last column of transfer list from NNM. Dates are dates of film or sighting. All 8mm stored in 16mm cans.
+   url_prefixes=https://catalog.archives.gov/medialz/mopix/341/PBB/
+   files=341-pbb-494.mp4 ... 341-pbb-494.mp4
+06 NAID=61947 level=item RG=341 series=61934 objects=1 title=CHAMPAIGN, ILLINIOS
+   RG title=Records of Headquarters U.S. Air Force (Air Staff)
+   series title=Project Blue Book Motion Picture Films
+   subjects=subjects=Motion pictures|generalRecordsTypes=Moving Images|generalNotes=Film File Numbers [Itemno] were derived from the last three digits of the case number. Case numbers were assigned by Military Archives Division which maintains control over the textual records. [Example: 341PBB323 evolved from case no. 1003323.] Agency Film File numbers were code numbers assigned at Maxwell AFB from whence this accession came.[7-3745-plus a three digit number appears on most film from originating agency.] There is a cross-reference list in that order following this list. Agency film file numbers are also in last column of transfer list from NNM. Dates are dates of film or sighting.
+   url_prefixes=https://catalog.archives.gov/medialz/mopix/341/PBB/
+   files=341-pbb-554.mp4 ... 341-pbb-554.mp4
+07 NAID=61937 level=item RG=341 series=61934 objects=2 title=TREMONTON, UTAH
+   RG title=Records of Headquarters U.S. Air Force (Air Staff)
+   series title=Project Blue Book Motion Picture Films
+   subjects=subjects=Motion pictures|generalRecordsTypes=Moving Images|generalNotes=Film File Numbers [Itemno] were derived from the last three digits of the case number. Case numbers were assigned by Military Archives Division which maintains control over the textual records. [Example: 341PBB323 evolved from case no. 1003323.] Agency Film File numbers were code numbers assigned at Maxwell AFB from whence this accession came.[7-3745-plus a three digit number appears on most film from originating agency.] There is a cross-reference list in that order following this list. Agency film file numbers are also in last column of transfer list from NNM. Dates are dates of film or sighting.
+   url_prefixes=https://catalog.archives.gov/medialz/mopix/341/PBB/
+   files=341-pbb-345.mp4|341-pbb-345_50Mbps.mp4 ... 341-pbb-345.mp4|341-pbb-345_50Mbps.mp4
+08 NAID=61951 level=item RG=341 series=61934 objects=1 title=YONKERS, NEW YORK
+   RG title=Records of Headquarters U.S. Air Force (Air Staff)
+   series title=Project Blue Book Motion Picture Films
+   subjects=subjects=Motion pictures|generalRecordsTypes=Moving Images|generalNotes=Film File Numbers [Itemno] were derived from the last three digits of the case number. Case numbers were assigned by Military Archives Division which maintains control over the textual records. [Example: 341PBB323 evolved from case no. 1003323.] Agency Film File numbers were code numbers assigned at Maxwell AFB from whence this accession came.[7-3745-plus a three digit number appears on most film from originating agency.] There is a cross-reference list in that order following this list. Agency film file numbers are also in last column of transfer list from NNM. Dates are dates of film or sighting.
+   url_prefixes=https://catalog.archives.gov/medialz/mopix/341/PBB/
+   files=341-pbb-761.mp4 ... 341-pbb-761.mp4
+09 NAID=61935 level=item RG=341 series=61934 objects=2 title=Great Falls, Montana
+   RG title=Records of Headquarters U.S. Air Force (Air Staff)
+   series title=Project Blue Book Motion Picture Films
+   subjects=subjects=Motion pictures|generalRecordsTypes=Moving Images|generalNotes=Film File Numbers [Item no] were derived from the last three digits of the case number. Case numbers were assigned by Military Archives Division which maintains control over the textual records. [Example: 341PBB323 evolved from case no. 1003323.] Agency Film File numbers were code numbers assigned at Maxwell AFB from whence this accession came.[7-3745-plus a three digit number appears on most film from originating agency.] There is a cross-reference list in that order following this list. Agency film file numbers are also in last column of transfer list from NNM. Dates are dates of film or sighting.
+   url_prefixes=https://catalog.archives.gov/medialz/mopix/341/PBB/
+   files=341-pbb-323-r1.mp4|341-pbb-323-r2.mp4 ... 341-pbb-323-r1.mp4|341-pbb-323-r2.mp4
+10 NAID=61953 level=item RG=341 series=61934 objects=1 title=OF SAUCERS AND BELIEVERS
+   RG title=Records of Headquarters U.S. Air Force (Air Staff)
+   series title=Project Blue Book Motion Picture Films
+   subjects=subjects=Motion pictures|generalRecordsTypes=Moving Images|generalNotes=Film File Numbers [Itemno] were derived from the last three digits of the case number. Case numbers were assigned by Military Archives Division which maintains control over the textual records. [Example: 341PBB323 evolved from case no. 1003323.] Agency Film File numbers were code numbers assigned at Maxwell AFB from whence this accession came.[7-3745-plus a three digit number appears on most film from originating agency.] There is a cross-reference list in that order following this list. Agency film file numbers are also in last column of transfer list from NNM. Dates are dates of film or sighting.
+   url_prefixes=https://catalog.archives.gov/medialz/mopix/341/PBB/
+   files=341-pbb-867.mp4 ... 341-pbb-867.mp4
+11 NAID=61950 level=item RG=341 series=61934 objects=1 title=GALESBURG, MOLINE, ILLINOIS
+   RG title=Records of Headquarters U.S. Air Force (Air Staff)
+   series title=Project Blue Book Motion Picture Films
+   subjects=subjects=Motion pictures|generalRecordsTypes=Moving Images|generalNotes=Film File Numbers [Itemno] were derived from the last three digits of the case number. Case numbers were assigned by Military Archives Division which maintains control over the textual records. [Example: 341PBB323 evolved from case no. 1003323.] Agency Film File numbers were code numbers assigned at Maxwell AFB from whence this accession came.[7-3745-plus a three digit number appears on most film from originating agency.] There is a cross-reference list in that order following this list. Agency film file numbers are also in last column of transfer list from NNM. Dates are dates of film or sighting.
+   url_prefixes=https://catalog.archives.gov/medialz/mopix/341/PBB/
+   files=341-pbb-757.mp4 ... 341-pbb-757.mp4
+12 NAID=61948 level=item RG=341 series=61934 objects=1 title=COLORADO SPRINGS, COLORADO
+   RG title=Records of Headquarters U.S. Air Force (Air Staff)
+   series title=Project Blue Book Motion Picture Films
+   subjects=subjects=Motion pictures|generalRecordsTypes=Moving Images|generalNotes=Film File Numbers [Itemno] were derived from the last three digits of the case number. Case numbers were assigned by Military Archives Division which maintains control over the textual records. [Example: 341PBB323 evolved from case no. 1003323.] Agency Film File numbers were code numbers assigned at Maxwell AFB from whence this accession came.[7-3745-plus a three digit number appears on most film from originating agency.] There is a cross-reference list in that order following this list. Agency film file numbers are also in last column of transfer list from NNM. Dates are dates of film or sighting.
+   url_prefixes=https://catalog.archives.gov/medialz/mopix/341/PBB/
+   files=341-pbb-661.mp4 ... 341-pbb-661.mp4
+13 NAID=61939 level=item RG=341 series=61934 objects=1 title=LANDRUM, SOUTH CAROLINA
+   RG title=Records of Headquarters U.S. Air Force (Air Staff)
+   series title=Project Blue Book Motion Picture Films
+   subjects=subjects=Motion pictures|generalRecordsTypes=Moving Images|generalNotes=Film File Numbers [Itemno] were derived from the last three digits of the case number. Case numbers were assigned by Military Archives Division which maintains control over the textual records. [Example: 341PBB323 evolved from case no. 1003323.] Agency Film File numbers were code numbers assigned at Maxwell AFB from whence this accession came.[7-3745-plus a three digit number appears on most film from originating agency.] There is a cross-reference list in that order following this list. Agency film file numbers are also in last column of transfer list from NNM. Dates are dates of film or sighting.
+   url_prefixes=https://catalog.archives.gov/medialz/mopix/341/PBB/
+   files=341-pbb-374.mp4 ... 341-pbb-374.mp4
+14 NAID=61934 level=series RG=341 series= objects=0 title=Project Blue Book Motion Picture Films
+   RG title=Records of Headquarters U.S. Air Force (Air Staff)
+   subjects=subjects=Motion pictures|generalRecordsTypes=Moving Images
+   files= ... 
+   creators=Department of Defense. Department of the Air Force. Office of the Chief of Staff. Office of the Assistant Chief of Staff, Intelligence. Aerospace Technical Intelligence Center. (09/21/1959 - 07/01/1961)
+15 NAID=61952 level=item RG=341 series=61934 objects=0 title=COVINGTON, INDIANA
+   RG title=Records of Headquarters U.S. Air Force (Air Staff)
+   series title=Project Blue Book Motion Picture Films
+   subjects=subjects=Motion pictures|generalRecordsTypes=Moving Images|generalNotes=Film File Numbers [Itemno] were derived from the last three digits of the case number. Case numbers were assigned by Military Archives Division which maintains control over the textual records. [Example: 341PBB323 evolved from case no. 1003323.] Agency Film File numbers were code numbers assigned at Maxwell AFB from whence this accession came.[7-3745-plus a three digit number appears on most film from originating agency.] There is a cross-reference list in that order following this list. Agency film file numbers are also in last column of transfer list from NNM. Dates are dates of film or sighting.
+   files= ... 
+16 NAID=61954 level=item RG=341 series=61934 objects=0 title=UFO-FRIEND OR FANTASY?
+   RG title=Records of Headquarters U.S. Air Force (Air Staff)
+   series title=Project Blue Book Motion Picture Films
+   subjects=subjects=Motion pictures|generalRecordsTypes=Moving Images|generalNotes=Film File Numbers [Itemno] were derived from the last three digits of the case number. Case numbers were assigned by Military Archives Division which maintains control over the textual records. [Example: 341PBB323 evolved from case no. 1003323.] Agency Film File numbers were code numbers assigned at Maxwell AFB from whence this accession came.[7-3745-plus a three digit number appears on most film from originating agency.] There is a cross-reference list in that order following this list. Agency film file numbers are also in last column of transfer list from NNM. Dates are dates of film or sighting.
+   files= ... 
+17 NAID=61949 level=item RG=341 series=61934 objects=0 title=CAMARILLO, CALIFORNIA
+   RG title=Records of Headquarters U.S. Air Force (Air Staff)
+   series title=Project Blue Book Motion Picture Films
+   subjects=subjects=Motion pictures|generalRecordsTypes=Moving Images|generalNotes=Film File Numbers [Itemno] were derived from the last three digits of the case number. Case numbers were assigned by Military Archives Division which maintains control over the textual records. [Example: 341PBB323 evolved from case no. 1003323.] Agency Film File numbers were code numbers assigned at Maxwell AFB from whence this accession came.[7-3745-plus a three digit number appears on most film from originating agency.] There is a cross-reference list in that order following this list. Agency film file numbers are also in last column of transfer list from NNM. Dates are dates of film or sighting.
+   files= ... 
+18 NAID=61936 level=item RG=341 series=61934 objects=0 title=GREAT FALLS, MONTANA
+   RG title=Records of Headquarters U.S. Air Force (Air Staff)
+   series title=Project Blue Book Motion Picture Films
+   subjects=subjects=Motion pictures|generalRecordsTypes=Moving Images|generalNotes=Film File Numbers [Itemno] were derived from the last three digits of the case number. Case numbers were assigned by Military Archives Division which maintains control over the textual records. [Example: 341PBB323 evolved from case no. 1003323.] Agency Film File numbers were code numbers assigned at Maxwell AFB from whence this accession came.[7-3745-plus a three digit number appears on most film from originating agency.] There is a cross-reference list in that order following this list. Agency film file numbers are also in last column of transfer list from NNM. Dates are dates of film or sighting.
+   files= ... 
+19 NAID=61946 level=item RG=341 series=61934 objects=0 title=SHELBY, MONTANA
+   RG title=Records of Headquarters U.S. Air Force (Air Staff)
+   series title=Project Blue Book Motion Picture Films
+   subjects=subjects=Motion pictures|generalRecordsTypes=Moving Images|generalNotes=Film File Numbers [Itemno] were derived from the last three digits of the case number. Case numbers were assigned by Military Archives Division which maintains control over the textual records. [Example: 341PBB323 evolved from case no. 1003323.] Agency Film File numbers were code numbers assigned at Maxwell AFB from whence this accession came.[7-3745-plus a three digit number appears on most film from originating agency.] There is a cross-reference list in that order following this list. Agency film file numbers are also in last column of transfer list from NNM. Dates are dates of film or sighting.
+   files= ... 
+20 NAID=61942 level=item RG=341 series=61934 objects=0 title=CINCINNATI, OHIO
+   RG title=Records of Headquarters U.S. Air Force (Air Staff)
+   series title=Project Blue Book Motion Picture Films
+   subjects=subjects=Motion pictures|generalRecordsTypes=Moving Images|generalNotes=Film File Numbers [Itemno] were derived from the last three digits of the case number. Case numbers were assigned by Military Archives Division which maintains control over the textual records. [Example: 341PBB323 evolved from case no. 1003323.] Agency Film File numbers were code numbers assigned at Maxwell AFB from whence this accession came.[7-3745-plus a three digit number appears on most film from originating agency.] There is a cross-reference list in that order following this list. Agency film file numbers are also in last column of transfer list from NNM. Dates are dates of film or sighting. All 8mm stored in 16mm cans.
+   files= ... 
+
+### rec.json: total=1 returned=1
+01 NAID=6850989 level=series RG=38 series= objects=0 title=Index to Secret and Confidential Reports of Naval Attachés
+   RG title=Records of the Office of the Chief of Naval Operations
+   subjects=generalRecordsTypes=Textual Records|generalNotes="Index to Naval Intelligence Reports" is the title that appears in the Master Location Register (MLR) and the Holdings Management System (HMS), and also appears on the container labels.
+   files= ... 
+   creators=Department of the Navy. Office of the Chief of Naval Operations. Office of the Deputy Chief of Naval Operations (Administration). Naval Intelligence Division. (10/10/1945 - 07/31/1946)
+   scope=This series consists of index cards providing information about reports gathered from naval attachés from around the world.  The cards provide the following information about each document: its alpha-numeric designation and date of creation; a brief summary of its content; and the file designation and register number indicating where the document was filed.
+
+### rg341.json: total=35484 returned=20
+01 NAID=662368047 level=fileUnit RG=341 series=654710 objects=1254 title=6M9 - Italy Al-Be
+   RG title=Records of Headquarters U.S. Air Force (Air Staff)
+   series title=Index to the Series "Military Intelligence Photographic Interpretation (MIPI) Reports, August 1942-March 1956"
+   subjects=generalRecordsTypes=Textual Records
+   url_prefixes=https://catalog.archives.gov/medialz/dc-metro/rg-341/654710/654710-75/
+   files=654710-75-0001.jpg|654710-75-0002.jpg|654710-75-0003.jpg ... 654710-75-1252.jpg|654710-75-1253.jpg|654710-75-1254.jpg
+02 NAID=662365528 level=fileUnit RG=341 series=654710 objects=1220 title=6M7 - Austria and East Europe Villach-Z THRU 6M9 - Italy General
+   RG title=Records of Headquarters U.S. Air Force (Air Staff)
+   series title=Index to the Series "Military Intelligence Photographic Interpretation (MIPI) Reports, August 1942-March 1956"
+   subjects=generalRecordsTypes=Textual Records
+   url_prefixes=https://catalog.archives.gov/medialz/dc-metro/rg-341/654710/654710-73/
+   files=654710-73-0001.jpg|654710-73-0002.jpg|654710-73-0003.jpg ... 654710-73-1218.jpg|654710-73-1219.jpg|654710-73-1220.jpg
+03 NAID=662349908 level=fileUnit RG=341 series=654710 objects=1165 title=6M6 - France Cha-D
+   RG title=Records of Headquarters U.S. Air Force (Air Staff)
+   series title=Index to the Series "Military Intelligence Photographic Interpretation (MIPI) Reports, August 1942-March 1956"
+   subjects=generalRecordsTypes=Textual Records
+   url_prefixes=https://catalog.archives.gov/medialz/dc-metro/rg-341/654710/654710-60/
+   files=654710-60-0001.jpg|654710-60-0002.jpg|654710-60-0003.jpg ... 654710-60-1163.jpg|654710-60-1164.jpg|654710-60-1165.jpg
+04 NAID=662345139 level=fileUnit RG=341 series=654710 objects=1196 title=6M4 - Germany Wu-Z THRU 6M6 - France General-Al
+   RG title=Records of Headquarters U.S. Air Force (Air Staff)
+   series title=Index to the Series "Military Intelligence Photographic Interpretation (MIPI) Reports, August 1942-March 1956"
+   subjects=generalRecordsTypes=Textual Records
+   url_prefixes=https://catalog.archives.gov/medialz/dc-metro/rg-341/654710/654710-56/
+   files=654710-56-0001.jpg|654710-56-0002.jpg|654710-56-0003.jpg ... 654710-56-1194.jpg|654710-56-1195.jpg|654710-56-1196.jpg
+05 NAID=662342620 level=fileUnit RG=341 series=654710 objects=1276 title=6M4 - Germany Ro-St
+   RG title=Records of Headquarters U.S. Air Force (Air Staff)
+   series title=Index to the Series "Military Intelligence Photographic Interpretation (MIPI) Reports, August 1942-March 1956"
+   subjects=generalRecordsTypes=Textual Records
+   url_prefixes=https://catalog.archives.gov/medialz/dc-metro/rg-341/654710/654710-54/
+   files=654710-54-0001.jpg|654710-54-0002.jpg|654710-54-0003.jpg ... 654710-54-1274.jpg|654710-54-1275.jpg|654710-54-1276.jpg
+06 NAID=662332702 level=fileUnit RG=341 series=654710 objects=1156 title=6M4 - Germany Bi-Bu
+   RG title=Records of Headquarters U.S. Air Force (Air Staff)
+   series title=Index to the Series "Military Intelligence Photographic Interpretation (MIPI) Reports, August 1942-March 1956"
+   subjects=generalRecordsTypes=Textual Records
+   url_prefixes=https://catalog.archives.gov/medialz/dc-metro/rg-341/654710/654710-46/
+   files=654710-46-0001.jpg|654710-46-0002.jpg|654710-46-0003.jpg ... 654710-46-1154.jpg|654710-46-1155.jpg|654710-46-1156.jpg
+07 NAID=662308312 level=fileUnit RG=341 series=654710 objects=1242 title=5U4 - Burma-Siam Misc. THRU 6M0 - Adriatic, Aegean, Balkans, Greece A-Ak
+   RG title=Records of Headquarters U.S. Air Force (Air Staff)
+   series title=Index to the Series "Military Intelligence Photographic Interpretation (MIPI) Reports, August 1942-March 1956"
+   subjects=generalRecordsTypes=Textual Records
+   url_prefixes=https://catalog.archives.gov/medialz/dc-metro/rg-341/654710/654710-26/
+   files=654710-26-0001.jpg|654710-26-0002.jpg|654710-26-0003.jpg ... 654710-26-1240.jpg|654710-26-1241.jpg|654710-26-1242.jpg
+08 NAID=662303281 level=fileUnit RG=341 series=654710 objects=1314 title=5U4 - Burma-Siam Py-Sh
+   RG title=Records of Headquarters U.S. Air Force (Air Staff)
+   series title=Index to the Series "Military Intelligence Photographic Interpretation (MIPI) Reports, August 1942-March 1956"
+   subjects=generalRecordsTypes=Textual Records
+   url_prefixes=https://catalog.archives.gov/medialz/dc-metro/rg-341/654710/654710-22/
+   files=654710-22-0001.jpg|654710-22-0002.jpg|654710-22-0003.jpg ... 654710-22-1312.jpg|654710-22-1313.jpg|654710-22-1314.jpg
+09 NAID=662302056 level=fileUnit RG=341 series=654710 objects=1224 title=5U4 - Burma-Siam N-Pr
+   RG title=Records of Headquarters U.S. Air Force (Air Staff)
+   series title=Index to the Series "Military Intelligence Photographic Interpretation (MIPI) Reports, August 1942-March 1956"
+   subjects=generalRecordsTypes=Textual Records
+   url_prefixes=https://catalog.archives.gov/medialz/dc-metro/rg-341/654710/654710-21/
+   files=654710-21-0001.jpg|654710-21-0002.jpg|654710-21-0003.jpg ... 654710-21-1222.jpg|654710-21-1223.jpg|654710-21-1224.jpg
+10 NAID=662297304 level=fileUnit RG=341 series=654710 objects=1200 title=5U4 - Burma-Siam Bh-K
+   RG title=Records of Headquarters U.S. Air Force (Air Staff)
+   series title=Index to the Series "Military Intelligence Photographic Interpretation (MIPI) Reports, August 1942-March 1956"
+   subjects=generalRecordsTypes=Textual Records
+   url_prefixes=https://catalog.archives.gov/medialz/dc-metro/rg-341/654710/654710-17/
+   files=654710-17-0001.jpg|654710-17-0002.jpg|654710-17-0003.jpg ... 654710-17-1198.jpg|654710-17-1199.jpg|654710-17-1200.jpg
+11 NAID=662293440 level=fileUnit RG=341 series=654710 objects=1284 title=5L8 - China Si-Z THRU 5L9 - Formosa A-L
+   RG title=Records of Headquarters U.S. Air Force (Air Staff)
+   series title=Index to the Series "Military Intelligence Photographic Interpretation (MIPI) Reports, August 1942-March 1956"
+   subjects=generalRecordsTypes=Textual Records
+   url_prefixes=https://catalog.archives.gov/medialz/dc-metro/rg-341/654710/654710-14/
+   files=654710-14-0001.jpg|654710-14-0002.jpg|654710-14-0003.jpg ... 654710-14-1282.jpg|654710-14-1283.jpg|654710-14-1284.jpg
+12 NAID=662282051 level=fileUnit RG=341 series=654710 objects=1233 title=5L3 - China Ho-St
+   RG title=Records of Headquarters U.S. Air Force (Air Staff)
+   series title=Index to the Series "Military Intelligence Photographic Interpretation (MIPI) Reports, August 1942-March 1956"
+   subjects=generalRecordsTypes=Textual Records
+   url_prefixes=https://catalog.archives.gov/medialz/dc-metro/rg-341/654710/654710-05/
+   files=654710-05-0001.jpg|654710-05-0002.jpg|654710-05-0003.jpg ... 654710-05-1231.jpg|654710-05-1232.jpg|654710-05-1233.jpg
+13 NAID=662278203 level=fileUnit RG=341 series=654710 objects=1272 title=5L0 - Indochina M-Thailand
+   RG title=Records of Headquarters U.S. Air Force (Air Staff)
+   series title=Index to the Series "Military Intelligence Photographic Interpretation (MIPI) Reports, August 1942-March 1956"
+   subjects=generalRecordsTypes=Textual Records
+   url_prefixes=https://catalog.archives.gov/medialz/dc-metro/rg-341/654710/654710-02/
+   files=654710-02-0001.jpg|654710-02-0002.jpg|654710-02-0003.jpg ... 654710-02-1270.jpg|654710-02-1271.jpg|654710-02-1272.jpg
+14 NAID=646310271 level=item RG=341 series=23857149 objects=1 title=Numerical File, 2-7341
+   RG title=Records of Headquarters U.S. Air Force (Air Staff)
+   series title=Correspondence and Other Documents Relating to Intelligence Activities Overseas and in the Continental U.S.
+   subjects=subjects=Unidentified flying objects|generalRecordsTypes=Textual Records
+   url_prefixes=https://catalog.archives.gov/medialz/dc-metro/rg-341/23857149/
+   files=341_110677_Numerical_File_2-7341.pdf ... 341_110677_Numerical_File_2-7341.pdf
+15 NAID=63530176 level=item RG=341 series=40845915 objects=1 title=Memorial Day
+   RG title=Records of Headquarters U.S. Air Force (Air Staff)
+   series title=Airman Magazine Posters
+   subjects=subjects=Posters|generalRecordsTypes=Photographs and other Graphic Materials|generalNotes=This poster was enclosed inside the May/June 2010 issue of Airman Magazine.
+   url_prefixes=https://catalog.archives.gov/medialz/stillpix/341-amp/
+   files=341-AMP-13.jpg ... 341-AMP-13.jpg
+16 NAID=63530174 level=item RG=341 series=40845915 objects=1 title=Haiti Earthquake Relief
+   RG title=Records of Headquarters U.S. Air Force (Air Staff)
+   series title=Airman Magazine Posters
+   subjects=subjects=Posters|generalRecordsTypes=Photographs and other Graphic Materials|generalNotes=This poster was enclosed inside the March/April 2010 issue of Airman Magazine.
+   url_prefixes=https://catalog.archives.gov/medialz/stillpix/341-amp/
+   files=341-AMP-12.jpg ... 341-AMP-12.jpg
+17 NAID=61945 level=item RG=341 series=61934 objects=1 title=CORPUS CHRISTIE, TEXAS
+   RG title=Records of Headquarters U.S. Air Force (Air Staff)
+   series title=Project Blue Book Motion Picture Films
+   subjects=subjects=Motion pictures|generalRecordsTypes=Moving Images|generalNotes=Film File Numbers [Itemno] were derived from the last three digits of the case number. Case numbers were assigned by Military Archives Division which maintains control over the textual records. [Example: 341PBB323 evolved from case no. 1003323.] Agency Film File numbers were code numbers assigned at Maxwell AFB from whence this accession came.[7-3745-plus a three digit number appears on most film from originating agency.] There is a cross-reference list in that order following this list. Agency film file numbers are also in last column of transfer list from NNM. Dates are dates of film or sighting.
+   url_prefixes=https://catalog.archives.gov/medialz/mopix/341/PBB/
+   files=341-pbb-535.mp4 ... 341-pbb-535.mp4
+18 NAID=61941 level=item RG=341 series=61934 objects=1 title=MONTEBELLO, CALIFORNIA
+   RG title=Records of Headquarters U.S. Air Force (Air Staff)
+   series title=Project Blue Book Motion Picture Films
+   subjects=subjects=Motion pictures|generalRecordsTypes=Moving Images|generalNotes=Film File Numbers [Itemno] were derived from the last three digits of the case number. Case numbers were assigned by Military Archives Division which maintains control over the textual records. [Example: 341PBB323 evolved from case no. 1003323.] Agency Film File numbers were code numbers assigned at Maxwell AFB from whence this accession came.[7-3745-plus a three digit number appears on most film from originating agency.] There is a cross-reference list in that order following this list. Agency film file numbers are also in last column of transfer list from NNM. Dates are dates of film or sighting. All 8mm stored in 16mm cans.
+   url_prefixes=https://catalog.archives.gov/medialz/mopix/341/PBB/
+   files=341-pbb-489.mp4 ... 341-pbb-489.mp4
+19 NAID=57161348 level=item RG=341 series=40845915 objects=1 title=Air Force Active Duty, Guard and Reserve Facilities
+   RG title=Records of Headquarters U.S. Air Force (Air Staff)
+   series title=Airman Magazine Posters
+   subjects=subjects=Posters|generalRecordsTypes=Photographs and other Graphic Materials|generalNotes=This poster was enclosed inside the 2008 edition of "The Book", a special almanac issue of Airman Magazine.
+   url_prefixes=https://catalog.archives.gov/medialz/stillpix/341-amp/
+   files=341-AMP-5.jpg ... 341-AMP-5.jpg
+20 NAID=464821664 level=fileUnit RG=341 series=23857122 objects=3 title=AF-573326
+   RG title=Records of Headquarters U.S. Air Force (Air Staff)
+   series title=Air Intelligence Reports
+   subjects=generalRecordsTypes=Textual Records
+   url_prefixes=https://catalog.archives.gov/medialz/dc-metro/rg-341/23857122/23857122-1684-573326/
+   files=23857122-1684-573326-0001.tif|23857122-1684-573326-0002.tif|23857122-1684-573326-0003.tif ... 23857122-1684-573326-0001.tif|23857122-1684-573326-0002.tif|23857122-1684-573326-0003.tif
+
+### rg341mv.json: total=109 returned=20
+01 NAID=61945 level=item RG=341 series=61934 objects=1 title=CORPUS CHRISTIE, TEXAS
+   RG title=Records of Headquarters U.S. Air Force (Air Staff)
+   series title=Project Blue Book Motion Picture Films
+   subjects=subjects=Motion pictures|generalRecordsTypes=Moving Images|generalNotes=Film File Numbers [Itemno] were derived from the last three digits of the case number. Case numbers were assigned by Military Archives Division which maintains control over the textual records. [Example: 341PBB323 evolved from case no. 1003323.] Agency Film File numbers were code numbers assigned at Maxwell AFB from whence this accession came.[7-3745-plus a three digit number appears on most film from originating agency.] There is a cross-reference list in that order following this list. Agency film file numbers are also in last column of transfer list from NNM. Dates are dates of film or sighting.
+   url_prefixes=https://catalog.archives.gov/medialz/mopix/341/PBB/
+   files=341-pbb-535.mp4 ... 341-pbb-535.mp4
+02 NAID=61941 level=item RG=341 series=61934 objects=1 title=MONTEBELLO, CALIFORNIA
+   RG title=Records of Headquarters U.S. Air Force (Air Staff)
+   series title=Project Blue Book Motion Picture Films
+   subjects=subjects=Motion pictures|generalRecordsTypes=Moving Images|generalNotes=Film File Numbers [Itemno] were derived from the last three digits of the case number. Case numbers were assigned by Military Archives Division which maintains control over the textual records. [Example: 341PBB323 evolved from case no. 1003323.] Agency Film File numbers were code numbers assigned at Maxwell AFB from whence this accession came.[7-3745-plus a three digit number appears on most film from originating agency.] There is a cross-reference list in that order following this list. Agency film file numbers are also in last column of transfer list from NNM. Dates are dates of film or sighting. All 8mm stored in 16mm cans.
+   url_prefixes=https://catalog.archives.gov/medialz/mopix/341/PBB/
+   files=341-pbb-489.mp4 ... 341-pbb-489.mp4
+03 NAID=326996841 level=item RG=341 series=566658 objects=2 title=Unedited Footage from U.S. Air Force Films
+   RG title=Records of Headquarters U.S. Air Force (Air Staff)
+   series title=Moving Images Relating to "The Roswell Reports" Source Data Research Files
+   subjects=generalRecordsTypes=Moving Images
+   url_prefixes=https://catalog.archives.gov/medialz/mopix/341/ROSWELL/
+   files=341-roswell-9-r1.mp4|341-roswell-9-r2.mp4 ... 341-roswell-9-r1.mp4|341-roswell-9-r2.mp4
+   scope=This films contains footage from USAF-25384, USAF-25527, USAF-26335, USAF-29690, and AFN-38. It includes the crash of a F-100 at Holloman AFB on Sept. 19, 1957; B-52 Upward Ejection Seat testing at Project SMART (Supersonic Military Air Research Track) at Hurricane Mesa, Utah; high altitude balloon escape studies at Wright-Patterson AFB in Ohio, as well as in New Mexico and Minnesota on May 29 and June 4-7 1957; first live ejection test from F-106B at Edwards Air Force Base in California on June 6, 1961; and Air Force Now episode 38 (November 1972), with stories on the F-4 Phantom in Vietnam with Capt. Steve Ritchie, Gila Bend Gunnery Range at Luke Air Force Base in Arizona, the 667th Aircraft Control and Warning Squadron at the Hofn Air Station in Iceland, the C-5, and Strategic Air Command.
+04 NAID=326996821 level=item RG=341 series=566658 objects=1 title=Excelsior III Dummy Tests, Launch Site, and Recovery
+   RG title=Records of Headquarters U.S. Air Force (Air Staff)
+   series title=Moving Images Relating to "The Roswell Reports" Source Data Research Files
+   subjects=generalRecordsTypes=Moving Images
+   url_prefixes=https://catalog.archives.gov/medialz/mopix/341/ROSWELL/
+   files=341-roswell-7.mp4 ... 341-roswell-7.mp4
+   scope=This item consists of footage of Project Excelsior high altitude balloon program dummy tests, launch site, and recovery.
+05 NAID=326996495 level=item RG=341 series=566658 objects=1 title=Footage of Atomic Explosions
+   RG title=Records of Headquarters U.S. Air Force (Air Staff)
+   series title=Moving Images Relating to "The Roswell Reports" Source Data Research Files
+   subjects=generalRecordsTypes=Moving Images
+   url_prefixes=https://catalog.archives.gov/medialz/mopix/341/ROSWELL/
+   files=341-roswell-36.mp4 ... 341-roswell-36.mp4
+06 NAID=326803030 level=item RG=341 series=566658 objects=2 title=Unedited Footage from USAF Films
+   RG title=Records of Headquarters U.S. Air Force (Air Staff)
+   series title=Moving Images Relating to "The Roswell Reports" Source Data Research Files
+   subjects=generalRecordsTypes=Moving Images
+   url_prefixes=https://catalog.archives.gov/medialz/mopix/341/ROSWELL/
+   files=341-roswell-10-r1.mp4|341-roswell-10-r2.mp4 ... 341-roswell-10-r1.mp4|341-roswell-10-r2.mp4
+   scope=This film contains unedited footage from the following Air Force films USAF-40535, USAF-26245, and USAF-25555. It includes testing of the B-52 upward ejection seat at Project SMART (Supersonic Military Air Research Track) in Hurricane Mesa, Utah, high altitude balloon launches with instrumentation and sled runs in New Mexico, and activities involving F-4C Phantom IIs with the 555th Tactical Fighter Squadron at Ubon Royal Thai Air Force Base.
+07 NAID=2987943 level=item RG=341 series=566658 objects=1 title=Project Thunderstorm
+   RG title=Records of Headquarters U.S. Air Force (Air Staff)
+   series title=Moving Images Relating to "The Roswell Reports" Source Data Research Files
+   subjects=subjects=Weather|subjects=Aeronautics, Military|generalRecordsTypes=Moving Images
+   url_prefixes=https://catalog.archives.gov/medialz/mopix/341/ROSWELL/
+   files=341-roswell-8.mp4 ... 341-roswell-8.mp4
+   scope=This film chronicles a joint U.S. Air Force, Navy, and Weather Bureau Project at Wright Field and the All - Weather Flying Station at Wilmington, Ohio. Scenes cover the training of military volunteer pilots in the mechanics of thunderstorms, and then -- equipped with planes that filmed their control panels as they flew -- the pilots experimented with the safest ways of navigating through the violent storms. Subsequent footage shows trained personnel as they reviewed the filmed evidence and interrogated the pilots on their airborne experiences.
+08 NAID=61951 level=item RG=341 series=61934 objects=1 title=YONKERS, NEW YORK
+   RG title=Records of Headquarters U.S. Air Force (Air Staff)
+   series title=Project Blue Book Motion Picture Films
+   subjects=subjects=Motion pictures|generalRecordsTypes=Moving Images|generalNotes=Film File Numbers [Itemno] were derived from the last three digits of the case number. Case numbers were assigned by Military Archives Division which maintains control over the textual records. [Example: 341PBB323 evolved from case no. 1003323.] Agency Film File numbers were code numbers assigned at Maxwell AFB from whence this accession came.[7-3745-plus a three digit number appears on most film from originating agency.] There is a cross-reference list in that order following this list. Agency film file numbers are also in last column of transfer list from NNM. Dates are dates of film or sighting.
+   url_prefixes=https://catalog.archives.gov/medialz/mopix/341/PBB/
+   files=341-pbb-761.mp4 ... 341-pbb-761.mp4
+09 NAID=61935 level=item RG=341 series=61934 objects=2 title=Great Falls, Montana
+   RG title=Records of Headquarters U.S. Air Force (Air Staff)
+   series title=Project Blue Book Motion Picture Films
+   subjects=subjects=Motion pictures|generalRecordsTypes=Moving Images|generalNotes=Film File Numbers [Item no] were derived from the last three digits of the case number. Case numbers were assigned by Military Archives Division which maintains control over the textual records. [Example: 341PBB323 evolved from case no. 1003323.] Agency Film File numbers were code numbers assigned at Maxwell AFB from whence this accession came.[7-3745-plus a three digit number appears on most film from originating agency.] There is a cross-reference list in that order following this list. Agency film file numbers are also in last column of transfer list from NNM. Dates are dates of film or sighting.
+   url_prefixes=https://catalog.archives.gov/medialz/mopix/341/PBB/
+   files=341-pbb-323-r1.mp4|341-pbb-323-r2.mp4 ... 341-pbb-323-r1.mp4|341-pbb-323-r2.mp4
+10 NAID=326985652 level=item RG=341 series=566658 objects=1 title=Footage of Colonel John P. Stapp and Sled Run Test
+   RG title=Records of Headquarters U.S. Air Force (Air Staff)
+   series title=Moving Images Relating to "The Roswell Reports" Source Data Research Files
+   subjects=generalRecordsTypes=Moving Images
+   url_prefixes=https://catalog.archives.gov/medialz/mopix/341/ROSWELL/
+   files=341-roswell-35.mp4 ... 341-roswell-35.mp4
+11 NAID=326985486 level=item RG=341 series=566658 objects=1 title=Colonel Joseph Kittinger POW Homecoming
+   RG title=Records of Headquarters U.S. Air Force (Air Staff)
+   series title=Moving Images Relating to "The Roswell Reports" Source Data Research Files
+   subjects=generalRecordsTypes=Moving Images
+   url_prefixes=https://catalog.archives.gov/medialz/mopix/341/ROSWELL/
+   files=341-roswell-22.mp4 ... 341-roswell-22.mp4
+12 NAID=326803035 level=item RG=341 series=566658 objects=1 title=Manhigh; Excelsior; Stargazer High Altitude Balloon Flight Footage
+   RG title=Records of Headquarters U.S. Air Force (Air Staff)
+   series title=Moving Images Relating to "The Roswell Reports" Source Data Research Files
+   subjects=generalRecordsTypes=Moving Images
+   url_prefixes=https://catalog.archives.gov/medialz/mopix/341/ROSWELL/
+   files=341-roswell-21.mp4 ... 341-roswell-21.mp4
+13 NAID=303222425 level=item RG=341 series=566658 objects=1 title=Unedited Footage of Alaska
+   RG title=Records of Headquarters U.S. Air Force (Air Staff)
+   series title=Moving Images Relating to "The Roswell Reports" Source Data Research Files
+   subjects=generalRecordsTypes=Moving Images
+   url_prefixes=https://catalog.archives.gov/medialz/mopix/341/ROSWELL/
+   files=341-roswell-43.mp4 ... 341-roswell-43.mp4
+14 NAID=2788598 level=item RG=341 series=566658 objects=1 title=Roswell Reports
+   RG title=Records of Headquarters U.S. Air Force (Air Staff)
+   series title=Moving Images Relating to "The Roswell Reports" Source Data Research Files
+   subjects=subjects=Roswell (N.M.)|subjects=Unidentified flying objects|generalRecordsTypes=Moving Images
+   url_prefixes=https://catalog.archives.gov/medialz/mopix/341/ROSWELL/
+   files=341-roswell-1.mp4 ... 341-roswell-1.mp4
+   scope=This film, written and produced by Captain James MacAndrew, was produced to accompany the U.S. Air Force 1997 publication of "The Roswell Report: Case Closed."
+15 NAID=61953 level=item RG=341 series=61934 objects=1 title=OF SAUCERS AND BELIEVERS
+   RG title=Records of Headquarters U.S. Air Force (Air Staff)
+   series title=Project Blue Book Motion Picture Films
+   subjects=subjects=Motion pictures|generalRecordsTypes=Moving Images|generalNotes=Film File Numbers [Itemno] were derived from the last three digits of the case number. Case numbers were assigned by Military Archives Division which maintains control over the textual records. [Example: 341PBB323 evolved from case no. 1003323.] Agency Film File numbers were code numbers assigned at Maxwell AFB from whence this accession came.[7-3745-plus a three digit number appears on most film from originating agency.] There is a cross-reference list in that order following this list. Agency film file numbers are also in last column of transfer list from NNM. Dates are dates of film or sighting.
+   url_prefixes=https://catalog.archives.gov/medialz/mopix/341/PBB/
+   files=341-pbb-867.mp4 ... 341-pbb-867.mp4
+16 NAID=61950 level=item RG=341 series=61934 objects=1 title=GALESBURG, MOLINE, ILLINOIS
+   RG title=Records of Headquarters U.S. Air Force (Air Staff)
+   series title=Project Blue Book Motion Picture Films
+   subjects=subjects=Motion pictures|generalRecordsTypes=Moving Images|generalNotes=Film File Numbers [Itemno] were derived from the last three digits of the case number. Case numbers were assigned by Military Archives Division which maintains control over the textual records. [Example: 341PBB323 evolved from case no. 1003323.] Agency Film File numbers were code numbers assigned at Maxwell AFB from whence this accession came.[7-3745-plus a three digit number appears on most film from originating agency.] There is a cross-reference list in that order following this list. Agency film file numbers are also in last column of transfer list from NNM. Dates are dates of film or sighting.
+   url_prefixes=https://catalog.archives.gov/medialz/mopix/341/PBB/
+   files=341-pbb-757.mp4 ... 341-pbb-757.mp4
+17 NAID=329121270 level=item RG=341 series=566658 objects=1 title=Balloon Launch Flight H85-20, Holloman AFB
+   RG title=Records of Headquarters U.S. Air Force (Air Staff)
+   series title=Moving Images Relating to "The Roswell Reports" Source Data Research Files
+   subjects=generalRecordsTypes=Moving Images
+   url_prefixes=https://catalog.archives.gov/medialz/mopix/341/ROSWELL/
+   files=341-roswell-24.mp4 ... 341-roswell-24.mp4
+18 NAID=326996912 level=item RG=341 series=566658 objects=1 title=Camera Roll of Various Stills and Ephemera
+   RG title=Records of Headquarters U.S. Air Force (Air Staff)
+   series title=Moving Images Relating to "The Roswell Reports" Source Data Research Files
+   subjects=generalRecordsTypes=Moving Images
+   url_prefixes=https://catalog.archives.gov/medialz/mopix/341/ROSWELL/
+   files=341-roswell-42.mp4 ... 341-roswell-42.mp4
+   scope=This item consists of shots that include magazine covers, correspondence, newspaper clippings, objects, balloons, reports, and still photographs.
+19 NAID=326996783 level=item RG=341 series=566658 objects=1 title=Footage of Convoys and SAC Guard
+   RG title=Records of Headquarters U.S. Air Force (Air Staff)
+   series title=Moving Images Relating to "The Roswell Reports" Source Data Research Files
+   subjects=generalRecordsTypes=Moving Images
+   url_prefixes=https://catalog.archives.gov/medialz/mopix/341/ROSWELL/
+   files=341-roswell-38.mp4 ... 341-roswell-38.mp4
+   scope=This item contains footage of a military convoy through Louisiana, another unknown convoy, and guards with the Strategic Air Command.
+20 NAID=326985545 level=item RG=341 series=566658 objects=1 title=Footage of F-4Cs in Vietnam, Cameras Under Planes, Aircraft Crashes, and B-52 On Ground
+   RG title=Records of Headquarters U.S. Air Force (Air Staff)
+   series title=Moving Images Relating to "The Roswell Reports" Source Data Research Files
+   subjects=generalRecordsTypes=Moving Images
+   url_prefixes=https://catalog.archives.gov/medialz/mopix/341/ROSWELL/
+   files=341-roswell-33.mp4 ... 341-roswell-33.mp4
+
+### rg615.json: total=1 returned=1
+01 NAID=596347897 level=item RG=615 series=580103959 objects=1 title=Department of State AIRGRAM: Flying Saucers are a Myth, March 22, 1968
+   RG title=Unidentified Anomalous Phenomena Records Collection
+   series title=Records from the National Security Agency Relating to Unidentified Anomalous Phenomena
+   subjects=generalRecordsTypes=Textual Records
+   url_prefixes=https://catalog.archives.gov/medialz/electronic-records/rg-615/580103959/
+   files=457UAP00006_released.pdf ... 457UAP00006_released.pdf
+
+### serpent.json: total=508 returned=20
+01 NAID=6012166 level=item RG=46 series=306080 objects=1 title=A Real Sea Serpent
+   RG title=Records of the U.S. Senate
+   series title=Berryman Political Cartoon Collection
+   subjects=generalRecordsTypes=Photographs and other Graphic Materials|generalNotes=As the U.S. tried to work itself out of the Great Depression, President Franklin D. Roosevelt and his administration needed more funds to carry out all of their proposed programs. Cartoonist Clifford Berryman shows the reluctance of the average taxpayer to jump into the waters of increased spending for fear of increased taxes. Senator Pat Harrison of Mississippi and Representative Doughton of North Carolina are in the water and beckoning to the taxpayer.
+   url_prefixes=https://catalog.archives.gov/medialz/legislative/rg-046/306080/
+   files=7-07-1937_E-009_46_Berryman.jpg ... 7-07-1937_E-009_46_Berryman.jpg
+02 NAID=492120511 level=item RG=None series=201124 objects=1 title=File Memorandum
+   series title=Official Files
+   subjects=generalRecordsTypes=Textual Records
+   url_prefixes=https://catalog.archives.gov/medialz/presidential-libraries/truman/hst-off/201124/727563/
+   files=727563-77-001.tif ... 727563-77-001.tif
+03 NAID=492120492 level=item RG=None series=201124 objects=1 title=List of Correspondence to President Harry S. Truman
+   series title=Official Files
+   subjects=generalRecordsTypes=Textual Records
+   url_prefixes=https://catalog.archives.gov/medialz/presidential-libraries/truman/hst-off/201124/727563/
+   files=727563-68-001.tif ... 727563-68-001.tif
+04 NAID=106762004 level=fileUnit RG=370 series=5552233 objects=66 title=[Fishing and Specimen Collection]
+   RG title=Records of the National Oceanic and Atmospheric Administration
+   series title=Photographs
+   subjects=subjects=Woods Hole (Mass.)|subjects=Fishing|generalRecordsTypes=Photographs and other Graphic Materials
+   url_prefixes=https://catalog.archives.gov/medialz/boston/rg-370/5552233/106762004/
+   files=106762004_001.jpg|106762004_002.jpg|106762004_003.jpg ... 106762004_064.jpg|106762004_065.jpg|106762004_066.jpg
+05 NAID=139791513 level=fileUnit RG=38 series=4697018 objects=26 title=USS WINGFIELD - War Diary, 12/1-31/44
+   RG title=Records of the Office of the Chief of Naval Operations
+   series title=World War II War Diaries, Other Operational Records and Histories
+   subjects=generalRecordsTypes=Textual Records
+   url_prefixes=https://catalog.archives.gov/medialz/microfilm-publications/WWII_WarDiaries/0007/export_WWII_WarDiaries_1329_198761/images/
+   files=0273.jpg|0274.jpg|0275.jpg ... 0296.jpg|0297.jpg|0298.jpg
+   scope=The Micro Serial Number is listed as 100998.
+06 NAID=78691359 level=fileUnit RG=38 series=4697018 objects=21 title=COMTASK-GROUP 21.4 - War Diary, 10/1-31/44
+   RG title=Records of the Office of the Chief of Naval Operations
+   series title=World War II War Diaries, Other Operational Records and Histories
+   subjects=generalRecordsTypes=Textual Records
+   url_prefixes=https://catalog.archives.gov/medialz/microfilm-publications/WWII_WarDiaries/0000/A_1270/images/
+   files=0956.jpg|0957.jpg|0958.jpg ... 0974.jpg|0975.jpg|0976.jpg
+   scope=The Micro Serial Number is listed as 96057.
+07 NAID=134299801 level=fileUnit RG=38 series=4697018 objects=56 title=COMTASKFOR 41 - War Diary, 7/1-31/43
+   RG title=Records of the Office of the Chief of Naval Operations
+   series title=World War II War Diaries, Other Operational Records and Histories
+   subjects=generalRecordsTypes=Textual Records
+   url_prefixes=https://catalog.archives.gov/medialz/microfilm-publications/WWII_WarDiaries/0005/c2507341-0779-4787-843c-e8f4243ce315/export_WWII_WarDiaries_0459_167659/images/
+   files=0152.jpg|0153.jpg|0154.jpg ... 0205.jpg|0206.jpg|0207.jpg
+   scope=The Micro Serial Number is listed as 52772. The Serial Number is listed as 0049. The File is listed as A12-1. The Date is listed as 8/1/1943.
+08 NAID=78323159 level=fileUnit RG=38 series=4697018 objects=6 title=USS DOROTHEA L DIX - War Diary, 2/1/44 to 3/9/44
+   RG title=Records of the Office of the Chief of Naval Operations
+   series title=World War II War Diaries, Other Operational Records and Histories
+   subjects=generalRecordsTypes=Textual Records
+   url_prefixes=https://catalog.archives.gov/medialz/microfilm-publications/WWII_WarDiaries/0000/A_0846_Redelivery/A_0846/images/
+   files=0050.jpg|0051.jpg|0052.jpg ... 0053.jpg|0054.jpg|0055.jpg
+   scope=The Micro Serial Number is listed as 66343. The Serial Number is listed as 02. The File is listed as A9-4. The Date is listed as 3/9/1944.
+09 NAID=139779746 level=fileUnit RG=38 series=4697018 objects=8 title=COMCORTDIV 22 - War Diary, 11/5/44 to 12/31/44
+   RG title=Records of the Office of the Chief of Naval Operations
+   series title=World War II War Diaries, Other Operational Records and Histories
+   subjects=generalRecordsTypes=Textual Records
+   url_prefixes=https://catalog.archives.gov/medialz/microfilm-publications/WWII_WarDiaries/0007/export_WWII_WarDiaries_1315_198779/images/
+   files=0824.jpg|0825.jpg|0826.jpg ... 0829.jpg|0830.jpg|0831.jpg
+   scope=The Micro Serial Number is listed as 99773. The Date is listed as 1/1/1945.
+10 NAID=139786861 level=fileUnit RG=38 series=4697018 objects=7 title=USS RINEHART - War Diary, 12/1-31/44
+   RG title=Records of the Office of the Chief of Naval Operations
+   series title=World War II War Diaries, Other Operational Records and Histories
+   subjects=generalRecordsTypes=Textual Records
+   url_prefixes=https://catalog.archives.gov/medialz/microfilm-publications/WWII_WarDiaries/0007/export_WWII_WarDiaries_1323_198764/images/
+   files=0424.jpg|0425.jpg|0426.jpg ... 0428.jpg|0429.jpg|0430.jpg
+   scope=The Micro Serial Number is listed as 100460. The Serial Number is listed as 034. The Date is listed as 12/31/1944.
+11 NAID=139735275 level=fileUnit RG=38 series=4697018 objects=5 title=COMCORTDIV 22 - War Diary, 9/1-30/44
+   RG title=Records of the Office of the Chief of Naval Operations
+   series title=World War II War Diaries, Other Operational Records and Histories
+   subjects=generalRecordsTypes=Textual Records
+   url_prefixes=https://catalog.archives.gov/medialz/microfilm-publications/WWII_WarDiaries/0007/export_WWII_WarDiaries_1156_191196/images/
+   files=0173.jpg|0174.jpg|0175.jpg ... 0175.jpg|0176.jpg|0177.jpg
+   scope=The Micro Serial Number is listed as 87422. The File is listed as A4-3. The Date is listed as 10/01/1944.
+12 NAID=74225320 level=fileUnit RG=241 series=563415 objects=8 title=8426 - Salt Water Soap - Charles E. Bonte
+   RG title=Records of the Patent and Trademark Office
+   series title=Case Files for Registered Product Labels
+   subjects=subjects=Soap|subjects=Hygiene products|subjects=Hygiene|subjects=Beauty, Personal|generalRecordsTypes=Textual Records
+   url_prefixes=https://catalog.archives.gov/medialz/dc-metro/rg-241/563415/
+   files=HF1-350912376_2017_001.jpg|HF1-350912376_2017_002.jpg|HF1-350912376_2017_003.jpg ... HF1-350912376_2017_006.jpg|HF1-350912376_2017_007.jpg|HF1-350912376.pdf
+   scope=This file unit contains the product registration application, receipt of registration, and label samples for Salt Water Soap submitted by Charles E. Bonte of New York, New York. The product "cures pimples, blackheads, tetter, eczema, and all eruptive diseases of skin and scalp." The black and white label depicts a bathing scene with people wading at the beach.
+13 NAID=139892513 level=fileUnit RG=38 series=4697018 objects=15 title=COMTASK-GROUP 61.1 - War Diary, 2/1-28/45
+   RG title=Records of the Office of the Chief of Naval Operations
+   series title=World War II War Diaries, Other Operational Records and Histories
+   subjects=generalRecordsTypes=Textual Records
+   url_prefixes=https://catalog.archives.gov/medialz/microfilm-publications/WWII_WarDiaries/0007/export_WWII_WarDiaries_1430_200274/images/
+   files=0660.jpg|0661.jpg|0662.jpg ... 0672.jpg|0673.jpg|0674.jpg
+   scope=The Micro Serial Number is listed as 109107.
+14 NAID=139788392 level=fileUnit RG=38 series=4697018 objects=3 title=USS PETERSON - War Diary, 12/1-31/44
+   RG title=Records of the Office of the Chief of Naval Operations
+   series title=World War II War Diaries, Other Operational Records and Histories
+   subjects=generalRecordsTypes=Textual Records
+   url_prefixes=https://catalog.archives.gov/medialz/microfilm-publications/WWII_WarDiaries/0007/export_WWII_WarDiaries_1325_198768/images/
+   files=0257.jpg|0258.jpg|0259.jpg ... 0257.jpg|0258.jpg|0259.jpg
+   scope=The Micro Serial Number is listed as 100607.
+15 NAID=139789202 level=fileUnit RG=38 series=4697018 objects=4 title=USS BURROWS - War Diary, 12/1-31/44
+   RG title=Records of the Office of the Chief of Naval Operations
+   series title=World War II War Diaries, Other Operational Records and Histories
+   subjects=generalRecordsTypes=Textual Records
+   url_prefixes=https://catalog.archives.gov/medialz/microfilm-publications/WWII_WarDiaries/0007/export_WWII_WarDiaries_1326_198766/images/
+   files=0308.jpg|0309.jpg|0310.jpg ... 0309.jpg|0310.jpg|0311.jpg
+   scope=The Micro Serial Number is listed as 100726. The Serial Number is listed as 049. The Date is listed as 01/09/1945.
+16 NAID=78323674 level=fileUnit RG=38 series=4697018 objects=5 title=USS NEWMAN - War Diary, 2/1-29/44
+   RG title=Records of the Office of the Chief of Naval Operations
+   series title=World War II War Diaries, Other Operational Records and Histories
+   subjects=generalRecordsTypes=Textual Records
+   url_prefixes=https://catalog.archives.gov/medialz/microfilm-publications/WWII_WarDiaries/0000/A_0846_Redelivery/A_0846/images/
+   files=0618.jpg|0619.jpg|0620.jpg ... 0620.jpg|0621.jpg|0622.jpg
+   scope=The Micro Serial Number is listed as 66394. The Serial Number is listed as 05. The File is listed as A16-3. The Date is listed as 3/1/1944.
+17 NAID=139891579 level=fileUnit RG=38 series=4697018 objects=14 title=USS MONTICELLO - War Diary, 2/1-28/45
+   RG title=Records of the Office of the Chief of Naval Operations
+   series title=World War II War Diaries, Other Operational Records and Histories
+   subjects=generalRecordsTypes=Textual Records
+   url_prefixes=https://catalog.archives.gov/medialz/microfilm-publications/WWII_WarDiaries/0007/export_WWII_WarDiaries_1429_200272/images/
+   files=0408.jpg|0409.jpg|0410.jpg ... 0419.jpg|0420.jpg|0421.jpg
+   scope=The Micro Serial Number is listed as 109028.
+18 NAID=78322916 level=fileUnit RG=38 series=4697018 objects=10 title=USS ANNE ARUNDEL - War Diary, 2/1-29/44
+   RG title=Records of the Office of the Chief of Naval Operations
+   series title=World War II War Diaries, Other Operational Records and Histories
+   subjects=generalRecordsTypes=Textual Records
+   url_prefixes=https://catalog.archives.gov/medialz/microfilm-publications/WWII_WarDiaries/0000/A_0845_Redelivery/A_0845/images/
+   files=0788.jpg|0789.jpg|0790.jpg ... 0795.jpg|0796.jpg|0797.jpg
+   scope=The Micro Serial Number is listed as 66314. The Serial Number is listed as 09. The File is listed as A16-3. The Date is listed as 3/2/1944.
+19 NAID=139736497 level=fileUnit RG=38 series=4697018 objects=2 title=USS PETERSON - War Diary, 9/1-30/44
+   RG title=Records of the Office of the Chief of Naval Operations
+   series title=World War II War Diaries, Other Operational Records and Histories
+   subjects=generalRecordsTypes=Textual Records
+   url_prefixes=https://catalog.archives.gov/medialz/microfilm-publications/WWII_WarDiaries/0007/export_WWII_WarDiaries_1159_191197/images/
+   files=0588.jpg|0589.jpg ... 0588.jpg|0589.jpg
+   scope=The Micro Serial Number is listed as 87694.
+20 NAID=78360724 level=fileUnit RG=38 series=4697018 objects=8 title=USS DAVISON - War Diary, 3/1-31/44
+   RG title=Records of the Office of the Chief of Naval Operations
+   series title=World War II War Diaries, Other Operational Records and Histories
+   subjects=generalRecordsTypes=Textual Records
+   url_prefixes=https://catalog.archives.gov/medialz/microfilm-publications/WWII_WarDiaries/0000/A_0889_Redelivery/A_0889/images/
+   files=0542.jpg|0543.jpg|0544.jpg ... 0547.jpg|0548.jpg|0549.jpg
+   scope=The Micro Serial Number is listed as 68760. The Serial Number is listed as 04. The File is listed as A12-1. The Date is listed as 3/11/1944.
+
+### state1.json: total=43 returned=20
+01 NAID=206549011 level=fileUnit RG=59 series=302021 objects=880 title=United States: 311.0043/1 - 311.113 Katz, Meyer
+   RG title=General Records of the Department of State
+   series title=Central Decimal Files
+   subjects=generalRecordsTypes=Textual Records
+   url_prefixes=https://catalog.archives.gov/medialz/partners/dc-metro/rg-059/302021/0001/171298/
+   files=31070_171298-00000.jpg|31070_171298-00001.jpg|31070_171298-00002.jpg ... 31070_171298-00877.jpg|31070_171298-00878.jpg|31070_171298-00879.jpg
+02 NAID=188537013 level=item RG=59 series=603720 objects=295 title=Volume 74- May 26-December 20, 1859
+   RG title=General Records of the Department of State
+   series title=Despatches from Diplomatic Officers
+   subjects=generalRecordsTypes=Textual Records
+   url_prefixes=https://catalog.archives.gov/medialz/dc-metro/rg-059/603720/M30/M30-070/
+   files=M30-070-0002.jpg|M30-070-0003.jpg|M30-070-0004.jpg ... M30-070-0294.jpg|M30-070-0295.jpg|M30-070.pdf
+03 NAID=189030318 level=item RG=59 series=603720 objects=389 title=Volume 19: February 13, 1860 - July 26, 1861
+   RG title=General Records of the Department of State
+   series title=Despatches from Diplomatic Officers
+   subjects=generalRecordsTypes=Textual Records
+   url_prefixes=https://catalog.archives.gov/medialz/dc-metro/rg-059/603720/M92/M92-020/
+   files=M92-020-0003.jpg|M92-020-0004.jpg|M92-020-0005.jpg ... M92-020-0389.jpg|M92-020-0390.jpg|M92-020.pdf
+04 NAID=189257951 level=item RG=59 series=603720 objects=530 title=Jan. 1-Dec. 6, 1658
+   RG title=General Records of the Department of State
+   series title=Despatches from Diplomatic Officers
+   subjects=generalRecordsTypes=Textual Records
+   url_prefixes=https://catalog.archives.gov/medialz/dc-metro/rg-059/603720/T30/T30-07/
+   files=T30-07-0003.jpg|T30-07-0004.jpg|T30-07-0005.jpg ... T30-07-0530.jpg|T30-07-0531.jpg|T30-07.pdf
+05 NAID=210946724 level=item RG=59 series=302031 objects=271 title=Despatches: Volume 6: September 29, 1866 - December 31, 1869
+   RG title=General Records of the Department of State
+   series title=Despatches from U.S. Consular Officers
+   subjects=generalRecordsTypes=Textual Records
+   url_prefixes=https://catalog.archives.gov/medialz/dc-metro/rg-059/302031/M108/M108-06/
+   files=M108-06-0002.jpg|M108-06-0003.jpg|M108-06-0004.jpg ... M108-06-0270.jpg|M108-06-0271.jpg|M108-06.pdf
+06 NAID=212183492 level=item RG=59 series=302031 objects=487 title=Despatches: Volume 13: February 5, 1861 - December 31, 1863
+   RG title=General Records of the Department of State
+   series title=Despatches from U.S. Consular Officers
+   subjects=generalRecordsTypes=Textual Records
+   url_prefixes=https://catalog.archives.gov/medialz/dc-metro/rg-059/302031/T428/T428-13/
+   files=T428-13-0002.jpg|T428-13-0003.jpg|T428-13-0004.jpg ... T428-13-0486.jpg|T428-13-0487.jpg|T428-13.pdf
+07 NAID=210999125 level=item RG=59 series=302031 objects=454 title=Despatches: December 26, 1861 - June 29, 1864
+   RG title=General Records of the Department of State
+   series title=Despatches from U.S. Consular Officers
+   subjects=generalRecordsTypes=Textual Records
+   url_prefixes=https://catalog.archives.gov/medialz/dc-metro/rg-059/302031/M135/M135-01/
+   files=M135-01-0002.jpg|M135-01-0003.jpg|M135-01-0004.jpg ... M135-01-0453.jpg|M135-01-0454.jpg|M135-01.pdf
+08 NAID=210946322 level=item RG=59 series=302031 objects=401 title=Despatches: Volume 5: November 20, 1855 - August 10, 1866
+   RG title=General Records of the Department of State
+   series title=Despatches from U.S. Consular Officers
+   subjects=generalRecordsTypes=Textual Records
+   url_prefixes=https://catalog.archives.gov/medialz/dc-metro/rg-059/302031/M108/M108-05/
+   files=M108-05-0002.jpg|M108-05-0003.jpg|M108-05-0004.jpg ... M108-05-0400.jpg|M108-05-0401.jpg|M108-05.pdf
+09 NAID=210960333 level=item RG=59 series=302031 objects=234 title=Despatches: Volume 2: March 6, 1854 - June 25, 1855
+   RG title=General Records of the Department of State
+   series title=Despatches from U.S. Consular Officers
+   subjects=generalRecordsTypes=Textual Records
+   url_prefixes=https://catalog.archives.gov/medialz/dc-metro/rg-059/302031/M112/M112-02/
+   files=M112-02-0001.jpg|M112-02-0003.jpg|M112-02-0004.jpg ... M112-02-0233.jpg|M112-02-0234.jpg|M112-02.pdf
+10 NAID=639650652 level=fileUnit RG=59 series=581008 objects=1995 title=1910-1929: Scovell, Joan Elizabeth Luba THRU Seattle, National Bank of
+   RG title=General Records of the Department of State
+   series title=Name Index to the Central Decimal Files
+   subjects=generalRecordsTypes=Textual Records
+   url_prefixes=https://catalog.archives.gov/medialz/dc-metro/rg-059/581008/581008-1910_1929/581008-1910_1929-628/
+   files=581008-1910_1929-628_0001.tif|581008-1910_1929-628_0002.tif|581008-1910_1929-628_0003.tif ... 581008-1910_1929-628_1993.tif|581008-1910_1929-628_1994.tif|581008-1910_1929-628.pdf
+11 NAID=211212895 level=item RG=59 series=302031 objects=794 title=Register: June 30, 1856 - May 8, 1906 / Despatches: Volume 1: June 30, 1856 - August 20, 1860 / Volume 2: January 2, 186l - December 19, 1863
+   RG title=General Records of the Department of State
+   series title=Despatches from U.S. Consular Officers
+   subjects=generalRecordsTypes=Textual Records
+   url_prefixes=https://catalog.archives.gov/medialz/dc-metro/rg-059/302031/M448/M448-01/
+   files=M448-01-0002.jpg|M448-01-0003.jpg|M448-01-0004.jpg ... M448-01-0793.jpg|M448-01-0794.jpg|M448-01.pdf
+12 NAID=212184577 level=item RG=59 series=302031 objects=530 title=Despatches: Volume 15: February 12, 1870 - March 12, 1875
+   RG title=General Records of the Department of State
+   series title=Despatches from U.S. Consular Officers
+   subjects=generalRecordsTypes=Textual Records
+   url_prefixes=https://catalog.archives.gov/medialz/dc-metro/rg-059/302031/T428/T428-15/
+   files=T428-15-0002.jpg|T428-15-0003.jpg|T428-15-0004.jpg ... T428-15-0529.jpg|T428-15-0530.jpg|T428-15.pdf
+13 NAID=211808851 level=item RG=59 series=302031 objects=568 title=Despatches: January 9, 1875 - March 27, 1879
+   RG title=General Records of the Department of State
+   series title=Despatches from U.S. Consular Officers
+   subjects=generalRecordsTypes=Textual Records
+   url_prefixes=https://catalog.archives.gov/medialz/dc-metro/rg-059/302031/T211/T211-23/
+   files=T211-23-0003.jpg|T211-23-0004.jpg|T211-23-0005.jpg ... T211-23-0568.jpg|T211-23-0569.jpg|T211-23.pdf
+14 NAID=211641288 level=item RG=59 series=302031 objects=319 title=Despatches: January 8, 1858 - June 20, 1862
+   RG title=General Records of the Department of State
+   series title=Despatches from U.S. Consular Officers
+   subjects=generalRecordsTypes=Textual Records
+   url_prefixes=https://catalog.archives.gov/medialz/dc-metro/rg-059/302031/T172/T172-17/
+   files=T172-17-0002.jpg|T172-17-0003.jpg|T172-17-0004.jpg ... T172-17-0318.jpg|T172-17-0319.jpg|T172-17.pdf
+15 NAID=206777633 level=fileUnit RG=59 series=302021 objects=400 title=Japan: 294.9641 Cruz, Josefa - Bonin Islands/Marcus Islands/Nampo Islands/Okinawa/Pescadores Islands/Ryuku Islands/Volcano Islands: 294C.11 A22 Gosukuma, Soei/11-1253
+   RG title=General Records of the Department of State
+   series title=Central Decimal Files
+   subjects=generalRecordsTypes=Textual Records
+   url_prefixes=https://catalog.archives.gov/medialz/partners/dc-metro/rg-059/302021/0001/B017389/
+   files=31070_b017389-00000.jpg|31070_b017389-00001.jpg|31070_b017389-00002.jpg ... 31070_b017389-00397.jpg|31070_b017389-00398.jpg|31070_b017389-00399.jpg
+16 NAID=212312784 level=item RG=59 series=302031 objects=363 title=Despatches: November 8, 1864 - December 10, 1869
+   RG title=General Records of the Department of State
+   series title=Despatches from U.S. Consular Officers
+   subjects=generalRecordsTypes=Textual Records
+   url_prefixes=https://catalog.archives.gov/medialz/dc-metro/rg-059/302031/T492/T492-01/
+   files=T492-01-0002.jpg|T492-01-0003.jpg|T492-01-0004.jpg ... T492-01-0362.jpg|T492-01-0363.jpg|T492-01.pdf
+17 NAID=446341019 level=fileUnit RG=59 series=594878 objects=886 title=Letters of Application and Recommendation During the Administration of Ulysses S. Grant, 1869-1877: Cons THRU Crai
+   RG title=General Records of the Department of State
+   series title=Applications and Recommendations for Public Office
+   subjects=generalRecordsTypes=Textual Records
+   url_prefixes=https://catalog.archives.gov/medialz/dc-metro/rg-059/594878/M968/M968-012/
+   files=M968-012-0001.jpg|M968-012-0002.jpg|M968-012-0003.jpg ... M968-012-0884.jpg|M968-012-0885.jpg|M968-012-0886.jpg
+18 NAID=189219725 level=item RG=59 series=603720 objects=472 title=July 5, 1884-Mar. 31, 1885
+   RG title=General Records of the Department of State
+   series title=Despatches from Diplomatic Officers
+   subjects=generalRecordsTypes=Textual Records
+   url_prefixes=https://catalog.archives.gov/medialz/dc-metro/rg-059/603720/T157/T157-31/
+   files=T157-31-0003.jpg|T157-31-0004.jpg|T157-31-0005.jpg ... T157-31-0472.jpg|T157-31-0473.jpg|T157-31.pdf
+19 NAID=19334728 level=fileUnit RG=59 series=654171 objects=1162 title=Numerical File: 2541-2542/99
+   RG title=General Records of the Department of State
+   series title=Numerical Files
+   subjects=generalRecordsTypes=Textual Records
+   url_prefixes=https://catalog.archives.gov/medialz/dc-metro/rg-059/M862/Box_07/JPG/M862_Roll253/|https://catalog.archives.gov/medialz/dc-metro/rg-059/M862/Box_07/PDF/M862_Roll253/
+   files=M862_Roll253-0001.jpg|M862_Roll253-0002.jpg|M862_Roll253-0003.jpg ... M862_Roll253-1160.jpg|M862_Roll253-1161.jpg|M862_Roll253.pdf
+20 NAID=210917597 level=item RG=59 series=302031 objects=387 title=Despatches: Volume 5: January 1, 1858 - December 31, 1867
+   RG title=General Records of the Department of State
+   series title=Despatches from U.S. Consular Officers
+   subjects=generalRecordsTypes=Textual Records
+   url_prefixes=https://catalog.archives.gov/medialz/dc-metro/rg-059/302031/M101/M101-05/
+   files=M101-05-0001.jpg|M101-05-0002.jpg|M101-05-0003.jpg ... M101-05-0385.jpg|M101-05-0386.jpg|M101-05.pdf
+
+### trum.json: total=1 returned=1
+01 NAID=492120511 level=item RG=None series=201124 objects=1 title=File Memorandum
+   series title=Official Files
+   subjects=generalRecordsTypes=Textual Records
+   url_prefixes=https://catalog.archives.gov/medialz/presidential-libraries/truman/hst-off/201124/727563/
+   files=727563-77-001.tif ... 727563-77-001.tif
+

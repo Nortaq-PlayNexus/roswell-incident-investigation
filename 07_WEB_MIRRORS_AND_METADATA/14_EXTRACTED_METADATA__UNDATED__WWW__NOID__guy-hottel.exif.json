@@ -1,0 +1,22 @@
+[{
+  "SourceFile": "D:/UAP_CORPUS/12_IMAGE/UNDATED__WWW__NOID__guy-hottel.jpeg",
+  "ExifTool:ExifToolVersion": 13.64,
+  "System:FileName": "UNDATED__WWW__NOID__guy-hottel.jpeg",
+  "System:Directory": "D:/UAP_CORPUS/12_IMAGE",
+  "System:FileSize": "16 kB",
+  "System:FileModifyDate": "2026:11:27 16:09:34+11:00",
+  "System:FileAccessDate": "2026:11:27 16:09:34+11:00",
+  "System:FileCreateDate": "2026:11:27 16:09:34+11:00",
+  "System:FilePermissions": "-rw-rw-rw-",
+  "File:FileType": "JPEG",
+  "File:FileTypeExtension": "jpg",
+  "File:MIMEType": "image/jpeg",
+  "File:ImageWidth": 294,
+  "File:ImageHeight": 219,
+  "File:EncodingProcess": "Progressive DCT, Huffman coding",
+  "File:BitsPerSample": 8,
+  "File:ColorComponents": 3,
+  "File:YCbCrSubSampling": "YCbCr4:2:0 (2 2)",
+  "Composite:ImageSize": "294x219",
+  "Composite:Megapixels": 0.064
+}]

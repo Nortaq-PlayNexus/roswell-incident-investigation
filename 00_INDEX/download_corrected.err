@@ -1,0 +1,24 @@
+Traceback (most recent call last):
+  File "D:\ROSSWELL FULL\00_INDEX\TOOLS\download_roswell_archive.py", line 150, in <module>
+    main()
+  File "D:\ROSSWELL FULL\00_INDEX\TOOLS\download_roswell_archive.py", line 142, in main
+    result = future.result()
+             ^^^^^^^^^^^^^^^
+  File "C:\Users\PlayNexus\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PlayNexus\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Users\PlayNexus\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\ROSSWELL FULL\00_INDEX\TOOLS\download_roswell_archive.py", line 67, in download
+    "sha256": sha256(destination),
+              ^^^^^^^^^^^^^^^^^^^
+  File "D:\ROSSWELL FULL\00_INDEX\TOOLS\download_roswell_archive.py", line 28, in sha256
+    for chunk in iter(lambda: f.read(4 * 1024 * 1024), b""):
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\ROSSWELL FULL\00_INDEX\TOOLS\download_roswell_archive.py", line 28, in <lambda>
+    for chunk in iter(lambda: f.read(4 * 1024 * 1024), b""):
+                              ^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied

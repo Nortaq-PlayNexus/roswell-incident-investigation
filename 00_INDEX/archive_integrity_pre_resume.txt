@@ -1,0 +1,30 @@
+{
+  "generated_at": "2026-12-15T10:31:56.133246+00:00",
+  "root": "D:\\ROSSWELL FULL",
+  "manifest_rows": 8384,
+  "status_log_entries": 288,
+  "malformed_status_lines": 0,
+  "object_status_counts": {
+    "missing": 8058,
+    "partial": 3,
+    "present": 323
+  },
+  "present_object_bytes": 10247700740,
+  "size_mismatch_count": 245,
+  "missing_or_partial_count": 8061,
+  "duplicate_hash_groups": 0,
+  "duplicate_file_rows": 0,
+  "hash_all": true,
+  "outputs": [
+    "00_INDEX/object_integrity.tsv",
+    "00_INDEX/missing_or_partial_objects.tsv",
+    "00_INDEX/catalogue_size_mismatches.tsv",
+    "00_INDEX/archive_file_manifest.tsv",
+    "00_INDEX/duplicate_files.tsv"
+  ],
+  "limitations": [
+    "A catalogue size mismatch is not by itself corruption; NARA metadata and served bytes differ for some objects.",
+    "A catalogue record without a digitalObjects entry remains a catalogue/physical holding lead in 99_UNAVAILABLE_OR_NOT_DIGITIZED.",
+    "Known hashes from download_status.jsonl and local_imports.tsv are provenance values; use --hash-all for a fresh whole-archive hash pass."
+  ]
+}

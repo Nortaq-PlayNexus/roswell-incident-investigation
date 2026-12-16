@@ -1,0 +1,44 @@
+# Original file validation
+
+These checks inspect file signatures and format metadata; they do not interpret the claims in the records.
+
+- `ORIGINAL_FILES/NARA/Roswell/341-roswell-1.mp4` ? MP4/ISO-BMFF, 405930023 bytes, 1489.783333 seconds
+- `ORIGINAL_FILES/NARA/Roswell/341-roswell-7.mp4` ? MP4/ISO-BMFF, 593904976 bytes, 2175.933333 seconds
+- `ORIGINAL_FILES/NARA/UAP/457UAP00006_released.pdf` ? PDF, 6056899 bytes, 5 pages
+- `ORIGINAL_FILES/NARA/Blue_Book/341-pbb-323-r1.mp4` ? MP4/ISO-BMFF, 13026536 bytes, 47.000000 seconds
+- `ORIGINAL_FILES/NARA/Blue_Book/341-pbb-323-r2.mp4` ? MP4/ISO-BMFF, 22654001 bytes, 81.875000 seconds
+- `ORIGINAL_FILES/NARA/Creature_Title_Example/7-07-1937_E-009_46_Berryman.jpg` ? JPEG, 622829 bytes
+- `ORIGINAL_FILES/FBI/Bigfoot/Bigfoot_Part_01_Final.pdf` ? PDF, 1628879 bytes, 22 pages
+- `ORIGINAL_FILES/NARA/Presidential_Libraries/Ford/b79-46.pdf` ? PDF, 31039626 bytes, 30 pages
+
+# Category 3 additions
+- 03_Nikola_Tesla_suppressed_inventions_and_advanced_technology/083_Nikola_Tesla_s_confiscated_papers/FBI_Tesla_Files_Part_01_IA_mirror.pdf ? PDF (25 50 44 46 2D 31 2E 34); 46181214 bytes; SHA-256 cd5b4f1b4372a38724a1663cfbabcbdb9d4e89c6fe7236fe2b92f7d3b2f6fac0; HTTP 200
+- 03_Nikola_Tesla_suppressed_inventions_and_advanced_technology/083_Nikola_Tesla_s_confiscated_papers/FBI_Tesla_Files_Part_02_IA_mirror.pdf ? PDF (25 50 44 46 2D 31 2E 34); 9881092 bytes; SHA-256 108117630c6065b84699336e0cd18e4f97ced7e7c56bed0c1f426860dce9496e; HTTP 200
+- 03_Nikola_Tesla_suppressed_inventions_and_advanced_technology/083_Nikola_Tesla_s_confiscated_papers/FBI_Tesla_Files_Part_03_IA_mirror.pdf ? PDF (25 50 44 46 2D 31 2E 36); 4124834 bytes; SHA-256 601df253f3119e98e285866d20999f52e96e8c31da9aebd2d6eecf97db4ad57c; HTTP 200
+- 03_Nikola_Tesla_suppressed_inventions_and_advanced_technology/084_Tesla_s_Teleforce_death_ray_proposal/LOC_Washington_Times_1934-07-25_page-24_scan.pdf ? PDF (25 50 44 46 2D 31 2E 34); 5208444 bytes; SHA-256 baf670258f61d4a207b04cb0182dbc3f2854d8a330177f02b8ad323532ee3b31; HTTP 200
+- 03_Nikola_Tesla_suppressed_inventions_and_advanced_technology/084_Tesla_s_Teleforce_death_ray_proposal/USPTO_Tesla_1119732.pdf ? PDF (25 50 44 46 2D 31 2E 32); 344332 bytes; SHA-256 22d4043db046a548628041cfec97b90b056a8b644a00abe242f9e56b2331238b; HTTP 200
+- 03_Nikola_Tesla_suppressed_inventions_and_advanced_technology/085_Wardenclyffe_Tower/NPS_Wardenclyffe_Asset_075a9126.pdf ? PDF (25 50 44 46 2D 31 2E 37); 13976353 bytes; SHA-256 b7bbdb7f3dbdecc8fdbc69845c4c7e206300c77450fe707fdaaabf04029a952a; HTTP 200
+- 03_Nikola_Tesla_suppressed_inventions_and_advanced_technology/085_Wardenclyffe_Tower/USPTO_Tesla_0645576.pdf ? PDF (25 50 44 46 2D 31 2E 32); 724982 bytes; SHA-256 a36bab535201a06cc31c529944adf5845419275c5e569348dcefaa0f8199386d; HTTP 200
+- 03_Nikola_Tesla_suppressed_inventions_and_advanced_technology/085_Wardenclyffe_Tower/USPTO_Tesla_0649621.pdf ? PDF (25 50 44 46 2D 31 2E 32); 334968 bytes; SHA-256 f233e8f3178bc836b74be2d34e1656d9ec0456572529c27a34ce822ee6482321; HTTP 200
+- 03_Nikola_Tesla_suppressed_inventions_and_advanced_technology/085_Wardenclyffe_Tower/USPTO_Tesla_0685012.pdf ? PDF (25 50 44 46 2D 31 2E 32); 284175 bytes; SHA-256 1b252d4213cdc774f5bee8dda7baefaecc3cc4e5115fed06ae7dcfbb643e4c56; HTTP 200
+- 03_Nikola_Tesla_suppressed_inventions_and_advanced_technology/085_Wardenclyffe_Tower/USPTO_Tesla_0685954.pdf ? PDF (25 50 44 46 2D 31 2E 32); 873533 bytes; SHA-256 88b6726c3ff7061ecd709f1a6f9f0b3c8e601b2c41ebab3281893a694289f714; HTTP 200
+- 03_Nikola_Tesla_suppressed_inventions_and_advanced_technology/085_Wardenclyffe_Tower/USPTO_Tesla_0787412.pdf ? PDF (25 50 44 46 2D 31 2E 32); 503742 bytes; SHA-256 b19a622da79cccf33371ac9d928bd514410a803924a910393cd0513a5acb1438; HTTP 200
+- 03_Nikola_Tesla_suppressed_inventions_and_advanced_technology/087_Tesla_s_earthquake_machine_claims/USPTO_Tesla_0514169.pdf ? PDF (25 50 44 46 2D 31 2E 32); 423777 bytes; SHA-256 2a9ddb605ba7500657dc7975aed5d87d0f3c7953daaa7ae6d797a206f2c38fe8; HTTP 200
+- 03_Nikola_Tesla_suppressed_inventions_and_advanced_technology/088_Tesla_s_alleged_communication_with_extraterrestrials/LOC_Age-Herald_1901-01-06_page-9_scan.pdf ? PDF (25 50 44 46 2D 31 2E 34); 1247162 bytes; SHA-256 fc7ba76378dabb646743408fcf4f2785f6e41d64fe6052a60ccf141d31b78ef7; HTTP 200
+- 03_Nikola_Tesla_suppressed_inventions_and_advanced_technology/088_Tesla_s_alleged_communication_with_extraterrestrials/NASA_Tesla_and_the_Planetary_Radio_Signals.pdf ? PDF (25 50 44 46 2D 31 2E 34); 2503518 bytes; SHA-256 e63a74d1427a8fa4f88d5055e3964d20e15e2bc2027bd2a3397a753b7e634268; HTTP 200
+- 03_Nikola_Tesla_suppressed_inventions_and_advanced_technology/101_Stanley_Meyer_s_water-powered_car_claims/USPTO_Meyer_4936961.pdf ? PDF (25 50 44 46 2D 31 2E 32); 452178 bytes; SHA-256 26fc87eea7f05d0eca53c949b758c9e6f600522e524c962599345209a705e381; HTTP 200
+- 03_Nikola_Tesla_suppressed_inventions_and_advanced_technology/102_Thomas_Townsend_Brown_s_electrogravitics/USPTO_Brown_2949550.pdf ? PDF (25 50 44 46 2D 31 2E 32); 539836 bytes; SHA-256 a132bc5cdc55b04150e561afaa32199cc7970d1aadb7dc0dc84f2468b2763533; HTTP 200
+- 03_Nikola_Tesla_suppressed_inventions_and_advanced_technology/102_Thomas_Townsend_Brown_s_electrogravitics/USPTO_Brown_3018394.pdf ? PDF (25 50 44 46 2D 31 2E 32); 472724 bytes; SHA-256 c5f16bd6f875f4b1669a92b7494edbcf73fb5754b1a8ca148865ed40a0994f0a; HTTP 200
+- 03_Nikola_Tesla_suppressed_inventions_and_advanced_technology/102_Thomas_Townsend_Brown_s_electrogravitics/USPTO_Brown_3022430.pdf ? PDF (25 50 44 46 2D 31 2E 32); 811539 bytes; SHA-256 667f03d1df915799aaa04bebbe090cc12f04c5dd9987861c84cb23d9faba9307; HTTP 200
+- 03_Nikola_Tesla_suppressed_inventions_and_advanced_technology/102_Thomas_Townsend_Brown_s_electrogravitics/USPTO_Brown_3187206.pdf ? PDF (25 50 44 46 2D 31 2E 32); 590483 bytes; SHA-256 bc4e58365ecbb26681a9c89e42c73144d0dadce303893843f7fbb4e95a7bd296; HTTP 200
+- 03_Nikola_Tesla_suppressed_inventions_and_advanced_technology/106_Ed_Leedskalnin_and_Coral_Castle/NPS_Coral_Castle_Asset_1ed2ccd0.pdf ? PDF (25 50 44 46 2D 31 2E 34); 832706 bytes; SHA-256 646abcf55e91b0a0173194c795a0b85898f2a7daaa6b8074ef572db1e72ab6ae; HTTP 200
+- 03_Nikola_Tesla_suppressed_inventions_and_advanced_technology/106_Ed_Leedskalnin_and_Coral_Castle/NPS_Coral_Castle_Asset_72d40655.pdf ? PDF (25 50 44 46 2D 31 2E 35); 7646069 bytes; SHA-256 4b012e23e0ae2cde810d692bfb018d9e48ae06094d25e583ca2be9a1f54b21bb; HTTP 200
+- 03_Nikola_Tesla_suppressed_inventions_and_advanced_technology/107_Secret_patent_suppression/USPTO_MPEP_0100_Secrecy.pdf ? PDF (25 50 44 46 2D 31 2E 36); 272642 bytes; SHA-256 9a6d65a6f637ad3d280fec7110329dcb3bd019b6fc4010dcf09c4cfa367ac9ee; HTTP 200
+- 03_Nikola_Tesla_suppressed_inventions_and_advanced_technology/108_US_Invention_Secrecy_Act/USCODE_2024_title35_sec181.pdf ? PDF (25 50 44 46 2D 31 2E 37); 144462 bytes; SHA-256 4a675dfa5f40fdc950fdc49133c28a7642bcbe183d0b1b9844994ce4c4132812; HTTP 200
+- 03_Nikola_Tesla_suppressed_inventions_and_advanced_technology/108_US_Invention_Secrecy_Act/USCODE_2024_title35_sec182.pdf ? PDF (25 50 44 46 2D 31 2E 37); 140443 bytes; SHA-256 802827a4898e74071dc2980c0a8d3b26011656bb2a43dc41f4fad7b9f34fb4d4; HTTP 200
+- 03_Nikola_Tesla_suppressed_inventions_and_advanced_technology/108_US_Invention_Secrecy_Act/USCODE_2024_title35_sec183.pdf ? PDF (25 50 44 46 2D 31 2E 37); 144727 bytes; SHA-256 d508e45d993c29235b49393e2ffeb48a54a111b1cf772829ae2e88d12977fb66; HTTP 200
+- 03_Nikola_Tesla_suppressed_inventions_and_advanced_technology/108_US_Invention_Secrecy_Act/USCODE_2024_title35_sec184.pdf ? PDF (25 50 44 46 2D 31 2E 37); 144979 bytes; SHA-256 aa4147ceb256b62ce1c388ba36ae9d471352b8da01bef581dd42719a875c5048; HTTP 200
+- 03_Nikola_Tesla_suppressed_inventions_and_advanced_technology/108_US_Invention_Secrecy_Act/USCODE_2024_title35_sec185.pdf ? PDF (25 50 44 46 2D 31 2E 37); 144997 bytes; SHA-256 e1c4db2782f7bbf0499246ff6c078bd8e50979bb035904d8d0cdedff360f2f8a; HTTP 200
+- 03_Nikola_Tesla_suppressed_inventions_and_advanced_technology/108_US_Invention_Secrecy_Act/USCODE_2024_title35_sec186.pdf ? PDF (25 50 44 46 2D 31 2E 37); 140690 bytes; SHA-256 3853ce1274c67bd352c95a60ac1f9a4e74aba3047a2572b5d99b759ca6cd9407; HTTP 200
+- 03_Nikola_Tesla_suppressed_inventions_and_advanced_technology/108_US_Invention_Secrecy_Act/USCODE_2024_title35_sec187.pdf ? PDF (25 50 44 46 2D 31 2E 37); 140690 bytes; SHA-256 f8e02f3e711fc9d444e18ae144ec9c1182d0d49c77608a9c25b1115bc98b1a22; HTTP 200
+- 03_Nikola_Tesla_suppressed_inventions_and_advanced_technology/108_US_Invention_Secrecy_Act/USCODE_2024_title35_sec188.pdf ? PDF (25 50 44 46 2D 31 2E 37); 140690 bytes; SHA-256 3b651bfcbce2ffd449a8be02a3461eb97f75b06b7cf8182076de92d76dde0621; HTTP 200

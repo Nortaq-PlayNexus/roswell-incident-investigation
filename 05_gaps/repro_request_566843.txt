@@ -1,0 +1,23 @@
+NARA II (College Park) — reproduction request, RG 341
+
+Series: Sound Recordings Relating to "The Roswell Reports" (NAID 566843, localId 341-ROSWELLa, itemCount 18)
+Parent: NAID 10529324. Sibling series: NAID 566658 (moving images), NAID 17618564 (source files).
+
+Held: 17 of 18 items (36 files, 1012.4 min). Item 1 absent entirely.
+Requested — absent or defective:
+  item 1 ................. absent entirely
+  item 4, side s2 ........ absent
+  item 12, side s2 ....... absent
+  item 18, side s2 ....... absent
+  item 7, r2-s2 .......... absent
+  item 9, r2-s2 .......... absent
+  item 8, side s2 ........ held but 15.8s, probable truncation
+  item 6, side s2 ........ held but 70s, probable truncation
+  item 2, r2-s2 .......... held but 87s, probable truncation
+  reel 15 ................ single file 878s, probable truncation
+
+Also requested, no digital objects in catalog:
+  NAID 566658  Moving Images Relating to "The Roswell Reports" — transfer quote
+  NAID 61934   Project Blue Book Motion Picture Films — transfer quote
+  NAID 1142703 Sound Recordings, Project Blue Book — reproduction
+  NAID 595466  Project Blue Book Case Files (unsanitized) — pull list

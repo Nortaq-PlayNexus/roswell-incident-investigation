@@ -1,0 +1,19 @@
+{
+  "collection_id": "596347939",
+  "label": "NARA Report: Air Force Research Regarding the Roswell Incident, July 1, 1994",
+  "url": "https://catalog.archives.gov/proxy/v3/records/search?naId=596347939&limit=1&page=1&abbreviated=false",
+  "retrieved_at": "2026-12-15T10:29:25.650657+00:00",
+  "http_status": 200,
+  "content_type": "application/json; charset=utf-8",
+  "content_length_header": "4163",
+  "bytes": 4163,
+  "sha256": "2476f6ba23d73fbdb8abd42568c2dddf90bbd1ca51873c9b8fc8822c96612a1a",
+  "local_path": "04_OFFICIAL_DOCUMENTS/NARA_NAID_596347939_457UAP00027_released.pdf",
+  "object_url": "https://catalog.archives.gov/medialz/electronic-records/rg-615/580103959/457UAP00027_released.pdf",
+  "object_id": "596347940",
+  "object_filename": "457UAP00027_released.pdf",
+  "object_expected_bytes": 24638065,
+  "object_content_type": "application/pdf",
+  "object_head_status": 200,
+  "local_bytes": 24638065
+}

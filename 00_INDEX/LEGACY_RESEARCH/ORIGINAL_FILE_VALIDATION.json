@@ -1,0 +1,56 @@
+[
+  {
+    "path": "ORIGINAL_FILES/NARA/Roswell/341-roswell-1.mp4",
+    "bytes": 405930023,
+    "signature": "MP4/ISO-BMFF",
+    "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+    "duration": "1489.783333"
+  },
+  {
+    "path": "ORIGINAL_FILES/NARA/Roswell/341-roswell-7.mp4",
+    "bytes": 593904976,
+    "signature": "MP4/ISO-BMFF",
+    "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+    "duration": "2175.933333"
+  },
+  {
+    "path": "ORIGINAL_FILES/NARA/UAP/457UAP00006_released.pdf",
+    "bytes": 6056899,
+    "signature": "PDF",
+    "Pages": "5",
+    "PDF version": "1.4"
+  },
+  {
+    "path": "ORIGINAL_FILES/NARA/Blue_Book/341-pbb-323-r1.mp4",
+    "bytes": 13026536,
+    "signature": "MP4/ISO-BMFF",
+    "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+    "duration": "47.000000"
+  },
+  {
+    "path": "ORIGINAL_FILES/NARA/Blue_Book/341-pbb-323-r2.mp4",
+    "bytes": 22654001,
+    "signature": "MP4/ISO-BMFF",
+    "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+    "duration": "81.875000"
+  },
+  {
+    "path": "ORIGINAL_FILES/NARA/Creature_Title_Example/7-07-1937_E-009_46_Berryman.jpg",
+    "bytes": 622829,
+    "signature": "JPEG"
+  },
+  {
+    "path": "ORIGINAL_FILES/FBI/Bigfoot/Bigfoot_Part_01_Final.pdf",
+    "bytes": 1628879,
+    "signature": "PDF",
+    "Pages": "22",
+    "PDF version": "1.6"
+  },
+  {
+    "path": "ORIGINAL_FILES/NARA/Presidential_Libraries/Ford/b79-46.pdf",
+    "bytes": 31039626,
+    "signature": "PDF",
+    "Pages": "30",
+    "PDF version": "1.7"
+  }
+]
